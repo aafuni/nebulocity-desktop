@@ -31,6 +31,7 @@ Free open-source code signing for official releases is provided by **SignPath.io
 - Signed binaries are built exclusively on GitHub-hosted `windows-latest` runners from commits in this public repository.
 - Official release approvers review changes before publishing signed binaries to GitHub Releases.
 - Local user settings, credentials, and telescope library paths stay on your own machine (`nebulocity_desktop_settings.json`, excluded from source control) and are only transmitted when you explicitly sign in or upload to `nebulocity.space`.
+- Full privacy details are available in **[PRIVACY.md](PRIVACY.md)** and at **[nebulocity.space/privacy.html](https://nebulocity.space/privacy.html)**.
 
 ## Support the Project
 Nebulocity Desktop and `nebulocity.space` are free and open to the astrophotography community. If you find it useful, you can support ongoing development and server/storage costs at **[ko-fi.com/aafuni](https://ko-fi.com/aafuni)**.
