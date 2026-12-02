@@ -50,8 +50,18 @@ jobs:
             dist/Nebulocity.exe
             dist/version.json
 
+      - name: Check signing configuration
+        id: sign-cfg
+        shell: pwsh
+        env:
+          SIGNPATH_API_TOKEN: ${{ secrets.SIGNPATH_API_TOKEN }}
+          SIGNPATH_ORG_ID: ${{ secrets.SIGNPATH_ORG_ID }}
+        run: |
+          $hasCreds = (-not [string]::IsNullOrWhiteSpace($env:SIGNPATH_API_TOKEN)) -and (-not [string]::IsNullOrWhiteSpace($env:SIGNPATH_ORG_ID))
+          "enabled=$($hasCreds.ToString().ToLower())" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
+
       - name: Sign artifact via SignPath Foundation (when configured)
-        if: ${{ secrets.SIGNPATH_API_TOKEN != '' && secrets.SIGNPATH_ORG_ID != '' }}
+        if: steps.sign-cfg.outputs.enabled == 'true'
         uses: signpath/github-action-submit-signing-request@v3
         with:
           api-token: '${{ secrets.SIGNPATH_API_TOKEN }}'
@@ -63,7 +73,7 @@ jobs:
           output-artifact-directory: './signed-nebulocity'
 
       - name: Verify signed signature
-        if: ${{ secrets.SIGNPATH_API_TOKEN != '' && secrets.SIGNPATH_ORG_ID != '' }}
+        if: steps.sign-cfg.outputs.enabled == 'true'
         run: |
           signtool verify /pa /v signed-nebulocity/Nebulocity.exe
 
