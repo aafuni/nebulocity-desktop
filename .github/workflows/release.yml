@@ -1,0 +1,89 @@
+name: Build and Release Nebulocity Desktop
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    outputs:
+      is_prerelease: ${{ steps.meta.outputs.is_prerelease }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Determine release metadata
+        id: meta
+        shell: pwsh
+        run: |
+          $tag = "${{ github.ref_name }}"
+          $isPre = ($tag -match "-")
+          "is_prerelease=$($isPre.ToString().ToLower())" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Build Nebulocity.exe and version.json
+        run: python release_desktop.py
+
+      - name: Upload unsigned artifact for SignPath audit chain
+        id: upload-unsigned
+        uses: actions/upload-artifact@v4
+        with:
+          name: unsigned-nebulocity
+          path: |
+            dist/Nebulocity.exe
+            dist/version.json
+
+      - name: Sign artifact via SignPath Foundation (when configured)
+        if: ${{ secrets.SIGNPATH_API_TOKEN != '' && secrets.SIGNPATH_ORG_ID != '' }}
+        uses: signpath/github-action-submit-signing-request@v3
+        with:
+          api-token: '${{ secrets.SIGNPATH_API_TOKEN }}'
+          organization-id: '${{ secrets.SIGNPATH_ORG_ID }}'
+          project-slug: 'nebulocity-desktop'
+          signing-policy-slug: 'release-signing'
+          github-artifact-id: '${{ steps.upload-unsigned.outputs.artifact-id }}'
+          wait-for-completion: true
+          output-artifact-directory: './signed-nebulocity'
+
+      - name: Verify signed signature
+        if: ${{ secrets.SIGNPATH_API_TOKEN != '' && secrets.SIGNPATH_ORG_ID != '' }}
+        run: |
+          signtool verify /pa /v signed-nebulocity/Nebulocity.exe
+
+      - name: Prepare release payload
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path release-assets | Out-Null
+          if (Test-Path "signed-nebulocity/Nebulocity.exe") {
+            Copy-Item "signed-nebulocity/Nebulocity.exe" "release-assets/Nebulocity.exe"
+          } else {
+            Copy-Item "dist/Nebulocity.exe" "release-assets/Nebulocity.exe"
+          }
+          Copy-Item "dist/version.json" "release-assets/version.json"
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          prerelease: ${{ steps.meta.outputs.is_prerelease }}
+          generate_release_notes: true
+          files: |
+            release-assets/Nebulocity.exe
+            release-assets/version.json

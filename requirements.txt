@@ -1,0 +1,5 @@
+PySide6>=6.7
+astropy>=6.0
+numpy>=1.26
+Pillow>=10.0
+pyinstaller>=6.10

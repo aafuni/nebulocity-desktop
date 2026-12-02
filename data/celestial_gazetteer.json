@@ -1,0 +1,7930 @@
+[
+  {
+    "id": "sh2-157",
+    "name": "Lobster Claw Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Cassiopeia",
+    "ra_deg": 349.02,
+    "dec_deg": 60.03,
+    "radius_deg": 0.75,
+    "catalogs": [
+      "Sh2-157",
+      "Sharpless 157",
+      "LBN 537"
+    ],
+    "common_names": [
+      "Lobster Claw Nebula",
+      "Lobster Claw"
+    ],
+    "search_tokens": [
+      "lbn 537",
+      "lbn-537",
+      "lbn537",
+      "lobster claw",
+      "lobster claw nebula",
+      "lobster-claw",
+      "lobster-claw-nebula",
+      "lobsterclaw",
+      "lobsterclawnebula",
+      "sh2 157",
+      "sh2-157",
+      "sh2157",
+      "sharpless 157",
+      "sharpless-157",
+      "sharpless157"
+    ]
+  },
+  {
+    "id": "sh2-132",
+    "name": "Lion Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Cepheus",
+    "ra_deg": 334.65,
+    "dec_deg": 56.0,
+    "radius_deg": 0.65,
+    "catalogs": [
+      "Sh2-132",
+      "Sharpless 132",
+      "LBN 473"
+    ],
+    "common_names": [
+      "Lion Nebula",
+      "The Lion"
+    ],
+    "search_tokens": [
+      "lbn 473",
+      "lbn-473",
+      "lbn473",
+      "lion",
+      "lion nebula",
+      "lion-nebula",
+      "lionnebula",
+      "sh2 132",
+      "sh2-132",
+      "sh2132",
+      "sharpless 132",
+      "sharpless-132",
+      "sharpless132",
+      "the lion",
+      "the-lion",
+      "thelion"
+    ]
+  },
+  {
+    "id": "ngc7822",
+    "name": "Question Mark Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Cepheus",
+    "ra_deg": 0.85,
+    "dec_deg": 68.2,
+    "radius_deg": 1.2,
+    "catalogs": [
+      "NGC 7822",
+      "Sh2-171",
+      "Cederblad 214"
+    ],
+    "common_names": [
+      "Question Mark Nebula",
+      "Cosmic Question Mark"
+    ],
+    "search_tokens": [
+      "cederblad 214",
+      "cederblad-214",
+      "cederblad214",
+      "cosmic question mark",
+      "cosmic-question-mark",
+      "cosmicquestionmark",
+      "ngc 7822",
+      "ngc-7822",
+      "ngc7822",
+      "question mark",
+      "question mark nebula",
+      "question-mark-nebula",
+      "questionmark",
+      "questionmarknebula",
+      "sh2 171",
+      "sh2-171",
+      "sh2171"
+    ]
+  },
+  {
+    "id": "sh2-155",
+    "name": "Cave Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Cepheus",
+    "ra_deg": 344.4,
+    "dec_deg": 62.61,
+    "radius_deg": 0.5,
+    "catalogs": [
+      "Sh2-155",
+      "Sharpless 155",
+      "Caldwell 9",
+      "C 9",
+      "LBN 529"
+    ],
+    "common_names": [
+      "Cave Nebula"
+    ],
+    "search_tokens": [
+      "c 9",
+      "c-9",
+      "c9",
+      "caldwell 9",
+      "caldwell-9",
+      "caldwell9",
+      "cave",
+      "cave nebula",
+      "cave-nebula",
+      "cavenebula",
+      "lbn 529",
+      "lbn-529",
+      "lbn529",
+      "sh2 155",
+      "sh2-155",
+      "sh2155",
+      "sharpless 155",
+      "sharpless-155",
+      "sharpless155"
+    ]
+  },
+  {
+    "id": "ic1396",
+    "name": "Elephant's Trunk Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Cepheus",
+    "ra_deg": 324.75,
+    "dec_deg": 57.5,
+    "radius_deg": 1.5,
+    "catalogs": [
+      "IC 1396",
+      "Sh2-131",
+      "Caldwell 18",
+      "C 18"
+    ],
+    "common_names": [
+      "Elephant's Trunk Nebula",
+      "Elephant Trunk",
+      "Elephant Nebula"
+    ],
+    "search_tokens": [
+      "c 18",
+      "c-18",
+      "c18",
+      "caldwell 18",
+      "caldwell-18",
+      "caldwell18",
+      "elephant",
+      "elephant nebula",
+      "elephant trunk",
+      "elephant's trunk",
+      "elephant's trunk nebula",
+      "elephant's-trunk-nebula",
+      "elephant'strunk",
+      "elephant'strunknebula",
+      "elephant-nebula",
+      "elephant-trunk",
+      "elephantnebula",
+      "elephanttrunk",
+      "ic 1396",
+      "ic-1396",
+      "ic1396",
+      "sh2 131",
+      "sh2-131",
+      "sh2131"
+    ]
+  },
+  {
+    "id": "vdb142",
+    "name": "Elephant Trunk Proboscis",
+    "type": "Dark Nebula",
+    "constellation": "Cepheus",
+    "ra_deg": 324.75,
+    "dec_deg": 57.5,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "vdB 142",
+      "IC 1396A"
+    ],
+    "common_names": [
+      "Elephant Trunk",
+      "The Trunk"
+    ],
+    "search_tokens": [
+      "elephant trunk",
+      "elephant trunk proboscis",
+      "elephant-trunk",
+      "elephant-trunk-proboscis",
+      "elephanttrunk",
+      "elephanttrunkproboscis",
+      "ic 1396a",
+      "ic-1396a",
+      "ic1396a",
+      "the trunk",
+      "the-trunk",
+      "thetrunk",
+      "vdb 142",
+      "vdb-142",
+      "vdb142"
+    ]
+  },
+  {
+    "id": "ic1805",
+    "name": "Heart Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Cassiopeia",
+    "ra_deg": 38.2,
+    "dec_deg": 61.45,
+    "radius_deg": 1.25,
+    "catalogs": [
+      "IC 1805",
+      "Sh2-190"
+    ],
+    "common_names": [
+      "Heart Nebula",
+      "Running Dog Nebula"
+    ],
+    "search_tokens": [
+      "heart",
+      "heart nebula",
+      "heart-nebula",
+      "heartnebula",
+      "ic 1805",
+      "ic-1805",
+      "ic1805",
+      "running dog",
+      "running dog nebula",
+      "running-dog-nebula",
+      "runningdog",
+      "runningdognebula",
+      "sh2 190",
+      "sh2-190",
+      "sh2190"
+    ]
+  },
+  {
+    "id": "melotte15",
+    "name": "Melotte 15",
+    "type": "Open Cluster",
+    "constellation": "Cassiopeia",
+    "ra_deg": 38.25,
+    "dec_deg": 61.45,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "Melotte 15",
+      "Mel 15",
+      "Cr 26"
+    ],
+    "common_names": [
+      "Heart of the Heart",
+      "Heart Core Cluster"
+    ],
+    "search_tokens": [
+      "cr 26",
+      "cr-26",
+      "cr26",
+      "heart core",
+      "heart core cluster",
+      "heart of the heart",
+      "heart-core-cluster",
+      "heart-of-the-heart",
+      "heartcore",
+      "heartcorecluster",
+      "heartoftheheart",
+      "mel 15",
+      "mel-15",
+      "mel15",
+      "melotte 15",
+      "melotte-15",
+      "melotte15"
+    ]
+  },
+  {
+    "id": "ic1848",
+    "name": "Soul Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Cassiopeia",
+    "ra_deg": 43.8,
+    "dec_deg": 60.4,
+    "radius_deg": 1.1,
+    "catalogs": [
+      "IC 1848",
+      "Sh2-199",
+      "Westerhout 5",
+      "W5"
+    ],
+    "common_names": [
+      "Soul Nebula",
+      "Baby Nebula"
+    ],
+    "search_tokens": [
+      "baby",
+      "baby nebula",
+      "baby-nebula",
+      "babynebula",
+      "ic 1848",
+      "ic-1848",
+      "ic1848",
+      "sh2 199",
+      "sh2-199",
+      "sh2199",
+      "soul",
+      "soul nebula",
+      "soul-nebula",
+      "soulnebula",
+      "w5",
+      "westerhout 5",
+      "westerhout-5",
+      "westerhout5"
+    ]
+  },
+  {
+    "id": "ngc7000",
+    "name": "North America Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Cygnus",
+    "ra_deg": 314.75,
+    "dec_deg": 44.35,
+    "radius_deg": 1.5,
+    "catalogs": [
+      "NGC 7000",
+      "Caldwell 20",
+      "C 20",
+      "Sh2-117"
+    ],
+    "common_names": [
+      "North America Nebula",
+      "North American Nebula"
+    ],
+    "search_tokens": [
+      "c 20",
+      "c-20",
+      "c20",
+      "caldwell 20",
+      "caldwell-20",
+      "caldwell20",
+      "ngc 7000",
+      "ngc-7000",
+      "ngc7000",
+      "north america",
+      "north america nebula",
+      "north american",
+      "north american nebula",
+      "north-america-nebula",
+      "north-american-nebula",
+      "northamerica",
+      "northamerican",
+      "northamericanebula",
+      "northamericannebula",
+      "sh2 117",
+      "sh2-117",
+      "sh2117"
+    ]
+  },
+  {
+    "id": "cygnus-wall",
+    "name": "Cygnus Wall",
+    "type": "Emission Nebula",
+    "constellation": "Cygnus",
+    "ra_deg": 314.75,
+    "dec_deg": 43.9,
+    "radius_deg": 0.45,
+    "catalogs": [
+      "Cygnus Wall",
+      "Mexico Region",
+      "NGC 7000 Wall"
+    ],
+    "common_names": [
+      "Cygnus Wall",
+      "The Wall"
+    ],
+    "search_tokens": [
+      "cygnus wall",
+      "cygnus-wall",
+      "cygnuswall",
+      "mexico region",
+      "mexico-region",
+      "mexicoregion",
+      "ngc 7000 wall",
+      "ngc-7000-wall",
+      "ngc7000wall",
+      "the wall",
+      "the-wall",
+      "thewall"
+    ]
+  },
+  {
+    "id": "ic5070",
+    "name": "Pelican Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Cygnus",
+    "ra_deg": 312.7,
+    "dec_deg": 44.4,
+    "radius_deg": 0.75,
+    "catalogs": [
+      "IC 5070",
+      "IC 5067",
+      "Sh2-117"
+    ],
+    "common_names": [
+      "Pelican Nebula",
+      "The Pelican"
+    ],
+    "search_tokens": [
+      "ic 5067",
+      "ic 5070",
+      "ic-5067",
+      "ic-5070",
+      "ic5067",
+      "ic5070",
+      "pelican",
+      "pelican nebula",
+      "pelican-nebula",
+      "pelicannebula",
+      "sh2 117",
+      "sh2-117",
+      "sh2117",
+      "the pelican",
+      "the-pelican",
+      "thepelican"
+    ]
+  },
+  {
+    "id": "ngc6960",
+    "name": "Western Veil Nebula",
+    "type": "Supernova Remnant",
+    "constellation": "Cygnus",
+    "ra_deg": 310.85,
+    "dec_deg": 30.71,
+    "radius_deg": 0.7,
+    "catalogs": [
+      "NGC 6960",
+      "Caldwell 34",
+      "C 34",
+      "Sh2-103"
+    ],
+    "common_names": [
+      "Western Veil Nebula",
+      "Witch's Broom",
+      "Filamentary Nebula"
+    ],
+    "search_tokens": [
+      "c 34",
+      "c-34",
+      "c34",
+      "caldwell 34",
+      "caldwell-34",
+      "caldwell34",
+      "filamentary",
+      "filamentary nebula",
+      "filamentary-nebula",
+      "filamentarynebula",
+      "ngc 6960",
+      "ngc-6960",
+      "ngc6960",
+      "sh2 103",
+      "sh2-103",
+      "sh2103",
+      "western veil",
+      "western veil nebula",
+      "western-veil-nebula",
+      "westernveil",
+      "westernveilnebula",
+      "witch's broom",
+      "witch's-broom",
+      "witch'sbroom"
+    ]
+  },
+  {
+    "id": "ngc6992",
+    "name": "Eastern Veil Nebula",
+    "type": "Supernova Remnant",
+    "constellation": "Cygnus",
+    "ra_deg": 313.35,
+    "dec_deg": 31.72,
+    "radius_deg": 0.85,
+    "catalogs": [
+      "NGC 6992",
+      "NGC 6995",
+      "Caldwell 33",
+      "C 33",
+      "IC 1340"
+    ],
+    "common_names": [
+      "Eastern Veil Nebula",
+      "Network Nebula"
+    ],
+    "search_tokens": [
+      "c 33",
+      "c-33",
+      "c33",
+      "caldwell 33",
+      "caldwell-33",
+      "caldwell33",
+      "eastern veil",
+      "eastern veil nebula",
+      "eastern-veil-nebula",
+      "easternveil",
+      "easternveilnebula",
+      "ic 1340",
+      "ic-1340",
+      "ic1340",
+      "network",
+      "network nebula",
+      "network-nebula",
+      "networknebula",
+      "ngc 6992",
+      "ngc 6995",
+      "ngc-6992",
+      "ngc-6995",
+      "ngc6992",
+      "ngc6995"
+    ]
+  },
+  {
+    "id": "ngc6979",
+    "name": "Pickering's Triangle",
+    "type": "Supernova Remnant",
+    "constellation": "Cygnus",
+    "ra_deg": 311.95,
+    "dec_deg": 31.65,
+    "radius_deg": 0.45,
+    "catalogs": [
+      "NGC 6979",
+      "Pickering's Wedge",
+      "Fleming's Triangular Wisp"
+    ],
+    "common_names": [
+      "Pickering's Triangle",
+      "Pickering Triangle"
+    ],
+    "search_tokens": [
+      "fleming's triangular wisp",
+      "fleming's-triangular-wisp",
+      "fleming'striangularwisp",
+      "ngc 6979",
+      "ngc-6979",
+      "ngc6979",
+      "pickering triangle",
+      "pickering's triangle",
+      "pickering's wedge",
+      "pickering's-triangle",
+      "pickering's-wedge",
+      "pickering'striangle",
+      "pickering'swedge",
+      "pickering-triangle",
+      "pickeringtriangle"
+    ]
+  },
+  {
+    "id": "cygnus-loop",
+    "name": "Cygnus Loop",
+    "type": "Supernova Remnant",
+    "constellation": "Cygnus",
+    "ra_deg": 312.0,
+    "dec_deg": 31.0,
+    "radius_deg": 2.0,
+    "catalogs": [
+      "Cygnus Loop",
+      "Sh2-103"
+    ],
+    "common_names": [
+      "Cygnus Loop",
+      "Veil Complex"
+    ],
+    "search_tokens": [
+      "cygnus loop",
+      "cygnus-loop",
+      "cygnusloop",
+      "sh2 103",
+      "sh2-103",
+      "sh2103",
+      "veil complex",
+      "veil-complex",
+      "veilcomplex"
+    ]
+  },
+  {
+    "id": "ic1318",
+    "name": "Sadr Region (Gamma Cygni Nebula)",
+    "type": "Emission Nebula",
+    "constellation": "Cygnus",
+    "ra_deg": 305.56,
+    "dec_deg": 40.26,
+    "radius_deg": 1.8,
+    "catalogs": [
+      "IC 1318",
+      "Sh2-108"
+    ],
+    "common_names": [
+      "Sadr Region",
+      "Butterfly Nebula",
+      "Gamma Cygni Nebula"
+    ],
+    "search_tokens": [
+      "butterfly",
+      "butterfly nebula",
+      "butterfly-nebula",
+      "butterflynebula",
+      "gamma cygni",
+      "gamma cygni nebula",
+      "gamma-cygni-nebula",
+      "gammacygni",
+      "gammacygninebula",
+      "ic 1318",
+      "ic-1318",
+      "ic1318",
+      "sadr region",
+      "sadr region (gamma cygni nebula)",
+      "sadr region (gamma cygni)",
+      "sadr-region",
+      "sadr-region-(gamma-cygni-nebula)",
+      "sadrregion",
+      "sadrregion(gammacygni)",
+      "sadrregion(gammacygninebula)",
+      "sh2 108",
+      "sh2-108",
+      "sh2108"
+    ]
+  },
+  {
+    "id": "ngc6888",
+    "name": "Crescent Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Cygnus",
+    "ra_deg": 303.05,
+    "dec_deg": 38.35,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "NGC 6888",
+      "Caldwell 27",
+      "C 27",
+      "Sh2-105"
+    ],
+    "common_names": [
+      "Crescent Nebula",
+      "Euro Nebula"
+    ],
+    "search_tokens": [
+      "c 27",
+      "c-27",
+      "c27",
+      "caldwell 27",
+      "caldwell-27",
+      "caldwell27",
+      "crescent",
+      "crescent nebula",
+      "crescent-nebula",
+      "crescentnebula",
+      "euro",
+      "euro nebula",
+      "euro-nebula",
+      "euronebula",
+      "ngc 6888",
+      "ngc-6888",
+      "ngc6888",
+      "sh2 105",
+      "sh2-105",
+      "sh2105"
+    ]
+  },
+  {
+    "id": "ngc281",
+    "name": "Pacman Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Cassiopeia",
+    "ra_deg": 13.1,
+    "dec_deg": 56.62,
+    "radius_deg": 0.45,
+    "catalogs": [
+      "NGC 281",
+      "IC 11",
+      "Sh2-184"
+    ],
+    "common_names": [
+      "Pacman Nebula",
+      "Pac-Man"
+    ],
+    "search_tokens": [
+      "ic 11",
+      "ic-11",
+      "ic11",
+      "ngc 281",
+      "ngc-281",
+      "ngc281",
+      "pac man",
+      "pac-man",
+      "pacman",
+      "pacman nebula",
+      "pacman-nebula",
+      "pacmannebula",
+      "sh2 184",
+      "sh2-184",
+      "sh2184"
+    ]
+  },
+  {
+    "id": "ngc7380",
+    "name": "Wizard Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Cepheus",
+    "ra_deg": 341.8,
+    "dec_deg": 58.1,
+    "radius_deg": 0.45,
+    "catalogs": [
+      "NGC 7380",
+      "Sh2-142"
+    ],
+    "common_names": [
+      "Wizard Nebula"
+    ],
+    "search_tokens": [
+      "ngc 7380",
+      "ngc-7380",
+      "ngc7380",
+      "sh2 142",
+      "sh2-142",
+      "sh2142",
+      "wizard",
+      "wizard nebula",
+      "wizard-nebula",
+      "wizardnebula"
+    ]
+  },
+  {
+    "id": "ngc7635",
+    "name": "Bubble Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Cassiopeia",
+    "ra_deg": 350.22,
+    "dec_deg": 61.2,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "NGC 7635",
+      "Caldwell 11",
+      "C 11",
+      "Sh2-162"
+    ],
+    "common_names": [
+      "Bubble Nebula",
+      "Sharpless 162"
+    ],
+    "search_tokens": [
+      "bubble",
+      "bubble nebula",
+      "bubble-nebula",
+      "bubblenebula",
+      "c 11",
+      "c-11",
+      "c11",
+      "caldwell 11",
+      "caldwell-11",
+      "caldwell11",
+      "ngc 7635",
+      "ngc-7635",
+      "ngc7635",
+      "sh2 162",
+      "sh2-162",
+      "sh2162",
+      "sharpless 162",
+      "sharpless-162",
+      "sharpless162"
+    ]
+  },
+  {
+    "id": "ngc7538",
+    "name": "Northern Lagoon Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Cepheus",
+    "ra_deg": 348.42,
+    "dec_deg": 61.55,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "NGC 7538",
+      "Sh2-158"
+    ],
+    "common_names": [
+      "Northern Lagoon"
+    ],
+    "search_tokens": [
+      "ngc 7538",
+      "ngc-7538",
+      "ngc7538",
+      "northern lagoon",
+      "northern lagoon nebula",
+      "northern-lagoon",
+      "northern-lagoon-nebula",
+      "northernlagoon",
+      "northernlagoonnebula",
+      "sh2 158",
+      "sh2-158",
+      "sh2158"
+    ]
+  },
+  {
+    "id": "ngc7510",
+    "name": "NGC 7510 Open Cluster",
+    "type": "Open Cluster",
+    "constellation": "Cepheus",
+    "ra_deg": 347.88,
+    "dec_deg": 60.57,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "NGC 7510",
+      "Cr 454"
+    ],
+    "common_names": [
+      "Sleeping Duck Cluster",
+      "NGC 7510"
+    ],
+    "search_tokens": [
+      "cr 454",
+      "cr-454",
+      "cr454",
+      "ngc 7510",
+      "ngc 7510 open",
+      "ngc 7510 open cluster",
+      "ngc-7510",
+      "ngc-7510-open-cluster",
+      "ngc7510",
+      "ngc7510open",
+      "ngc7510opencluster",
+      "sleeping duck",
+      "sleeping duck cluster",
+      "sleeping-duck-cluster",
+      "sleepingduck",
+      "sleepingduckcluster"
+    ]
+  },
+  {
+    "id": "ngc7023",
+    "name": "Iris Nebula",
+    "type": "Reflection Nebula",
+    "constellation": "Cepheus",
+    "ra_deg": 315.38,
+    "dec_deg": 68.16,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "NGC 7023",
+      "Caldwell 4",
+      "C 4",
+      "LBN 487",
+      "vdB 139"
+    ],
+    "common_names": [
+      "Iris Nebula"
+    ],
+    "search_tokens": [
+      "c 4",
+      "c-4",
+      "c4",
+      "caldwell 4",
+      "caldwell-4",
+      "caldwell4",
+      "iris",
+      "iris nebula",
+      "iris-nebula",
+      "irisnebula",
+      "lbn 487",
+      "lbn-487",
+      "lbn487",
+      "ngc 7023",
+      "ngc-7023",
+      "ngc7023",
+      "vdb 139",
+      "vdb-139",
+      "vdb139"
+    ]
+  },
+  {
+    "id": "ic5146",
+    "name": "Cocoon Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Cygnus",
+    "ra_deg": 328.38,
+    "dec_deg": 47.27,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "IC 5146",
+      "Caldwell 19",
+      "C 19",
+      "Sh2-125"
+    ],
+    "common_names": [
+      "Cocoon Nebula"
+    ],
+    "search_tokens": [
+      "c 19",
+      "c-19",
+      "c19",
+      "caldwell 19",
+      "caldwell-19",
+      "caldwell19",
+      "cocoon",
+      "cocoon nebula",
+      "cocoon-nebula",
+      "cocoonnebula",
+      "ic 5146",
+      "ic-5146",
+      "ic5146",
+      "sh2 125",
+      "sh2-125",
+      "sh2125"
+    ]
+  },
+  {
+    "id": "sh2-240",
+    "name": "Simeis 147 (Spaghetti Nebula)",
+    "type": "Supernova Remnant",
+    "constellation": "Taurus",
+    "ra_deg": 85.1,
+    "dec_deg": 27.8,
+    "radius_deg": 1.6,
+    "catalogs": [
+      "Sh2-240",
+      "Simeis 147",
+      "Sharpless 240"
+    ],
+    "common_names": [
+      "Spaghetti Nebula",
+      "Simeis 147"
+    ],
+    "search_tokens": [
+      "sh2 240",
+      "sh2-240",
+      "sh2240",
+      "sharpless 240",
+      "sharpless-240",
+      "sharpless240",
+      "simeis 147",
+      "simeis 147 (spaghetti nebula)",
+      "simeis 147 (spaghetti)",
+      "simeis-147",
+      "simeis-147-(spaghetti-nebula)",
+      "simeis147",
+      "simeis147(spaghetti)",
+      "simeis147(spaghettinebula)",
+      "spaghetti",
+      "spaghetti nebula",
+      "spaghetti-nebula",
+      "spaghettinebula"
+    ]
+  },
+  {
+    "id": "b33",
+    "name": "Horsehead Nebula",
+    "type": "Dark Nebula",
+    "constellation": "Orion",
+    "ra_deg": 85.24,
+    "dec_deg": -2.46,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "Barnard 33",
+      "B 33",
+      "IC 434"
+    ],
+    "common_names": [
+      "Horsehead Nebula",
+      "Horsehead"
+    ],
+    "search_tokens": [
+      "b 33",
+      "b-33",
+      "b33",
+      "barnard 33",
+      "barnard-33",
+      "barnard33",
+      "horsehead",
+      "horsehead nebula",
+      "horsehead-nebula",
+      "horseheadnebula",
+      "ic 434",
+      "ic-434",
+      "ic434"
+    ]
+  },
+  {
+    "id": "ngc2024",
+    "name": "Flame Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Orion",
+    "ra_deg": 85.43,
+    "dec_deg": -1.86,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "NGC 2024",
+      "Sh2-277"
+    ],
+    "common_names": [
+      "Flame Nebula",
+      "Tank Track Nebula"
+    ],
+    "search_tokens": [
+      "flame",
+      "flame nebula",
+      "flame-nebula",
+      "flamenebula",
+      "ngc 2024",
+      "ngc-2024",
+      "ngc2024",
+      "sh2 277",
+      "sh2-277",
+      "sh2277",
+      "tank track",
+      "tank track nebula",
+      "tank-track-nebula",
+      "tanktrack",
+      "tanktracknebula"
+    ]
+  },
+  {
+    "id": "ngc1977",
+    "name": "Running Man Nebula",
+    "type": "Reflection Nebula",
+    "constellation": "Orion",
+    "ra_deg": 83.82,
+    "dec_deg": -4.82,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "NGC 1977",
+      "Sh2-279"
+    ],
+    "common_names": [
+      "Running Man Nebula",
+      "Running Man"
+    ],
+    "search_tokens": [
+      "ngc 1977",
+      "ngc-1977",
+      "ngc1977",
+      "running man",
+      "running man nebula",
+      "running-man",
+      "running-man-nebula",
+      "runningman",
+      "runningmannebula",
+      "sh2 279",
+      "sh2-279",
+      "sh2279"
+    ]
+  },
+  {
+    "id": "ngc2237",
+    "name": "Rosette Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Monoceros",
+    "ra_deg": 97.98,
+    "dec_deg": 4.95,
+    "radius_deg": 1.1,
+    "catalogs": [
+      "NGC 2237",
+      "NGC 2244",
+      "Caldwell 49",
+      "C 49",
+      "Sh2-275"
+    ],
+    "common_names": [
+      "Rosette Nebula",
+      "Skull Nebula"
+    ],
+    "search_tokens": [
+      "c 49",
+      "c-49",
+      "c49",
+      "caldwell 49",
+      "caldwell-49",
+      "caldwell49",
+      "ngc 2237",
+      "ngc 2244",
+      "ngc-2237",
+      "ngc-2244",
+      "ngc2237",
+      "ngc2244",
+      "rosette",
+      "rosette nebula",
+      "rosette-nebula",
+      "rosettenebula",
+      "sh2 275",
+      "sh2-275",
+      "sh2275",
+      "skull",
+      "skull nebula",
+      "skull-nebula",
+      "skullnebula"
+    ]
+  },
+  {
+    "id": "ngc2174",
+    "name": "Monkey Head Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Orion",
+    "ra_deg": 92.48,
+    "dec_deg": 20.5,
+    "radius_deg": 0.45,
+    "catalogs": [
+      "NGC 2174",
+      "Sh2-252"
+    ],
+    "common_names": [
+      "Monkey Head Nebula",
+      "Monkey Head"
+    ],
+    "search_tokens": [
+      "monkey head",
+      "monkey head nebula",
+      "monkey-head",
+      "monkey-head-nebula",
+      "monkeyhead",
+      "monkeyheadnebula",
+      "ngc 2174",
+      "ngc-2174",
+      "ngc2174",
+      "sh2 252",
+      "sh2-252",
+      "sh2252"
+    ]
+  },
+  {
+    "id": "ngc2264",
+    "name": "Cone Nebula & Christmas Tree",
+    "type": "Emission Nebula",
+    "constellation": "Monoceros",
+    "ra_deg": 100.24,
+    "dec_deg": 9.9,
+    "radius_deg": 0.6,
+    "catalogs": [
+      "NGC 2264",
+      "Sh2-273"
+    ],
+    "common_names": [
+      "Cone Nebula",
+      "Christmas Tree Cluster",
+      "Fox Fur Nebula"
+    ],
+    "search_tokens": [
+      "christmas tree",
+      "christmas tree cluster",
+      "christmas-tree-cluster",
+      "christmastree",
+      "christmastreecluster",
+      "cone",
+      "cone & christmas tree",
+      "cone nebula",
+      "cone nebula & christmas tree",
+      "cone&christmastree",
+      "cone-nebula",
+      "cone-nebula-&-christmas-tree",
+      "conenebula",
+      "conenebula&christmastree",
+      "fox fur",
+      "fox fur nebula",
+      "fox-fur-nebula",
+      "foxfur",
+      "foxfurnebula",
+      "ngc 2264",
+      "ngc-2264",
+      "ngc2264",
+      "sh2 273",
+      "sh2-273",
+      "sh2273"
+    ]
+  },
+  {
+    "id": "ngc2359",
+    "name": "Thor's Helmet",
+    "type": "Emission Nebula",
+    "constellation": "Canis Major",
+    "ra_deg": 109.65,
+    "dec_deg": -13.2,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "NGC 2359",
+      "Sh2-298"
+    ],
+    "common_names": [
+      "Thor's Helmet",
+      "Duck Nebula"
+    ],
+    "search_tokens": [
+      "duck",
+      "duck nebula",
+      "duck-nebula",
+      "ducknebula",
+      "ngc 2359",
+      "ngc-2359",
+      "ngc2359",
+      "sh2 298",
+      "sh2-298",
+      "sh2298",
+      "thor's helmet",
+      "thor's-helmet",
+      "thor'shelmet"
+    ]
+  },
+  {
+    "id": "ngc1499",
+    "name": "California Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Perseus",
+    "ra_deg": 60.8,
+    "dec_deg": 36.42,
+    "radius_deg": 1.4,
+    "catalogs": [
+      "NGC 1499",
+      "Sh2-220"
+    ],
+    "common_names": [
+      "California Nebula"
+    ],
+    "search_tokens": [
+      "california",
+      "california nebula",
+      "california-nebula",
+      "californianebula",
+      "ngc 1499",
+      "ngc-1499",
+      "ngc1499",
+      "sh2 220",
+      "sh2-220",
+      "sh2220"
+    ]
+  },
+  {
+    "id": "m45-maia",
+    "name": "Maia Nebula (NGC 1432)",
+    "type": "Reflection Nebula",
+    "constellation": "Taurus",
+    "ra_deg": 56.48,
+    "dec_deg": 24.37,
+    "radius_deg": 0.3,
+    "catalogs": [
+      "NGC 1432"
+    ],
+    "common_names": [
+      "Maia Nebula"
+    ],
+    "search_tokens": [
+      "maia",
+      "maia (ngc 1432)",
+      "maia nebula",
+      "maia nebula (ngc 1432)",
+      "maia(ngc1432)",
+      "maia-nebula",
+      "maia-nebula-(ngc-1432)",
+      "maianebula",
+      "maianebula(ngc1432)",
+      "ngc 1432",
+      "ngc-1432",
+      "ngc1432"
+    ]
+  },
+  {
+    "id": "m45-merope",
+    "name": "Merope Nebula (NGC 1435)",
+    "type": "Reflection Nebula",
+    "constellation": "Taurus",
+    "ra_deg": 56.75,
+    "dec_deg": 23.7,
+    "radius_deg": 0.3,
+    "catalogs": [
+      "NGC 1435"
+    ],
+    "common_names": [
+      "Merope Nebula",
+      "Tempel's Nebula"
+    ],
+    "search_tokens": [
+      "merope",
+      "merope (ngc 1435)",
+      "merope nebula",
+      "merope nebula (ngc 1435)",
+      "merope(ngc1435)",
+      "merope-nebula",
+      "merope-nebula-(ngc-1435)",
+      "meropenebula",
+      "meropenebula(ngc1435)",
+      "ngc 1435",
+      "ngc-1435",
+      "ngc1435",
+      "tempel's",
+      "tempel's nebula",
+      "tempel's-nebula",
+      "tempel'snebula"
+    ]
+  },
+  {
+    "id": "m1",
+    "name": "Crab Nebula",
+    "type": "Supernova Remnant",
+    "constellation": "Taurus",
+    "ra_deg": 83.63,
+    "dec_deg": 22.01,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "NGC 1952",
+      "M1",
+      "Messier 1",
+      "M 1",
+      "Taurus A"
+    ],
+    "common_names": [
+      "Crab Nebula"
+    ],
+    "search_tokens": [
+      "crab",
+      "crab nebula",
+      "crab-nebula",
+      "crabnebula",
+      "m 1",
+      "m-1",
+      "m1",
+      "messier 1",
+      "messier-1",
+      "messier1",
+      "ngc 1952",
+      "ngc-1952",
+      "ngc1952",
+      "taurus a",
+      "taurus-a",
+      "taurusa"
+    ]
+  },
+  {
+    "id": "m2",
+    "name": "Messier 2",
+    "type": "Globular Cluster",
+    "constellation": "Aquarius",
+    "ra_deg": 323.36,
+    "dec_deg": -0.82,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "Messier 2",
+      "M2",
+      "NGC 7089",
+      "M 2"
+    ],
+    "common_names": [
+      "Messier 2"
+    ],
+    "search_tokens": [
+      "m 2",
+      "m-2",
+      "m2",
+      "messier 2",
+      "messier-2",
+      "messier2",
+      "ngc 7089",
+      "ngc-7089",
+      "ngc7089"
+    ]
+  },
+  {
+    "id": "m3",
+    "name": "Messier 3",
+    "type": "Globular Cluster",
+    "constellation": "Canes Venatici",
+    "ra_deg": 205.55,
+    "dec_deg": 28.38,
+    "radius_deg": 0.3,
+    "catalogs": [
+      "NGC 5272",
+      "M 3",
+      "M3",
+      "Messier 3"
+    ],
+    "common_names": [
+      "Messier 3"
+    ],
+    "search_tokens": [
+      "m 3",
+      "m-3",
+      "m3",
+      "messier 3",
+      "messier-3",
+      "messier3",
+      "ngc 5272",
+      "ngc-5272",
+      "ngc5272"
+    ]
+  },
+  {
+    "id": "m4",
+    "name": "Messier 4",
+    "type": "Globular Cluster",
+    "constellation": "Scorpius",
+    "ra_deg": 245.9,
+    "dec_deg": -26.53,
+    "radius_deg": 0.45,
+    "catalogs": [
+      "M 4",
+      "M4",
+      "NGC 6121",
+      "Messier 4"
+    ],
+    "common_names": [
+      "Messier 4"
+    ],
+    "search_tokens": [
+      "m 4",
+      "m-4",
+      "m4",
+      "messier 4",
+      "messier-4",
+      "messier4",
+      "ngc 6121",
+      "ngc-6121",
+      "ngc6121"
+    ]
+  },
+  {
+    "id": "m5",
+    "name": "Messier 5",
+    "type": "Globular Cluster",
+    "constellation": "Serpens",
+    "ra_deg": 229.64,
+    "dec_deg": 2.08,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "Messier 5",
+      "M5",
+      "M 5",
+      "NGC 5904"
+    ],
+    "common_names": [
+      "Messier 5"
+    ],
+    "search_tokens": [
+      "m 5",
+      "m-5",
+      "m5",
+      "messier 5",
+      "messier-5",
+      "messier5",
+      "ngc 5904",
+      "ngc-5904",
+      "ngc5904"
+    ]
+  },
+  {
+    "id": "m6",
+    "name": "Butterfly Cluster",
+    "type": "Open Cluster",
+    "constellation": "Scorpius",
+    "ra_deg": 265.05,
+    "dec_deg": -32.22,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "M6",
+      "NGC 6405",
+      "M 6",
+      "Messier 6"
+    ],
+    "common_names": [
+      "Butterfly Cluster"
+    ],
+    "search_tokens": [
+      "butterfly",
+      "butterfly cluster",
+      "butterfly-cluster",
+      "butterflycluster",
+      "m 6",
+      "m-6",
+      "m6",
+      "messier 6",
+      "messier-6",
+      "messier6",
+      "ngc 6405",
+      "ngc-6405",
+      "ngc6405"
+    ]
+  },
+  {
+    "id": "m7",
+    "name": "Ptolemy's Cluster",
+    "type": "Open Cluster",
+    "constellation": "Scorpius",
+    "ra_deg": 268.46,
+    "dec_deg": -34.82,
+    "radius_deg": 0.65,
+    "catalogs": [
+      "Messier 7",
+      "M 7",
+      "NGC 6475",
+      "M7"
+    ],
+    "common_names": [
+      "Ptolemy's Cluster"
+    ],
+    "search_tokens": [
+      "m 7",
+      "m-7",
+      "m7",
+      "messier 7",
+      "messier-7",
+      "messier7",
+      "ngc 6475",
+      "ngc-6475",
+      "ngc6475",
+      "ptolemy's",
+      "ptolemy's cluster",
+      "ptolemy's-cluster",
+      "ptolemy'scluster"
+    ]
+  },
+  {
+    "id": "m8",
+    "name": "Lagoon Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Sagittarius",
+    "ra_deg": 270.92,
+    "dec_deg": -24.38,
+    "radius_deg": 0.85,
+    "catalogs": [
+      "Sh2-25",
+      "M8",
+      "Messier 8",
+      "NGC 6523",
+      "M 8"
+    ],
+    "common_names": [
+      "Lagoon Nebula"
+    ],
+    "search_tokens": [
+      "lagoon",
+      "lagoon nebula",
+      "lagoon-nebula",
+      "lagoonnebula",
+      "m 8",
+      "m-8",
+      "m8",
+      "messier 8",
+      "messier-8",
+      "messier8",
+      "ngc 6523",
+      "ngc-6523",
+      "ngc6523",
+      "sh2 25",
+      "sh2-25",
+      "sh225"
+    ]
+  },
+  {
+    "id": "m9",
+    "name": "Messier 9",
+    "type": "Globular Cluster",
+    "constellation": "Ophiuchus",
+    "ra_deg": 259.8,
+    "dec_deg": -18.52,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "NGC 6333",
+      "Messier 9",
+      "M9",
+      "M 9"
+    ],
+    "common_names": [
+      "Messier 9"
+    ],
+    "search_tokens": [
+      "m 9",
+      "m-9",
+      "m9",
+      "messier 9",
+      "messier-9",
+      "messier9",
+      "ngc 6333",
+      "ngc-6333",
+      "ngc6333"
+    ]
+  },
+  {
+    "id": "m10",
+    "name": "Messier 10",
+    "type": "Globular Cluster",
+    "constellation": "Ophiuchus",
+    "ra_deg": 254.29,
+    "dec_deg": -4.1,
+    "radius_deg": 0.3,
+    "catalogs": [
+      "Messier 10",
+      "M10",
+      "M 10",
+      "NGC 6254"
+    ],
+    "common_names": [
+      "Messier 10"
+    ],
+    "search_tokens": [
+      "m 10",
+      "m-10",
+      "m10",
+      "messier 10",
+      "messier-10",
+      "messier10",
+      "ngc 6254",
+      "ngc-6254",
+      "ngc6254"
+    ]
+  },
+  {
+    "id": "m11",
+    "name": "Wild Duck Cluster",
+    "type": "Open Cluster",
+    "constellation": "Scutum",
+    "ra_deg": 282.77,
+    "dec_deg": -6.27,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "NGC 6705",
+      "Messier 11",
+      "M11",
+      "M 11"
+    ],
+    "common_names": [
+      "Wild Duck Cluster"
+    ],
+    "search_tokens": [
+      "m 11",
+      "m-11",
+      "m11",
+      "messier 11",
+      "messier-11",
+      "messier11",
+      "ngc 6705",
+      "ngc-6705",
+      "ngc6705",
+      "wild duck",
+      "wild duck cluster",
+      "wild-duck-cluster",
+      "wildduck",
+      "wildduckcluster"
+    ]
+  },
+  {
+    "id": "m12",
+    "name": "Messier 12",
+    "type": "Globular Cluster",
+    "constellation": "Ophiuchus",
+    "ra_deg": 251.81,
+    "dec_deg": -1.95,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "M12",
+      "NGC 6218",
+      "Messier 12",
+      "M 12"
+    ],
+    "common_names": [
+      "Messier 12"
+    ],
+    "search_tokens": [
+      "m 12",
+      "m-12",
+      "m12",
+      "messier 12",
+      "messier-12",
+      "messier12",
+      "ngc 6218",
+      "ngc-6218",
+      "ngc6218"
+    ]
+  },
+  {
+    "id": "m13",
+    "name": "Great Hercules Cluster",
+    "type": "Globular Cluster",
+    "constellation": "Hercules",
+    "ra_deg": 250.42,
+    "dec_deg": 36.46,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "M 13",
+      "M13",
+      "NGC 6205",
+      "Messier 13"
+    ],
+    "common_names": [
+      "Great Hercules Cluster"
+    ],
+    "search_tokens": [
+      "great hercules",
+      "great hercules cluster",
+      "great-hercules-cluster",
+      "greathercules",
+      "greatherculescluster",
+      "m 13",
+      "m-13",
+      "m13",
+      "messier 13",
+      "messier-13",
+      "messier13",
+      "ngc 6205",
+      "ngc-6205",
+      "ngc6205"
+    ]
+  },
+  {
+    "id": "m14",
+    "name": "Messier 14",
+    "type": "Globular Cluster",
+    "constellation": "Ophiuchus",
+    "ra_deg": 264.4,
+    "dec_deg": -3.25,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "M14",
+      "NGC 6402",
+      "Messier 14",
+      "M 14"
+    ],
+    "common_names": [
+      "Messier 14"
+    ],
+    "search_tokens": [
+      "m 14",
+      "m-14",
+      "m14",
+      "messier 14",
+      "messier-14",
+      "messier14",
+      "ngc 6402",
+      "ngc-6402",
+      "ngc6402"
+    ]
+  },
+  {
+    "id": "m15",
+    "name": "Great Pegasus Cluster",
+    "type": "Globular Cluster",
+    "constellation": "Pegasus",
+    "ra_deg": 322.49,
+    "dec_deg": 12.17,
+    "radius_deg": 0.3,
+    "catalogs": [
+      "NGC 7078",
+      "Messier 15",
+      "M15",
+      "M 15"
+    ],
+    "common_names": [
+      "Great Pegasus Cluster"
+    ],
+    "search_tokens": [
+      "great pegasus",
+      "great pegasus cluster",
+      "great-pegasus-cluster",
+      "greatpegasus",
+      "greatpegasuscluster",
+      "m 15",
+      "m-15",
+      "m15",
+      "messier 15",
+      "messier-15",
+      "messier15",
+      "ngc 7078",
+      "ngc-7078",
+      "ngc7078"
+    ]
+  },
+  {
+    "id": "m16",
+    "name": "Eagle Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Serpens",
+    "ra_deg": 274.7,
+    "dec_deg": -13.79,
+    "radius_deg": 0.6,
+    "catalogs": [
+      "Sh2-49",
+      "Messier 16",
+      "NGC 6611",
+      "M 16",
+      "Pillars of Creation",
+      "M16"
+    ],
+    "common_names": [
+      "Star Queen Nebula",
+      "Eagle Nebula"
+    ],
+    "search_tokens": [
+      "eagle",
+      "eagle nebula",
+      "eagle-nebula",
+      "eaglenebula",
+      "m 16",
+      "m-16",
+      "m16",
+      "messier 16",
+      "messier-16",
+      "messier16",
+      "ngc 6611",
+      "ngc-6611",
+      "ngc6611",
+      "pillars of creation",
+      "pillars-of-creation",
+      "pillarsofcreation",
+      "sh2 49",
+      "sh2-49",
+      "sh249",
+      "star queen",
+      "star queen nebula",
+      "star-queen-nebula",
+      "starqueen",
+      "starqueennebula"
+    ]
+  },
+  {
+    "id": "m17",
+    "name": "Omega Nebula (Swan / Horseshoe)",
+    "type": "Emission Nebula",
+    "constellation": "Sagittarius",
+    "ra_deg": 275.2,
+    "dec_deg": -16.18,
+    "radius_deg": 0.45,
+    "catalogs": [
+      "Sh2-45",
+      "Messier 17",
+      "M 17",
+      "NGC 6618",
+      "M17"
+    ],
+    "common_names": [
+      "Swan Nebula",
+      "Horseshoe Nebula",
+      "Omega Nebula (Swan / Horseshoe)"
+    ],
+    "search_tokens": [
+      "horseshoe",
+      "horseshoe nebula",
+      "horseshoe-nebula",
+      "horseshoenebula",
+      "m 17",
+      "m-17",
+      "m17",
+      "messier 17",
+      "messier-17",
+      "messier17",
+      "ngc 6618",
+      "ngc-6618",
+      "ngc6618",
+      "omega (swan / horseshoe)",
+      "omega nebula (swan / horseshoe)",
+      "omega(swan/horseshoe)",
+      "omega-nebula-(swan-/-horseshoe)",
+      "omeganebula(swan/horseshoe)",
+      "sh2 45",
+      "sh2-45",
+      "sh245",
+      "swan",
+      "swan nebula",
+      "swan-nebula",
+      "swannebula"
+    ]
+  },
+  {
+    "id": "m18",
+    "name": "Black Swan Cluster",
+    "type": "Open Cluster",
+    "constellation": "Sagittarius",
+    "ra_deg": 274.98,
+    "dec_deg": -17.1,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "M18",
+      "NGC 6613",
+      "Messier 18",
+      "M 18"
+    ],
+    "common_names": [
+      "Black Swan Cluster"
+    ],
+    "search_tokens": [
+      "black swan",
+      "black swan cluster",
+      "black-swan-cluster",
+      "blackswan",
+      "blackswancluster",
+      "m 18",
+      "m-18",
+      "m18",
+      "messier 18",
+      "messier-18",
+      "messier18",
+      "ngc 6613",
+      "ngc-6613",
+      "ngc6613"
+    ]
+  },
+  {
+    "id": "m19",
+    "name": "Messier 19",
+    "type": "Globular Cluster",
+    "constellation": "Ophiuchus",
+    "ra_deg": 255.66,
+    "dec_deg": -26.27,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "Messier 19",
+      "M 19",
+      "M19",
+      "NGC 6273"
+    ],
+    "common_names": [
+      "Messier 19"
+    ],
+    "search_tokens": [
+      "m 19",
+      "m-19",
+      "m19",
+      "messier 19",
+      "messier-19",
+      "messier19",
+      "ngc 6273",
+      "ngc-6273",
+      "ngc6273"
+    ]
+  },
+  {
+    "id": "m20",
+    "name": "Trifid Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Sagittarius",
+    "ra_deg": 270.63,
+    "dec_deg": -23.03,
+    "radius_deg": 0.45,
+    "catalogs": [
+      "M20",
+      "M 20",
+      "Messier 20",
+      "Sh2-30",
+      "NGC 6514"
+    ],
+    "common_names": [
+      "Trifid Nebula"
+    ],
+    "search_tokens": [
+      "m 20",
+      "m-20",
+      "m20",
+      "messier 20",
+      "messier-20",
+      "messier20",
+      "ngc 6514",
+      "ngc-6514",
+      "ngc6514",
+      "sh2 30",
+      "sh2-30",
+      "sh230",
+      "trifid",
+      "trifid nebula",
+      "trifid-nebula",
+      "trifidnebula"
+    ]
+  },
+  {
+    "id": "m21",
+    "name": "Webb's Cross Cluster",
+    "type": "Open Cluster",
+    "constellation": "Sagittarius",
+    "ra_deg": 271.17,
+    "dec_deg": -22.5,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "NGC 6531",
+      "M 21",
+      "Messier 21",
+      "M21"
+    ],
+    "common_names": [
+      "Webb's Cross Cluster"
+    ],
+    "search_tokens": [
+      "m 21",
+      "m-21",
+      "m21",
+      "messier 21",
+      "messier-21",
+      "messier21",
+      "ngc 6531",
+      "ngc-6531",
+      "ngc6531",
+      "webb's cross",
+      "webb's cross cluster",
+      "webb's-cross-cluster",
+      "webb'scross",
+      "webb'scrosscluster"
+    ]
+  },
+  {
+    "id": "m22",
+    "name": "Sagittarius Cluster",
+    "type": "Globular Cluster",
+    "constellation": "Sagittarius",
+    "ra_deg": 279.1,
+    "dec_deg": -23.9,
+    "radius_deg": 0.45,
+    "catalogs": [
+      "NGC 6656",
+      "Messier 22",
+      "M22",
+      "M 22"
+    ],
+    "common_names": [
+      "Sagittarius Cluster"
+    ],
+    "search_tokens": [
+      "m 22",
+      "m-22",
+      "m22",
+      "messier 22",
+      "messier-22",
+      "messier22",
+      "ngc 6656",
+      "ngc-6656",
+      "ngc6656",
+      "sagittarius",
+      "sagittarius cluster",
+      "sagittarius-cluster",
+      "sagittariuscluster"
+    ]
+  },
+  {
+    "id": "m23",
+    "name": "Messier 23",
+    "type": "Open Cluster",
+    "constellation": "Sagittarius",
+    "ra_deg": 269.23,
+    "dec_deg": -19.02,
+    "radius_deg": 0.4,
+    "catalogs": [
+      "NGC 6494",
+      "M 23",
+      "Messier 23",
+      "M23"
+    ],
+    "common_names": [
+      "Messier 23"
+    ],
+    "search_tokens": [
+      "m 23",
+      "m-23",
+      "m23",
+      "messier 23",
+      "messier-23",
+      "messier23",
+      "ngc 6494",
+      "ngc-6494",
+      "ngc6494"
+    ]
+  },
+  {
+    "id": "m24",
+    "name": "Small Sagittarius Star Cloud",
+    "type": "Open Cluster",
+    "constellation": "Sagittarius",
+    "ra_deg": 274.22,
+    "dec_deg": -18.48,
+    "radius_deg": 1.25,
+    "catalogs": [
+      "Messier 24",
+      "M 24",
+      "NGC 6603",
+      "M24"
+    ],
+    "common_names": [
+      "Small Sagittarius Star Cloud"
+    ],
+    "search_tokens": [
+      "m 24",
+      "m-24",
+      "m24",
+      "messier 24",
+      "messier-24",
+      "messier24",
+      "ngc 6603",
+      "ngc-6603",
+      "ngc6603",
+      "small sagittarius star cloud",
+      "small-sagittarius-star-cloud",
+      "smallsagittariusstarcloud"
+    ]
+  },
+  {
+    "id": "m25",
+    "name": "Messier 25",
+    "type": "Open Cluster",
+    "constellation": "Sagittarius",
+    "ra_deg": 277.92,
+    "dec_deg": -19.12,
+    "radius_deg": 0.45,
+    "catalogs": [
+      "Messier 25",
+      "IC 4725",
+      "M 25",
+      "M25"
+    ],
+    "common_names": [
+      "Messier 25"
+    ],
+    "search_tokens": [
+      "ic 4725",
+      "ic-4725",
+      "ic4725",
+      "m 25",
+      "m-25",
+      "m25",
+      "messier 25",
+      "messier-25",
+      "messier25"
+    ]
+  },
+  {
+    "id": "m26",
+    "name": "Messier 26",
+    "type": "Open Cluster",
+    "constellation": "Scutum",
+    "ra_deg": 281.3,
+    "dec_deg": -9.38,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "M 26",
+      "Messier 26",
+      "NGC 6694",
+      "M26"
+    ],
+    "common_names": [
+      "Messier 26"
+    ],
+    "search_tokens": [
+      "m 26",
+      "m-26",
+      "m26",
+      "messier 26",
+      "messier-26",
+      "messier26",
+      "ngc 6694",
+      "ngc-6694",
+      "ngc6694"
+    ]
+  },
+  {
+    "id": "m27",
+    "name": "Dumbbell Nebula",
+    "type": "Planetary Nebula",
+    "constellation": "Vulpecula",
+    "ra_deg": 299.9,
+    "dec_deg": 22.72,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "Messier 27",
+      "M 27",
+      "NGC 6853",
+      "M27"
+    ],
+    "common_names": [
+      "Apple Core Nebula",
+      "Dumbbell Nebula"
+    ],
+    "search_tokens": [
+      "apple core",
+      "apple core nebula",
+      "apple-core-nebula",
+      "applecore",
+      "applecorenebula",
+      "dumbbell",
+      "dumbbell nebula",
+      "dumbbell-nebula",
+      "dumbbellnebula",
+      "m 27",
+      "m-27",
+      "m27",
+      "messier 27",
+      "messier-27",
+      "messier27",
+      "ngc 6853",
+      "ngc-6853",
+      "ngc6853"
+    ]
+  },
+  {
+    "id": "m28",
+    "name": "Messier 28",
+    "type": "Globular Cluster",
+    "constellation": "Sagittarius",
+    "ra_deg": 276.14,
+    "dec_deg": -24.87,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "M28",
+      "NGC 6626",
+      "Messier 28",
+      "M 28"
+    ],
+    "common_names": [
+      "Messier 28"
+    ],
+    "search_tokens": [
+      "m 28",
+      "m-28",
+      "m28",
+      "messier 28",
+      "messier-28",
+      "messier28",
+      "ngc 6626",
+      "ngc-6626",
+      "ngc6626"
+    ]
+  },
+  {
+    "id": "m29",
+    "name": "Cooling Tower Cluster",
+    "type": "Open Cluster",
+    "constellation": "Cygnus",
+    "ra_deg": 305.83,
+    "dec_deg": 38.52,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "Messier 29",
+      "M 29",
+      "NGC 6913",
+      "M29"
+    ],
+    "common_names": [
+      "Cooling Tower Cluster"
+    ],
+    "search_tokens": [
+      "cooling tower",
+      "cooling tower cluster",
+      "cooling-tower-cluster",
+      "coolingtower",
+      "coolingtowercluster",
+      "m 29",
+      "m-29",
+      "m29",
+      "messier 29",
+      "messier-29",
+      "messier29",
+      "ngc 6913",
+      "ngc-6913",
+      "ngc6913"
+    ]
+  },
+  {
+    "id": "m30",
+    "name": "Messier 30",
+    "type": "Globular Cluster",
+    "constellation": "Capricornus",
+    "ra_deg": 325.09,
+    "dec_deg": -23.18,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "M 30",
+      "NGC 7099",
+      "M30",
+      "Messier 30"
+    ],
+    "common_names": [
+      "Messier 30"
+    ],
+    "search_tokens": [
+      "m 30",
+      "m-30",
+      "m30",
+      "messier 30",
+      "messier-30",
+      "messier30",
+      "ngc 7099",
+      "ngc-7099",
+      "ngc7099"
+    ]
+  },
+  {
+    "id": "m31",
+    "name": "Andromeda Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Andromeda",
+    "ra_deg": 10.68,
+    "dec_deg": 41.27,
+    "radius_deg": 2.0,
+    "catalogs": [
+      "NGC 224",
+      "M31",
+      "M 31",
+      "UGC 454",
+      "Messier 31"
+    ],
+    "common_names": [
+      "Great Nebula in Andromeda",
+      "Andromeda Galaxy"
+    ],
+    "search_tokens": [
+      "andromeda",
+      "andromeda galaxy",
+      "andromeda-galaxy",
+      "andromedagalaxy",
+      "great in andromeda",
+      "great nebula in andromeda",
+      "great-nebula-in-andromeda",
+      "greatinandromeda",
+      "greatnebulainandromeda",
+      "m 31",
+      "m-31",
+      "m31",
+      "messier 31",
+      "messier-31",
+      "messier31",
+      "ngc 224",
+      "ngc-224",
+      "ngc224",
+      "ugc 454",
+      "ugc-454",
+      "ugc454"
+    ]
+  },
+  {
+    "id": "m32",
+    "name": "Le Gentil (M 32)",
+    "type": "Elliptical Galaxy",
+    "constellation": "Andromeda",
+    "ra_deg": 10.67,
+    "dec_deg": 40.87,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "M32",
+      "NGC 221",
+      "Messier 32",
+      "M31 Satellite",
+      "M 32"
+    ],
+    "common_names": [
+      "Le Gentil (M 32)"
+    ],
+    "search_tokens": [
+      "le gentil (m 32)",
+      "le-gentil-(m-32)",
+      "legentil(m32)",
+      "m 32",
+      "m-32",
+      "m31 satellite",
+      "m31-satellite",
+      "m31satellite",
+      "m32",
+      "messier 32",
+      "messier-32",
+      "messier32",
+      "ngc 221",
+      "ngc-221",
+      "ngc221"
+    ]
+  },
+  {
+    "id": "m33",
+    "name": "Triangulum Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Triangulum",
+    "ra_deg": 23.46,
+    "dec_deg": 30.66,
+    "radius_deg": 0.9,
+    "catalogs": [
+      "M33",
+      "NGC 598",
+      "M 33",
+      "UGC 1117",
+      "Messier 33"
+    ],
+    "common_names": [
+      "Pinwheel Galaxy (Triangulum)",
+      "Triangulum Galaxy"
+    ],
+    "search_tokens": [
+      "m 33",
+      "m-33",
+      "m33",
+      "messier 33",
+      "messier-33",
+      "messier33",
+      "ngc 598",
+      "ngc-598",
+      "ngc598",
+      "pinwheel (triangulum)",
+      "pinwheel galaxy (triangulum)",
+      "pinwheel(triangulum)",
+      "pinwheel-galaxy-(triangulum)",
+      "pinwheelgalaxy(triangulum)",
+      "triangulum",
+      "triangulum galaxy",
+      "triangulum-galaxy",
+      "triangulumgalaxy",
+      "ugc 1117",
+      "ugc-1117",
+      "ugc1117"
+    ]
+  },
+  {
+    "id": "m34",
+    "name": "Spiral Cluster",
+    "type": "Open Cluster",
+    "constellation": "Perseus",
+    "ra_deg": 40.5,
+    "dec_deg": 42.78,
+    "radius_deg": 0.4,
+    "catalogs": [
+      "NGC 1039",
+      "M34",
+      "Messier 34",
+      "M 34"
+    ],
+    "common_names": [
+      "Spiral Cluster"
+    ],
+    "search_tokens": [
+      "m 34",
+      "m-34",
+      "m34",
+      "messier 34",
+      "messier-34",
+      "messier34",
+      "ngc 1039",
+      "ngc-1039",
+      "ngc1039",
+      "spiral",
+      "spiral cluster",
+      "spiral-cluster",
+      "spiralcluster"
+    ]
+  },
+  {
+    "id": "m35",
+    "name": "Shoe-Buckle Cluster",
+    "type": "Open Cluster",
+    "constellation": "Gemini",
+    "ra_deg": 92.22,
+    "dec_deg": 24.33,
+    "radius_deg": 0.45,
+    "catalogs": [
+      "M 35",
+      "NGC 2168",
+      "Messier 35",
+      "M35"
+    ],
+    "common_names": [
+      "Shoe-Buckle Cluster"
+    ],
+    "search_tokens": [
+      "m 35",
+      "m-35",
+      "m35",
+      "messier 35",
+      "messier-35",
+      "messier35",
+      "ngc 2168",
+      "ngc-2168",
+      "ngc2168",
+      "shoe buckle cluster",
+      "shoe-buckle",
+      "shoe-buckle cluster",
+      "shoe-buckle-cluster",
+      "shoebuckle",
+      "shoebucklecluster"
+    ]
+  },
+  {
+    "id": "m36",
+    "name": "Pinwheel Cluster",
+    "type": "Open Cluster",
+    "constellation": "Auriga",
+    "ra_deg": 84.05,
+    "dec_deg": 34.14,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "Messier 36",
+      "NGC 1960",
+      "M 36",
+      "M36"
+    ],
+    "common_names": [
+      "Pinwheel Cluster"
+    ],
+    "search_tokens": [
+      "m 36",
+      "m-36",
+      "m36",
+      "messier 36",
+      "messier-36",
+      "messier36",
+      "ngc 1960",
+      "ngc-1960",
+      "ngc1960",
+      "pinwheel",
+      "pinwheel cluster",
+      "pinwheel-cluster",
+      "pinwheelcluster"
+    ]
+  },
+  {
+    "id": "m37",
+    "name": "Messier 37",
+    "type": "Open Cluster",
+    "constellation": "Auriga",
+    "ra_deg": 88.08,
+    "dec_deg": 32.55,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "M37",
+      "Messier 37",
+      "NGC 2099",
+      "M 37"
+    ],
+    "common_names": [
+      "Messier 37"
+    ],
+    "search_tokens": [
+      "m 37",
+      "m-37",
+      "m37",
+      "messier 37",
+      "messier-37",
+      "messier37",
+      "ngc 2099",
+      "ngc-2099",
+      "ngc2099"
+    ]
+  },
+  {
+    "id": "m38",
+    "name": "Starfish Cluster",
+    "type": "Open Cluster",
+    "constellation": "Auriga",
+    "ra_deg": 82.17,
+    "dec_deg": 35.85,
+    "radius_deg": 0.3,
+    "catalogs": [
+      "Messier 38",
+      "M 38",
+      "NGC 1912",
+      "M38"
+    ],
+    "common_names": [
+      "Starfish Cluster"
+    ],
+    "search_tokens": [
+      "m 38",
+      "m-38",
+      "m38",
+      "messier 38",
+      "messier-38",
+      "messier38",
+      "ngc 1912",
+      "ngc-1912",
+      "ngc1912",
+      "starfish",
+      "starfish cluster",
+      "starfish-cluster",
+      "starfishcluster"
+    ]
+  },
+  {
+    "id": "m39",
+    "name": "Messier 39",
+    "type": "Open Cluster",
+    "constellation": "Cygnus",
+    "ra_deg": 323.05,
+    "dec_deg": 48.43,
+    "radius_deg": 0.45,
+    "catalogs": [
+      "M39",
+      "Messier 39",
+      "NGC 7092",
+      "M 39"
+    ],
+    "common_names": [
+      "Messier 39"
+    ],
+    "search_tokens": [
+      "m 39",
+      "m-39",
+      "m39",
+      "messier 39",
+      "messier-39",
+      "messier39",
+      "ngc 7092",
+      "ngc-7092",
+      "ngc7092"
+    ]
+  },
+  {
+    "id": "m40",
+    "name": "Winnecke 4 (Double Star)",
+    "type": "Major Star",
+    "constellation": "Ursa Major",
+    "ra_deg": 185.57,
+    "dec_deg": 58.08,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "M 40",
+      "WNC 4",
+      "M40",
+      "Messier 40"
+    ],
+    "common_names": [
+      "Winnecke 4 (Double Star)"
+    ],
+    "search_tokens": [
+      "m 40",
+      "m-40",
+      "m40",
+      "messier 40",
+      "messier-40",
+      "messier40",
+      "winnecke 4 (double star)",
+      "winnecke-4-(double-star)",
+      "winnecke4(doublestar)",
+      "wnc 4",
+      "wnc-4",
+      "wnc4"
+    ]
+  },
+  {
+    "id": "m41",
+    "name": "Little Beehive Cluster",
+    "type": "Open Cluster",
+    "constellation": "Canis Major",
+    "ra_deg": 101.75,
+    "dec_deg": -20.75,
+    "radius_deg": 0.5,
+    "catalogs": [
+      "M 41",
+      "NGC 2287",
+      "M41",
+      "Messier 41"
+    ],
+    "common_names": [
+      "Little Beehive Cluster"
+    ],
+    "search_tokens": [
+      "little beehive",
+      "little beehive cluster",
+      "little-beehive-cluster",
+      "littlebeehive",
+      "littlebeehivecluster",
+      "m 41",
+      "m-41",
+      "m41",
+      "messier 41",
+      "messier-41",
+      "messier41",
+      "ngc 2287",
+      "ngc-2287",
+      "ngc2287"
+    ]
+  },
+  {
+    "id": "m42",
+    "name": "Orion Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Orion",
+    "ra_deg": 83.82,
+    "dec_deg": -5.39,
+    "radius_deg": 1.0,
+    "catalogs": [
+      "M42",
+      "Sh2-281",
+      "Messier 42",
+      "NGC 1976",
+      "M 42"
+    ],
+    "common_names": [
+      "Great Orion Nebula",
+      "Orion Nebula"
+    ],
+    "search_tokens": [
+      "great orion",
+      "great orion nebula",
+      "great-orion-nebula",
+      "greatorion",
+      "greatorionnebula",
+      "m 42",
+      "m-42",
+      "m42",
+      "messier 42",
+      "messier-42",
+      "messier42",
+      "ngc 1976",
+      "ngc-1976",
+      "ngc1976",
+      "orion",
+      "orion nebula",
+      "orion-nebula",
+      "orionnebula",
+      "sh2 281",
+      "sh2-281",
+      "sh2281"
+    ]
+  },
+  {
+    "id": "m43",
+    "name": "De Mairan's Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Orion",
+    "ra_deg": 83.88,
+    "dec_deg": -5.27,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "M43",
+      "M 43",
+      "Messier 43",
+      "NGC 1982"
+    ],
+    "common_names": [
+      "De Mairan's Nebula"
+    ],
+    "search_tokens": [
+      "de mairan's",
+      "de mairan's nebula",
+      "de-mairan's-nebula",
+      "demairan's",
+      "demairan'snebula",
+      "m 43",
+      "m-43",
+      "m43",
+      "messier 43",
+      "messier-43",
+      "messier43",
+      "ngc 1982",
+      "ngc-1982",
+      "ngc1982"
+    ]
+  },
+  {
+    "id": "m44",
+    "name": "Beehive Cluster (Praesepe)",
+    "type": "Open Cluster",
+    "constellation": "Cancer",
+    "ra_deg": 130.1,
+    "dec_deg": 19.67,
+    "radius_deg": 1.2,
+    "catalogs": [
+      "M 44",
+      "NGC 2632",
+      "M44",
+      "Messier 44",
+      "Praesepe"
+    ],
+    "common_names": [
+      "Beehive Cluster (Praesepe)"
+    ],
+    "search_tokens": [
+      "beehive (praesepe)",
+      "beehive cluster (praesepe)",
+      "beehive(praesepe)",
+      "beehive-cluster-(praesepe)",
+      "beehivecluster(praesepe)",
+      "m 44",
+      "m-44",
+      "m44",
+      "messier 44",
+      "messier-44",
+      "messier44",
+      "ngc 2632",
+      "ngc-2632",
+      "ngc2632",
+      "praesepe"
+    ]
+  },
+  {
+    "id": "m45",
+    "name": "Pleiades (Seven Sisters)",
+    "type": "Open Cluster",
+    "constellation": "Taurus",
+    "ra_deg": 56.75,
+    "dec_deg": 24.11,
+    "radius_deg": 1.4,
+    "catalogs": [
+      "M45",
+      "Melotte 22",
+      "M 45",
+      "Seven Sisters",
+      "Messier 45",
+      "Subaru"
+    ],
+    "common_names": [
+      "Pleiades (Seven Sisters)"
+    ],
+    "search_tokens": [
+      "m 45",
+      "m-45",
+      "m45",
+      "melotte 22",
+      "melotte-22",
+      "melotte22",
+      "messier 45",
+      "messier-45",
+      "messier45",
+      "pleiades (seven sisters)",
+      "pleiades(sevensisters)",
+      "pleiades-(seven-sisters)",
+      "seven sisters",
+      "seven-sisters",
+      "sevensisters",
+      "subaru"
+    ]
+  },
+  {
+    "id": "m46",
+    "name": "Messier 46",
+    "type": "Open Cluster",
+    "constellation": "Puppis",
+    "ra_deg": 115.46,
+    "dec_deg": -14.82,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "M46",
+      "M 46",
+      "Messier 46",
+      "NGC 2437"
+    ],
+    "common_names": [
+      "Messier 46"
+    ],
+    "search_tokens": [
+      "m 46",
+      "m-46",
+      "m46",
+      "messier 46",
+      "messier-46",
+      "messier46",
+      "ngc 2437",
+      "ngc-2437",
+      "ngc2437"
+    ]
+  },
+  {
+    "id": "m47",
+    "name": "Messier 47",
+    "type": "Open Cluster",
+    "constellation": "Puppis",
+    "ra_deg": 114.05,
+    "dec_deg": -14.5,
+    "radius_deg": 0.4,
+    "catalogs": [
+      "Messier 47",
+      "NGC 2422",
+      "M 47",
+      "M47"
+    ],
+    "common_names": [
+      "Messier 47"
+    ],
+    "search_tokens": [
+      "m 47",
+      "m-47",
+      "m47",
+      "messier 47",
+      "messier-47",
+      "messier47",
+      "ngc 2422",
+      "ngc-2422",
+      "ngc2422"
+    ]
+  },
+  {
+    "id": "m48",
+    "name": "Messier 48",
+    "type": "Open Cluster",
+    "constellation": "Hydra",
+    "ra_deg": 123.41,
+    "dec_deg": -5.8,
+    "radius_deg": 0.5,
+    "catalogs": [
+      "M48",
+      "Messier 48",
+      "NGC 2548",
+      "M 48"
+    ],
+    "common_names": [
+      "Messier 48"
+    ],
+    "search_tokens": [
+      "m 48",
+      "m-48",
+      "m48",
+      "messier 48",
+      "messier-48",
+      "messier48",
+      "ngc 2548",
+      "ngc-2548",
+      "ngc2548"
+    ]
+  },
+  {
+    "id": "m49",
+    "name": "Messier 49",
+    "type": "Elliptical Galaxy",
+    "constellation": "Virgo",
+    "ra_deg": 187.45,
+    "dec_deg": 8.0,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "Messier 49",
+      "NGC 4472",
+      "M 49",
+      "M49"
+    ],
+    "common_names": [
+      "Messier 49"
+    ],
+    "search_tokens": [
+      "m 49",
+      "m-49",
+      "m49",
+      "messier 49",
+      "messier-49",
+      "messier49",
+      "ngc 4472",
+      "ngc-4472",
+      "ngc4472"
+    ]
+  },
+  {
+    "id": "m50",
+    "name": "Heart-Shaped Cluster",
+    "type": "Open Cluster",
+    "constellation": "Monoceros",
+    "ra_deg": 105.7,
+    "dec_deg": -8.33,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "M50",
+      "Messier 50",
+      "M 50",
+      "NGC 2323"
+    ],
+    "common_names": [
+      "Heart-Shaped Cluster"
+    ],
+    "search_tokens": [
+      "heart shaped cluster",
+      "heart-shaped",
+      "heart-shaped cluster",
+      "heart-shaped-cluster",
+      "heartshaped",
+      "heartshapedcluster",
+      "m 50",
+      "m-50",
+      "m50",
+      "messier 50",
+      "messier-50",
+      "messier50",
+      "ngc 2323",
+      "ngc-2323",
+      "ngc2323"
+    ]
+  },
+  {
+    "id": "m51",
+    "name": "Whirlpool Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Canes Venatici",
+    "ra_deg": 202.47,
+    "dec_deg": 47.2,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "NGC 5195",
+      "M 51",
+      "NGC 5194",
+      "Messier 51",
+      "M51"
+    ],
+    "common_names": [
+      "Question Mark Galaxy",
+      "Whirlpool Galaxy"
+    ],
+    "search_tokens": [
+      "m 51",
+      "m-51",
+      "m51",
+      "messier 51",
+      "messier-51",
+      "messier51",
+      "ngc 5194",
+      "ngc 5195",
+      "ngc-5194",
+      "ngc-5195",
+      "ngc5194",
+      "ngc5195",
+      "question mark",
+      "question mark galaxy",
+      "question-mark-galaxy",
+      "questionmark",
+      "questionmarkgalaxy",
+      "whirlpool",
+      "whirlpool galaxy",
+      "whirlpool-galaxy",
+      "whirlpoolgalaxy"
+    ]
+  },
+  {
+    "id": "m52",
+    "name": "Salt and Pepper Cluster",
+    "type": "Open Cluster",
+    "constellation": "Cassiopeia",
+    "ra_deg": 351.05,
+    "dec_deg": 61.59,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "M52",
+      "M 52",
+      "Messier 52",
+      "NGC 7654"
+    ],
+    "common_names": [
+      "Salt and Pepper Cluster"
+    ],
+    "search_tokens": [
+      "m 52",
+      "m-52",
+      "m52",
+      "messier 52",
+      "messier-52",
+      "messier52",
+      "ngc 7654",
+      "ngc-7654",
+      "ngc7654",
+      "salt and pepper",
+      "salt and pepper cluster",
+      "salt-and-pepper-cluster",
+      "saltandpepper",
+      "saltandpeppercluster"
+    ]
+  },
+  {
+    "id": "m53",
+    "name": "Messier 53",
+    "type": "Globular Cluster",
+    "constellation": "Coma Berenices",
+    "ra_deg": 198.23,
+    "dec_deg": 18.17,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "M 53",
+      "Messier 53",
+      "M53",
+      "NGC 5024"
+    ],
+    "common_names": [
+      "Messier 53"
+    ],
+    "search_tokens": [
+      "m 53",
+      "m-53",
+      "m53",
+      "messier 53",
+      "messier-53",
+      "messier53",
+      "ngc 5024",
+      "ngc-5024",
+      "ngc5024"
+    ]
+  },
+  {
+    "id": "m54",
+    "name": "Messier 54",
+    "type": "Globular Cluster",
+    "constellation": "Sagittarius",
+    "ra_deg": 283.76,
+    "dec_deg": -30.48,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "M 54",
+      "M54",
+      "NGC 6715",
+      "Messier 54"
+    ],
+    "common_names": [
+      "Messier 54"
+    ],
+    "search_tokens": [
+      "m 54",
+      "m-54",
+      "m54",
+      "messier 54",
+      "messier-54",
+      "messier54",
+      "ngc 6715",
+      "ngc-6715",
+      "ngc6715"
+    ]
+  },
+  {
+    "id": "m55",
+    "name": "Spectre Cluster",
+    "type": "Globular Cluster",
+    "constellation": "Sagittarius",
+    "ra_deg": 294.99,
+    "dec_deg": -30.96,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "NGC 6809",
+      "M 55",
+      "Messier 55",
+      "M55"
+    ],
+    "common_names": [
+      "Spectre Cluster"
+    ],
+    "search_tokens": [
+      "m 55",
+      "m-55",
+      "m55",
+      "messier 55",
+      "messier-55",
+      "messier55",
+      "ngc 6809",
+      "ngc-6809",
+      "ngc6809",
+      "spectre",
+      "spectre cluster",
+      "spectre-cluster",
+      "spectrecluster"
+    ]
+  },
+  {
+    "id": "m56",
+    "name": "Messier 56",
+    "type": "Globular Cluster",
+    "constellation": "Lyra",
+    "ra_deg": 289.15,
+    "dec_deg": 30.18,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "Messier 56",
+      "M 56",
+      "M56",
+      "NGC 6779"
+    ],
+    "common_names": [
+      "Messier 56"
+    ],
+    "search_tokens": [
+      "m 56",
+      "m-56",
+      "m56",
+      "messier 56",
+      "messier-56",
+      "messier56",
+      "ngc 6779",
+      "ngc-6779",
+      "ngc6779"
+    ]
+  },
+  {
+    "id": "m57",
+    "name": "Ring Nebula",
+    "type": "Planetary Nebula",
+    "constellation": "Lyra",
+    "ra_deg": 283.4,
+    "dec_deg": 33.03,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "NGC 6720",
+      "Messier 57",
+      "M57",
+      "M 57",
+      "Smoke Ring"
+    ],
+    "common_names": [
+      "Ring Nebula"
+    ],
+    "search_tokens": [
+      "m 57",
+      "m-57",
+      "m57",
+      "messier 57",
+      "messier-57",
+      "messier57",
+      "ngc 6720",
+      "ngc-6720",
+      "ngc6720",
+      "ring",
+      "ring nebula",
+      "ring-nebula",
+      "ringnebula",
+      "smoke ring",
+      "smoke-ring",
+      "smokering"
+    ]
+  },
+  {
+    "id": "m58",
+    "name": "Messier 58",
+    "type": "Spiral Galaxy",
+    "constellation": "Virgo",
+    "ra_deg": 189.43,
+    "dec_deg": 11.82,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "M 58",
+      "NGC 4579",
+      "Messier 58",
+      "M58"
+    ],
+    "common_names": [
+      "Messier 58"
+    ],
+    "search_tokens": [
+      "m 58",
+      "m-58",
+      "m58",
+      "messier 58",
+      "messier-58",
+      "messier58",
+      "ngc 4579",
+      "ngc-4579",
+      "ngc4579"
+    ]
+  },
+  {
+    "id": "m59",
+    "name": "Messier 59",
+    "type": "Elliptical Galaxy",
+    "constellation": "Virgo",
+    "ra_deg": 190.51,
+    "dec_deg": 11.65,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "Messier 59",
+      "M 59",
+      "NGC 4621",
+      "M59"
+    ],
+    "common_names": [
+      "Messier 59"
+    ],
+    "search_tokens": [
+      "m 59",
+      "m-59",
+      "m59",
+      "messier 59",
+      "messier-59",
+      "messier59",
+      "ngc 4621",
+      "ngc-4621",
+      "ngc4621"
+    ]
+  },
+  {
+    "id": "m60",
+    "name": "Messier 60",
+    "type": "Elliptical Galaxy",
+    "constellation": "Virgo",
+    "ra_deg": 190.92,
+    "dec_deg": 11.55,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "Messier 60",
+      "M 60",
+      "NGC 4649",
+      "M60"
+    ],
+    "common_names": [
+      "Messier 60"
+    ],
+    "search_tokens": [
+      "m 60",
+      "m-60",
+      "m60",
+      "messier 60",
+      "messier-60",
+      "messier60",
+      "ngc 4649",
+      "ngc-4649",
+      "ngc4649"
+    ]
+  },
+  {
+    "id": "m61",
+    "name": "Swelling Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Virgo",
+    "ra_deg": 185.48,
+    "dec_deg": 4.47,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "NGC 4303",
+      "Messier 61",
+      "M 61",
+      "M61"
+    ],
+    "common_names": [
+      "Swelling Galaxy"
+    ],
+    "search_tokens": [
+      "m 61",
+      "m-61",
+      "m61",
+      "messier 61",
+      "messier-61",
+      "messier61",
+      "ngc 4303",
+      "ngc-4303",
+      "ngc4303",
+      "swelling",
+      "swelling galaxy",
+      "swelling-galaxy",
+      "swellinggalaxy"
+    ]
+  },
+  {
+    "id": "m62",
+    "name": "Flickering Globular",
+    "type": "Globular Cluster",
+    "constellation": "Ophiuchus",
+    "ra_deg": 255.3,
+    "dec_deg": -30.11,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "M62",
+      "NGC 6266",
+      "M 62",
+      "Messier 62"
+    ],
+    "common_names": [
+      "Flickering Globular"
+    ],
+    "search_tokens": [
+      "flickering globular",
+      "flickering-globular",
+      "flickeringglobular",
+      "m 62",
+      "m-62",
+      "m62",
+      "messier 62",
+      "messier-62",
+      "messier62",
+      "ngc 6266",
+      "ngc-6266",
+      "ngc6266"
+    ]
+  },
+  {
+    "id": "m63",
+    "name": "Sunflower Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Canes Venatici",
+    "ra_deg": 198.96,
+    "dec_deg": 42.03,
+    "radius_deg": 0.3,
+    "catalogs": [
+      "M 63",
+      "Messier 63",
+      "M63",
+      "NGC 5055"
+    ],
+    "common_names": [
+      "Sunflower Galaxy"
+    ],
+    "search_tokens": [
+      "m 63",
+      "m-63",
+      "m63",
+      "messier 63",
+      "messier-63",
+      "messier63",
+      "ngc 5055",
+      "ngc-5055",
+      "ngc5055",
+      "sunflower",
+      "sunflower galaxy",
+      "sunflower-galaxy",
+      "sunflowergalaxy"
+    ]
+  },
+  {
+    "id": "m64",
+    "name": "Black Eye Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Coma Berenices",
+    "ra_deg": 194.18,
+    "dec_deg": 21.68,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "NGC 4826",
+      "Messier 64",
+      "Sleeping Beauty",
+      "M 64",
+      "M64"
+    ],
+    "common_names": [
+      "Black Eye Galaxy",
+      "Evil Eye Galaxy"
+    ],
+    "search_tokens": [
+      "black eye",
+      "black eye galaxy",
+      "black-eye-galaxy",
+      "blackeye",
+      "blackeyegalaxy",
+      "evil eye",
+      "evil eye galaxy",
+      "evil-eye-galaxy",
+      "evileye",
+      "evileyegalaxy",
+      "m 64",
+      "m-64",
+      "m64",
+      "messier 64",
+      "messier-64",
+      "messier64",
+      "ngc 4826",
+      "ngc-4826",
+      "ngc4826",
+      "sleeping beauty",
+      "sleeping-beauty",
+      "sleepingbeauty"
+    ]
+  },
+  {
+    "id": "m65",
+    "name": "Messier 65 (Leo Triplet)",
+    "type": "Spiral Galaxy",
+    "constellation": "Leo",
+    "ra_deg": 169.73,
+    "dec_deg": 13.09,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "Messier 65",
+      "NGC 3623",
+      "M 65",
+      "M65",
+      "Leo Triplet"
+    ],
+    "common_names": [
+      "Messier 65 (Leo Triplet)"
+    ],
+    "search_tokens": [
+      "leo triplet",
+      "leo-triplet",
+      "leotriplet",
+      "m 65",
+      "m-65",
+      "m65",
+      "messier 65",
+      "messier 65 (leo triplet)",
+      "messier-65",
+      "messier-65-(leo-triplet)",
+      "messier65",
+      "messier65(leotriplet)",
+      "ngc 3623",
+      "ngc-3623",
+      "ngc3623"
+    ]
+  },
+  {
+    "id": "m66",
+    "name": "Messier 66 (Leo Triplet)",
+    "type": "Spiral Galaxy",
+    "constellation": "Leo",
+    "ra_deg": 170.06,
+    "dec_deg": 12.99,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "NGC 3627",
+      "Messier 66",
+      "M66",
+      "M 66",
+      "Leo Triplet"
+    ],
+    "common_names": [
+      "Messier 66 (Leo Triplet)"
+    ],
+    "search_tokens": [
+      "leo triplet",
+      "leo-triplet",
+      "leotriplet",
+      "m 66",
+      "m-66",
+      "m66",
+      "messier 66",
+      "messier 66 (leo triplet)",
+      "messier-66",
+      "messier-66-(leo-triplet)",
+      "messier66",
+      "messier66(leotriplet)",
+      "ngc 3627",
+      "ngc-3627",
+      "ngc3627"
+    ]
+  },
+  {
+    "id": "m67",
+    "name": "King Cobra Cluster",
+    "type": "Open Cluster",
+    "constellation": "Cancer",
+    "ra_deg": 132.83,
+    "dec_deg": 11.82,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "M 67",
+      "Messier 67",
+      "NGC 2682",
+      "M67"
+    ],
+    "common_names": [
+      "King Cobra Cluster"
+    ],
+    "search_tokens": [
+      "king cobra",
+      "king cobra cluster",
+      "king-cobra-cluster",
+      "kingcobra",
+      "kingcobracluster",
+      "m 67",
+      "m-67",
+      "m67",
+      "messier 67",
+      "messier-67",
+      "messier67",
+      "ngc 2682",
+      "ngc-2682",
+      "ngc2682"
+    ]
+  },
+  {
+    "id": "m68",
+    "name": "Messier 68",
+    "type": "Globular Cluster",
+    "constellation": "Hydra",
+    "ra_deg": 189.87,
+    "dec_deg": -26.75,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "M68",
+      "NGC 4590",
+      "Messier 68",
+      "M 68"
+    ],
+    "common_names": [
+      "Messier 68"
+    ],
+    "search_tokens": [
+      "m 68",
+      "m-68",
+      "m68",
+      "messier 68",
+      "messier-68",
+      "messier68",
+      "ngc 4590",
+      "ngc-4590",
+      "ngc4590"
+    ]
+  },
+  {
+    "id": "m69",
+    "name": "Messier 69",
+    "type": "Globular Cluster",
+    "constellation": "Sagittarius",
+    "ra_deg": 277.85,
+    "dec_deg": -32.35,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "M69",
+      "NGC 6637",
+      "Messier 69",
+      "M 69"
+    ],
+    "common_names": [
+      "Messier 69"
+    ],
+    "search_tokens": [
+      "m 69",
+      "m-69",
+      "m69",
+      "messier 69",
+      "messier-69",
+      "messier69",
+      "ngc 6637",
+      "ngc-6637",
+      "ngc6637"
+    ]
+  },
+  {
+    "id": "m70",
+    "name": "Messier 70",
+    "type": "Globular Cluster",
+    "constellation": "Sagittarius",
+    "ra_deg": 280.8,
+    "dec_deg": -32.3,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "NGC 6681",
+      "M70",
+      "Messier 70",
+      "M 70"
+    ],
+    "common_names": [
+      "Messier 70"
+    ],
+    "search_tokens": [
+      "m 70",
+      "m-70",
+      "m70",
+      "messier 70",
+      "messier-70",
+      "messier70",
+      "ngc 6681",
+      "ngc-6681",
+      "ngc6681"
+    ]
+  },
+  {
+    "id": "m71",
+    "name": "Angelfish Cluster",
+    "type": "Globular Cluster",
+    "constellation": "Sagitta",
+    "ra_deg": 298.44,
+    "dec_deg": 18.78,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "NGC 6838",
+      "M71",
+      "Messier 71",
+      "M 71"
+    ],
+    "common_names": [
+      "Angelfish Cluster"
+    ],
+    "search_tokens": [
+      "angelfish",
+      "angelfish cluster",
+      "angelfish-cluster",
+      "angelfishcluster",
+      "m 71",
+      "m-71",
+      "m71",
+      "messier 71",
+      "messier-71",
+      "messier71",
+      "ngc 6838",
+      "ngc-6838",
+      "ngc6838"
+    ]
+  },
+  {
+    "id": "m72",
+    "name": "Messier 72",
+    "type": "Globular Cluster",
+    "constellation": "Aquarius",
+    "ra_deg": 313.37,
+    "dec_deg": -12.54,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "NGC 6981",
+      "M 72",
+      "Messier 72",
+      "M72"
+    ],
+    "common_names": [
+      "Messier 72"
+    ],
+    "search_tokens": [
+      "m 72",
+      "m-72",
+      "m72",
+      "messier 72",
+      "messier-72",
+      "messier72",
+      "ngc 6981",
+      "ngc-6981",
+      "ngc6981"
+    ]
+  },
+  {
+    "id": "m73",
+    "name": "Messier 73",
+    "type": "Asterism",
+    "constellation": "Aquarius",
+    "ra_deg": 314.73,
+    "dec_deg": -12.63,
+    "radius_deg": 0.1,
+    "catalogs": [
+      "NGC 6994",
+      "M73",
+      "M 73",
+      "Messier 73"
+    ],
+    "common_names": [
+      "Messier 73"
+    ],
+    "search_tokens": [
+      "m 73",
+      "m-73",
+      "m73",
+      "messier 73",
+      "messier-73",
+      "messier73",
+      "ngc 6994",
+      "ngc-6994",
+      "ngc6994"
+    ]
+  },
+  {
+    "id": "m74",
+    "name": "Phantom Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Pisces",
+    "ra_deg": 24.17,
+    "dec_deg": 15.78,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "Messier 74",
+      "M 74",
+      "NGC 628",
+      "M74"
+    ],
+    "common_names": [
+      "Phantom Galaxy"
+    ],
+    "search_tokens": [
+      "m 74",
+      "m-74",
+      "m74",
+      "messier 74",
+      "messier-74",
+      "messier74",
+      "ngc 628",
+      "ngc-628",
+      "ngc628",
+      "phantom",
+      "phantom galaxy",
+      "phantom-galaxy",
+      "phantomgalaxy"
+    ]
+  },
+  {
+    "id": "m75",
+    "name": "Messier 75",
+    "type": "Globular Cluster",
+    "constellation": "Sagittarius",
+    "ra_deg": 301.52,
+    "dec_deg": -21.92,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "Messier 75",
+      "M 75",
+      "NGC 6864",
+      "M75"
+    ],
+    "common_names": [
+      "Messier 75"
+    ],
+    "search_tokens": [
+      "m 75",
+      "m-75",
+      "m75",
+      "messier 75",
+      "messier-75",
+      "messier75",
+      "ngc 6864",
+      "ngc-6864",
+      "ngc6864"
+    ]
+  },
+  {
+    "id": "m76",
+    "name": "Little Dumbbell Nebula",
+    "type": "Planetary Nebula",
+    "constellation": "Perseus",
+    "ra_deg": 25.6,
+    "dec_deg": 51.58,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "Messier 76",
+      "M76",
+      "NGC 650",
+      "NGC 651",
+      "M 76"
+    ],
+    "common_names": [
+      "Barbell Nebula",
+      "Cork Nebula",
+      "Little Dumbbell Nebula"
+    ],
+    "search_tokens": [
+      "barbell",
+      "barbell nebula",
+      "barbell-nebula",
+      "barbellnebula",
+      "cork",
+      "cork nebula",
+      "cork-nebula",
+      "corknebula",
+      "little dumbbell",
+      "little dumbbell nebula",
+      "little-dumbbell-nebula",
+      "littledumbbell",
+      "littledumbbellnebula",
+      "m 76",
+      "m-76",
+      "m76",
+      "messier 76",
+      "messier-76",
+      "messier76",
+      "ngc 650",
+      "ngc 651",
+      "ngc-650",
+      "ngc-651",
+      "ngc650",
+      "ngc651"
+    ]
+  },
+  {
+    "id": "m77",
+    "name": "Cetus A",
+    "type": "Spiral Galaxy",
+    "constellation": "Cetus",
+    "ra_deg": 40.67,
+    "dec_deg": -0.01,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "M 77",
+      "Messier 77",
+      "M77",
+      "NGC 1068"
+    ],
+    "common_names": [
+      "Cetus A"
+    ],
+    "search_tokens": [
+      "cetus a",
+      "cetus-a",
+      "cetusa",
+      "m 77",
+      "m-77",
+      "m77",
+      "messier 77",
+      "messier-77",
+      "messier77",
+      "ngc 1068",
+      "ngc-1068",
+      "ngc1068"
+    ]
+  },
+  {
+    "id": "m78",
+    "name": "Casper the Friendly Ghost Nebula",
+    "type": "Reflection Nebula",
+    "constellation": "Orion",
+    "ra_deg": 86.68,
+    "dec_deg": 0.08,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "Messier 78",
+      "M78",
+      "M 78",
+      "NGC 2068"
+    ],
+    "common_names": [
+      "Casper the Friendly Ghost Nebula"
+    ],
+    "search_tokens": [
+      "casper the friendly ghost",
+      "casper the friendly ghost nebula",
+      "casper-the-friendly-ghost-nebula",
+      "casperthefriendlyghost",
+      "casperthefriendlyghostnebula",
+      "m 78",
+      "m-78",
+      "m78",
+      "messier 78",
+      "messier-78",
+      "messier78",
+      "ngc 2068",
+      "ngc-2068",
+      "ngc2068"
+    ]
+  },
+  {
+    "id": "m79",
+    "name": "Messier 79",
+    "type": "Globular Cluster",
+    "constellation": "Lepus",
+    "ra_deg": 81.04,
+    "dec_deg": -24.52,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "NGC 1904",
+      "M 79",
+      "Messier 79",
+      "M79"
+    ],
+    "common_names": [
+      "Messier 79"
+    ],
+    "search_tokens": [
+      "m 79",
+      "m-79",
+      "m79",
+      "messier 79",
+      "messier-79",
+      "messier79",
+      "ngc 1904",
+      "ngc-1904",
+      "ngc1904"
+    ]
+  },
+  {
+    "id": "m80",
+    "name": "Messier 80",
+    "type": "Globular Cluster",
+    "constellation": "Scorpius",
+    "ra_deg": 244.26,
+    "dec_deg": -22.97,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "NGC 6093",
+      "M 80",
+      "M80",
+      "Messier 80"
+    ],
+    "common_names": [
+      "Messier 80"
+    ],
+    "search_tokens": [
+      "m 80",
+      "m-80",
+      "m80",
+      "messier 80",
+      "messier-80",
+      "messier80",
+      "ngc 6093",
+      "ngc-6093",
+      "ngc6093"
+    ]
+  },
+  {
+    "id": "m81",
+    "name": "Bode's Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Ursa Major",
+    "ra_deg": 148.88,
+    "dec_deg": 69.07,
+    "radius_deg": 0.5,
+    "catalogs": [
+      "M81",
+      "NGC 3031",
+      "Messier 81",
+      "M 81"
+    ],
+    "common_names": [
+      "Bode's Galaxy"
+    ],
+    "search_tokens": [
+      "bode's",
+      "bode's galaxy",
+      "bode's-galaxy",
+      "bode'sgalaxy",
+      "m 81",
+      "m-81",
+      "m81",
+      "messier 81",
+      "messier-81",
+      "messier81",
+      "ngc 3031",
+      "ngc-3031",
+      "ngc3031"
+    ]
+  },
+  {
+    "id": "m82",
+    "name": "Cigar Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Ursa Major",
+    "ra_deg": 148.97,
+    "dec_deg": 69.68,
+    "radius_deg": 0.3,
+    "catalogs": [
+      "Messier 82",
+      "M82",
+      "M 82",
+      "NGC 3034"
+    ],
+    "common_names": [
+      "Cigar Galaxy"
+    ],
+    "search_tokens": [
+      "cigar",
+      "cigar galaxy",
+      "cigar-galaxy",
+      "cigargalaxy",
+      "m 82",
+      "m-82",
+      "m82",
+      "messier 82",
+      "messier-82",
+      "messier82",
+      "ngc 3034",
+      "ngc-3034",
+      "ngc3034"
+    ]
+  },
+  {
+    "id": "m83",
+    "name": "Southern Pinwheel Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Hydra",
+    "ra_deg": 204.25,
+    "dec_deg": -29.87,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "M 83",
+      "NGC 5236",
+      "Messier 83",
+      "M83"
+    ],
+    "common_names": [
+      "Southern Pinwheel Galaxy"
+    ],
+    "search_tokens": [
+      "m 83",
+      "m-83",
+      "m83",
+      "messier 83",
+      "messier-83",
+      "messier83",
+      "ngc 5236",
+      "ngc-5236",
+      "ngc5236",
+      "southern pinwheel",
+      "southern pinwheel galaxy",
+      "southern-pinwheel-galaxy",
+      "southernpinwheel",
+      "southernpinwheelgalaxy"
+    ]
+  },
+  {
+    "id": "m84",
+    "name": "Messier 84",
+    "type": "Lenticular Galaxy",
+    "constellation": "Virgo",
+    "ra_deg": 186.27,
+    "dec_deg": 12.9,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "NGC 4374",
+      "Markarian's Chain",
+      "M84",
+      "M 84",
+      "Messier 84"
+    ],
+    "common_names": [
+      "Messier 84"
+    ],
+    "search_tokens": [
+      "m 84",
+      "m-84",
+      "m84",
+      "markarian's chain",
+      "markarian's-chain",
+      "markarian'schain",
+      "messier 84",
+      "messier-84",
+      "messier84",
+      "ngc 4374",
+      "ngc-4374",
+      "ngc4374"
+    ]
+  },
+  {
+    "id": "m85",
+    "name": "Messier 85",
+    "type": "Lenticular Galaxy",
+    "constellation": "Coma Berenices",
+    "ra_deg": 186.35,
+    "dec_deg": 18.19,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "M 85",
+      "M85",
+      "NGC 4382",
+      "Messier 85"
+    ],
+    "common_names": [
+      "Messier 85"
+    ],
+    "search_tokens": [
+      "m 85",
+      "m-85",
+      "m85",
+      "messier 85",
+      "messier-85",
+      "messier85",
+      "ngc 4382",
+      "ngc-4382",
+      "ngc4382"
+    ]
+  },
+  {
+    "id": "m86",
+    "name": "Messier 86",
+    "type": "Lenticular Galaxy",
+    "constellation": "Virgo",
+    "ra_deg": 186.55,
+    "dec_deg": 12.95,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "M86",
+      "NGC 4406",
+      "Markarian's Chain",
+      "Messier 86",
+      "M 86"
+    ],
+    "common_names": [
+      "Messier 86"
+    ],
+    "search_tokens": [
+      "m 86",
+      "m-86",
+      "m86",
+      "markarian's chain",
+      "markarian's-chain",
+      "markarian'schain",
+      "messier 86",
+      "messier-86",
+      "messier86",
+      "ngc 4406",
+      "ngc-4406",
+      "ngc4406"
+    ]
+  },
+  {
+    "id": "m87",
+    "name": "Virgo A",
+    "type": "Elliptical Galaxy",
+    "constellation": "Virgo",
+    "ra_deg": 187.71,
+    "dec_deg": 12.39,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "M87",
+      "M 87",
+      "NGC 4486",
+      "Messier 87",
+      "Virgo A"
+    ],
+    "common_names": [
+      "Virgo A"
+    ],
+    "search_tokens": [
+      "m 87",
+      "m-87",
+      "m87",
+      "messier 87",
+      "messier-87",
+      "messier87",
+      "ngc 4486",
+      "ngc-4486",
+      "ngc4486",
+      "virgo a",
+      "virgo-a",
+      "virgoa"
+    ]
+  },
+  {
+    "id": "m88",
+    "name": "Messier 88",
+    "type": "Spiral Galaxy",
+    "constellation": "Coma Berenices",
+    "ra_deg": 187.99,
+    "dec_deg": 14.42,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "NGC 4501",
+      "M88",
+      "M 88",
+      "Messier 88"
+    ],
+    "common_names": [
+      "Messier 88"
+    ],
+    "search_tokens": [
+      "m 88",
+      "m-88",
+      "m88",
+      "messier 88",
+      "messier-88",
+      "messier88",
+      "ngc 4501",
+      "ngc-4501",
+      "ngc4501"
+    ]
+  },
+  {
+    "id": "m89",
+    "name": "Messier 89",
+    "type": "Elliptical Galaxy",
+    "constellation": "Virgo",
+    "ra_deg": 188.92,
+    "dec_deg": 12.56,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "M89",
+      "M 89",
+      "Messier 89",
+      "NGC 4552"
+    ],
+    "common_names": [
+      "Messier 89"
+    ],
+    "search_tokens": [
+      "m 89",
+      "m-89",
+      "m89",
+      "messier 89",
+      "messier-89",
+      "messier89",
+      "ngc 4552",
+      "ngc-4552",
+      "ngc4552"
+    ]
+  },
+  {
+    "id": "m90",
+    "name": "Messier 90",
+    "type": "Spiral Galaxy",
+    "constellation": "Virgo",
+    "ra_deg": 189.21,
+    "dec_deg": 13.16,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "NGC 4569",
+      "M 90",
+      "Messier 90",
+      "M90"
+    ],
+    "common_names": [
+      "Messier 90"
+    ],
+    "search_tokens": [
+      "m 90",
+      "m-90",
+      "m90",
+      "messier 90",
+      "messier-90",
+      "messier90",
+      "ngc 4569",
+      "ngc-4569",
+      "ngc4569"
+    ]
+  },
+  {
+    "id": "m91",
+    "name": "Messier 91",
+    "type": "Spiral Galaxy",
+    "constellation": "Coma Berenices",
+    "ra_deg": 190.92,
+    "dec_deg": 14.5,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "Messier 91",
+      "NGC 4548",
+      "M 91",
+      "M91"
+    ],
+    "common_names": [
+      "Messier 91"
+    ],
+    "search_tokens": [
+      "m 91",
+      "m-91",
+      "m91",
+      "messier 91",
+      "messier-91",
+      "messier91",
+      "ngc 4548",
+      "ngc-4548",
+      "ngc4548"
+    ]
+  },
+  {
+    "id": "m92",
+    "name": "Messier 92",
+    "type": "Globular Cluster",
+    "constellation": "Hercules",
+    "ra_deg": 259.28,
+    "dec_deg": 43.14,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "NGC 6341",
+      "M 92",
+      "Messier 92",
+      "M92"
+    ],
+    "common_names": [
+      "Messier 92"
+    ],
+    "search_tokens": [
+      "m 92",
+      "m-92",
+      "m92",
+      "messier 92",
+      "messier-92",
+      "messier92",
+      "ngc 6341",
+      "ngc-6341",
+      "ngc6341"
+    ]
+  },
+  {
+    "id": "m93",
+    "name": "Starfish Cluster (Puppis)",
+    "type": "Open Cluster",
+    "constellation": "Puppis",
+    "ra_deg": 116.14,
+    "dec_deg": -23.85,
+    "radius_deg": 0.3,
+    "catalogs": [
+      "Messier 93",
+      "M 93",
+      "M93",
+      "NGC 2447"
+    ],
+    "common_names": [
+      "Starfish Cluster (Puppis)"
+    ],
+    "search_tokens": [
+      "m 93",
+      "m-93",
+      "m93",
+      "messier 93",
+      "messier-93",
+      "messier93",
+      "ngc 2447",
+      "ngc-2447",
+      "ngc2447",
+      "starfish (puppis)",
+      "starfish cluster (puppis)",
+      "starfish(puppis)",
+      "starfish-cluster-(puppis)",
+      "starfishcluster(puppis)"
+    ]
+  },
+  {
+    "id": "m94",
+    "name": "Croc's Eye Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Canes Venatici",
+    "ra_deg": 192.72,
+    "dec_deg": 41.12,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "M 94",
+      "M94",
+      "NGC 4736",
+      "Messier 94"
+    ],
+    "common_names": [
+      "Croc's Eye Galaxy",
+      "Cat's Eye Galaxy"
+    ],
+    "search_tokens": [
+      "cat's eye",
+      "cat's eye galaxy",
+      "cat's-eye-galaxy",
+      "cat'seye",
+      "cat'seyegalaxy",
+      "croc's eye",
+      "croc's eye galaxy",
+      "croc's-eye-galaxy",
+      "croc'seye",
+      "croc'seyegalaxy",
+      "m 94",
+      "m-94",
+      "m94",
+      "messier 94",
+      "messier-94",
+      "messier94",
+      "ngc 4736",
+      "ngc-4736",
+      "ngc4736"
+    ]
+  },
+  {
+    "id": "m95",
+    "name": "Messier 95",
+    "type": "Spiral Galaxy",
+    "constellation": "Leo",
+    "ra_deg": 160.99,
+    "dec_deg": 11.7,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "NGC 3351",
+      "M95",
+      "Messier 95",
+      "M 95"
+    ],
+    "common_names": [
+      "Messier 95"
+    ],
+    "search_tokens": [
+      "m 95",
+      "m-95",
+      "m95",
+      "messier 95",
+      "messier-95",
+      "messier95",
+      "ngc 3351",
+      "ngc-3351",
+      "ngc3351"
+    ]
+  },
+  {
+    "id": "m96",
+    "name": "Messier 96",
+    "type": "Spiral Galaxy",
+    "constellation": "Leo",
+    "ra_deg": 161.69,
+    "dec_deg": 11.82,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "M96",
+      "NGC 3368",
+      "M 96",
+      "Messier 96"
+    ],
+    "common_names": [
+      "Messier 96"
+    ],
+    "search_tokens": [
+      "m 96",
+      "m-96",
+      "m96",
+      "messier 96",
+      "messier-96",
+      "messier96",
+      "ngc 3368",
+      "ngc-3368",
+      "ngc3368"
+    ]
+  },
+  {
+    "id": "m97",
+    "name": "Owl Nebula",
+    "type": "Planetary Nebula",
+    "constellation": "Ursa Major",
+    "ra_deg": 168.7,
+    "dec_deg": 55.02,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "NGC 3587",
+      "Messier 97",
+      "M 97",
+      "M97"
+    ],
+    "common_names": [
+      "Owl Nebula"
+    ],
+    "search_tokens": [
+      "m 97",
+      "m-97",
+      "m97",
+      "messier 97",
+      "messier-97",
+      "messier97",
+      "ngc 3587",
+      "ngc-3587",
+      "ngc3587",
+      "owl",
+      "owl nebula",
+      "owl-nebula",
+      "owlnebula"
+    ]
+  },
+  {
+    "id": "m98",
+    "name": "Messier 98",
+    "type": "Spiral Galaxy",
+    "constellation": "Coma Berenices",
+    "ra_deg": 183.45,
+    "dec_deg": 14.9,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "M 98",
+      "NGC 4192",
+      "Messier 98",
+      "M98"
+    ],
+    "common_names": [
+      "Messier 98"
+    ],
+    "search_tokens": [
+      "m 98",
+      "m-98",
+      "m98",
+      "messier 98",
+      "messier-98",
+      "messier98",
+      "ngc 4192",
+      "ngc-4192",
+      "ngc4192"
+    ]
+  },
+  {
+    "id": "m99",
+    "name": "Coma Pinwheel Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Coma Berenices",
+    "ra_deg": 184.71,
+    "dec_deg": 14.42,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "M 99",
+      "M99",
+      "NGC 4254",
+      "Messier 99"
+    ],
+    "common_names": [
+      "Coma Pinwheel Galaxy"
+    ],
+    "search_tokens": [
+      "coma pinwheel",
+      "coma pinwheel galaxy",
+      "coma-pinwheel-galaxy",
+      "comapinwheel",
+      "comapinwheelgalaxy",
+      "m 99",
+      "m-99",
+      "m99",
+      "messier 99",
+      "messier-99",
+      "messier99",
+      "ngc 4254",
+      "ngc-4254",
+      "ngc4254"
+    ]
+  },
+  {
+    "id": "m100",
+    "name": "Mirror Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Coma Berenices",
+    "ra_deg": 185.73,
+    "dec_deg": 15.82,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "M 100",
+      "Messier 100",
+      "M100",
+      "NGC 4321"
+    ],
+    "common_names": [
+      "Mirror Galaxy"
+    ],
+    "search_tokens": [
+      "m 100",
+      "m-100",
+      "m100",
+      "messier 100",
+      "messier-100",
+      "messier100",
+      "mirror",
+      "mirror galaxy",
+      "mirror-galaxy",
+      "mirrorgalaxy",
+      "ngc 4321",
+      "ngc-4321",
+      "ngc4321"
+    ]
+  },
+  {
+    "id": "m101",
+    "name": "Pinwheel Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Ursa Major",
+    "ra_deg": 210.8,
+    "dec_deg": 54.35,
+    "radius_deg": 0.6,
+    "catalogs": [
+      "Messier 101",
+      "M 101",
+      "NGC 5457",
+      "M101"
+    ],
+    "common_names": [
+      "Pinwheel Galaxy"
+    ],
+    "search_tokens": [
+      "m 101",
+      "m-101",
+      "m101",
+      "messier 101",
+      "messier-101",
+      "messier101",
+      "ngc 5457",
+      "ngc-5457",
+      "ngc5457",
+      "pinwheel",
+      "pinwheel galaxy",
+      "pinwheel-galaxy",
+      "pinwheelgalaxy"
+    ]
+  },
+  {
+    "id": "m102",
+    "name": "Spindle Galaxy",
+    "type": "Lenticular Galaxy",
+    "constellation": "Draco",
+    "ra_deg": 226.62,
+    "dec_deg": 55.76,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "Messier 102",
+      "M102",
+      "NGC 5866",
+      "M 102"
+    ],
+    "common_names": [
+      "Spindle Galaxy"
+    ],
+    "search_tokens": [
+      "m 102",
+      "m-102",
+      "m102",
+      "messier 102",
+      "messier-102",
+      "messier102",
+      "ngc 5866",
+      "ngc-5866",
+      "ngc5866",
+      "spindle",
+      "spindle galaxy",
+      "spindle-galaxy",
+      "spindlegalaxy"
+    ]
+  },
+  {
+    "id": "m103",
+    "name": "Messier 103",
+    "type": "Open Cluster",
+    "constellation": "Cassiopeia",
+    "ra_deg": 23.32,
+    "dec_deg": 60.7,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "NGC 581",
+      "M103",
+      "M 103",
+      "Messier 103"
+    ],
+    "common_names": [
+      "Messier 103"
+    ],
+    "search_tokens": [
+      "m 103",
+      "m-103",
+      "m103",
+      "messier 103",
+      "messier-103",
+      "messier103",
+      "ngc 581",
+      "ngc-581",
+      "ngc581"
+    ]
+  },
+  {
+    "id": "m104",
+    "name": "Sombrero Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Virgo",
+    "ra_deg": 189.99,
+    "dec_deg": -11.62,
+    "radius_deg": 0.3,
+    "catalogs": [
+      "M104",
+      "Messier 104",
+      "M 104",
+      "NGC 4594"
+    ],
+    "common_names": [
+      "Sombrero Galaxy"
+    ],
+    "search_tokens": [
+      "m 104",
+      "m-104",
+      "m104",
+      "messier 104",
+      "messier-104",
+      "messier104",
+      "ngc 4594",
+      "ngc-4594",
+      "ngc4594",
+      "sombrero",
+      "sombrero galaxy",
+      "sombrero-galaxy",
+      "sombrerogalaxy"
+    ]
+  },
+  {
+    "id": "m105",
+    "name": "Messier 105",
+    "type": "Elliptical Galaxy",
+    "constellation": "Leo",
+    "ra_deg": 161.96,
+    "dec_deg": 12.58,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "NGC 3379",
+      "M 105",
+      "Messier 105",
+      "M105"
+    ],
+    "common_names": [
+      "Messier 105"
+    ],
+    "search_tokens": [
+      "m 105",
+      "m-105",
+      "m105",
+      "messier 105",
+      "messier-105",
+      "messier105",
+      "ngc 3379",
+      "ngc-3379",
+      "ngc3379"
+    ]
+  },
+  {
+    "id": "m106",
+    "name": "Messier 106",
+    "type": "Spiral Galaxy",
+    "constellation": "Canes Venatici",
+    "ra_deg": 184.74,
+    "dec_deg": 47.3,
+    "radius_deg": 0.4,
+    "catalogs": [
+      "M 106",
+      "M106",
+      "Messier 106",
+      "NGC 4258"
+    ],
+    "common_names": [
+      "Messier 106"
+    ],
+    "search_tokens": [
+      "m 106",
+      "m-106",
+      "m106",
+      "messier 106",
+      "messier-106",
+      "messier106",
+      "ngc 4258",
+      "ngc-4258",
+      "ngc4258"
+    ]
+  },
+  {
+    "id": "m107",
+    "name": "Messier 107",
+    "type": "Globular Cluster",
+    "constellation": "Ophiuchus",
+    "ra_deg": 248.13,
+    "dec_deg": -13.05,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "Messier 107",
+      "M 107",
+      "M107",
+      "NGC 6171"
+    ],
+    "common_names": [
+      "Messier 107"
+    ],
+    "search_tokens": [
+      "m 107",
+      "m-107",
+      "m107",
+      "messier 107",
+      "messier-107",
+      "messier107",
+      "ngc 6171",
+      "ngc-6171",
+      "ngc6171"
+    ]
+  },
+  {
+    "id": "m108",
+    "name": "Surfboard Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Ursa Major",
+    "ra_deg": 167.88,
+    "dec_deg": 55.67,
+    "radius_deg": 0.25,
+    "catalogs": [
+      "Messier 108",
+      "M 108",
+      "NGC 3556",
+      "M108"
+    ],
+    "common_names": [
+      "Surfboard Galaxy"
+    ],
+    "search_tokens": [
+      "m 108",
+      "m-108",
+      "m108",
+      "messier 108",
+      "messier-108",
+      "messier108",
+      "ngc 3556",
+      "ngc-3556",
+      "ngc3556",
+      "surfboard",
+      "surfboard galaxy",
+      "surfboard-galaxy",
+      "surfboardgalaxy"
+    ]
+  },
+  {
+    "id": "m109",
+    "name": "Messier 109",
+    "type": "Spiral Galaxy",
+    "constellation": "Ursa Major",
+    "ra_deg": 179.4,
+    "dec_deg": 53.37,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "NGC 3992",
+      "M 109",
+      "M109",
+      "Messier 109"
+    ],
+    "common_names": [
+      "Messier 109"
+    ],
+    "search_tokens": [
+      "m 109",
+      "m-109",
+      "m109",
+      "messier 109",
+      "messier-109",
+      "messier109",
+      "ngc 3992",
+      "ngc-3992",
+      "ngc3992"
+    ]
+  },
+  {
+    "id": "m110",
+    "name": "Edward Young Star (M 110)",
+    "type": "Elliptical Galaxy",
+    "constellation": "Andromeda",
+    "ra_deg": 10.1,
+    "dec_deg": 41.68,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "M 110",
+      "M110",
+      "NGC 205",
+      "M31 Satellite",
+      "Messier 110"
+    ],
+    "common_names": [
+      "Edward Young Star (M 110)"
+    ],
+    "search_tokens": [
+      "edward young star (m 110)",
+      "edward-young-star-(m-110)",
+      "edwardyoungstar(m110)",
+      "m 110",
+      "m-110",
+      "m110",
+      "m31 satellite",
+      "m31-satellite",
+      "m31satellite",
+      "messier 110",
+      "messier-110",
+      "messier110",
+      "ngc 205",
+      "ngc-205",
+      "ngc205"
+    ]
+  },
+  {
+    "id": "ngc891",
+    "name": "Silver Sliver Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Andromeda",
+    "ra_deg": 35.64,
+    "dec_deg": 42.35,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "NGC 891",
+      "Caldwell 23",
+      "C 23"
+    ],
+    "common_names": [
+      "Silver Sliver Galaxy",
+      "Outer Limits Galaxy"
+    ],
+    "search_tokens": [
+      "c 23",
+      "c-23",
+      "c23",
+      "caldwell 23",
+      "caldwell-23",
+      "caldwell23",
+      "ngc 891",
+      "ngc-891",
+      "ngc891",
+      "outer limits",
+      "outer limits galaxy",
+      "outer-limits-galaxy",
+      "outerlimits",
+      "outerlimitsgalaxy",
+      "silver sliver",
+      "silver sliver galaxy",
+      "silver-sliver-galaxy",
+      "silversliver",
+      "silverslivergalaxy"
+    ]
+  },
+  {
+    "id": "ngc253",
+    "name": "Sculptor Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Sculptor",
+    "ra_deg": 11.89,
+    "dec_deg": -25.29,
+    "radius_deg": 0.6,
+    "catalogs": [
+      "NGC 253",
+      "Caldwell 65",
+      "C 65"
+    ],
+    "common_names": [
+      "Sculptor Galaxy",
+      "Silver Coin Galaxy"
+    ],
+    "search_tokens": [
+      "c 65",
+      "c-65",
+      "c65",
+      "caldwell 65",
+      "caldwell-65",
+      "caldwell65",
+      "ngc 253",
+      "ngc-253",
+      "ngc253",
+      "sculptor",
+      "sculptor galaxy",
+      "sculptor-galaxy",
+      "sculptorgalaxy",
+      "silver coin",
+      "silver coin galaxy",
+      "silver-coin-galaxy",
+      "silvercoin",
+      "silvercoingalaxy"
+    ]
+  },
+  {
+    "id": "ngc6946",
+    "name": "Fireworks Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Cepheus",
+    "ra_deg": 308.72,
+    "dec_deg": 60.15,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "NGC 6946",
+      "Caldwell 12",
+      "C 12",
+      "Arp 29"
+    ],
+    "common_names": [
+      "Fireworks Galaxy"
+    ],
+    "search_tokens": [
+      "arp 29",
+      "arp-29",
+      "arp29",
+      "c 12",
+      "c-12",
+      "c12",
+      "caldwell 12",
+      "caldwell-12",
+      "caldwell12",
+      "fireworks",
+      "fireworks galaxy",
+      "fireworks-galaxy",
+      "fireworksgalaxy",
+      "ngc 6946",
+      "ngc-6946",
+      "ngc6946"
+    ]
+  },
+  {
+    "id": "ngc4565",
+    "name": "Needle Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Coma Berenices",
+    "ra_deg": 189.09,
+    "dec_deg": 25.99,
+    "radius_deg": 0.45,
+    "catalogs": [
+      "NGC 4565",
+      "Caldwell 38",
+      "C 38"
+    ],
+    "common_names": [
+      "Needle Galaxy"
+    ],
+    "search_tokens": [
+      "c 38",
+      "c-38",
+      "c38",
+      "caldwell 38",
+      "caldwell-38",
+      "caldwell38",
+      "needle",
+      "needle galaxy",
+      "needle-galaxy",
+      "needlegalaxy",
+      "ngc 4565",
+      "ngc-4565",
+      "ngc4565"
+    ]
+  },
+  {
+    "id": "ngc4631",
+    "name": "Whale Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Canes Venatici",
+    "ra_deg": 190.53,
+    "dec_deg": 32.54,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "NGC 4631",
+      "Caldwell 32",
+      "C 32",
+      "Arp 281"
+    ],
+    "common_names": [
+      "Whale Galaxy",
+      "Herring Galaxy"
+    ],
+    "search_tokens": [
+      "arp 281",
+      "arp-281",
+      "arp281",
+      "c 32",
+      "c-32",
+      "c32",
+      "caldwell 32",
+      "caldwell-32",
+      "caldwell32",
+      "herring",
+      "herring galaxy",
+      "herring-galaxy",
+      "herringgalaxy",
+      "ngc 4631",
+      "ngc-4631",
+      "ngc4631",
+      "whale",
+      "whale galaxy",
+      "whale-galaxy",
+      "whalegalaxy"
+    ]
+  },
+  {
+    "id": "ngc4656",
+    "name": "Hockey Stick Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Canes Venatici",
+    "ra_deg": 190.99,
+    "dec_deg": 32.2,
+    "radius_deg": 0.3,
+    "catalogs": [
+      "NGC 4656",
+      "NGC 4657",
+      "Crowbar Galaxy"
+    ],
+    "common_names": [
+      "Hockey Stick Galaxy",
+      "Crowbar Galaxy"
+    ],
+    "search_tokens": [
+      "crowbar",
+      "crowbar galaxy",
+      "crowbar-galaxy",
+      "crowbargalaxy",
+      "hockey stick",
+      "hockey stick galaxy",
+      "hockey-stick-galaxy",
+      "hockeystick",
+      "hockeystickgalaxy",
+      "ngc 4656",
+      "ngc 4657",
+      "ngc-4656",
+      "ngc-4657",
+      "ngc4656",
+      "ngc4657"
+    ]
+  },
+  {
+    "id": "ngc7331",
+    "name": "Deer Lick Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Pegasus",
+    "ra_deg": 339.27,
+    "dec_deg": 34.42,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "NGC 7331",
+      "Caldwell 30",
+      "C 30"
+    ],
+    "common_names": [
+      "Deer Lick Galaxy"
+    ],
+    "search_tokens": [
+      "c 30",
+      "c-30",
+      "c30",
+      "caldwell 30",
+      "caldwell-30",
+      "caldwell30",
+      "deer lick",
+      "deer lick galaxy",
+      "deer-lick-galaxy",
+      "deerlick",
+      "deerlickgalaxy",
+      "ngc 7331",
+      "ngc-7331",
+      "ngc7331"
+    ]
+  },
+  {
+    "id": "stephans-quintet",
+    "name": "Stephan's Quintet",
+    "type": "Galaxy Group",
+    "constellation": "Pegasus",
+    "ra_deg": 339.01,
+    "dec_deg": 33.96,
+    "radius_deg": 0.2,
+    "catalogs": [
+      "HCG 92",
+      "Arp 319",
+      "NGC 7317",
+      "NGC 7318",
+      "NGC 7319",
+      "NGC 7320"
+    ],
+    "common_names": [
+      "Stephan's Quintet"
+    ],
+    "search_tokens": [
+      "arp 319",
+      "arp-319",
+      "arp319",
+      "hcg 92",
+      "hcg-92",
+      "hcg92",
+      "ngc 7317",
+      "ngc 7318",
+      "ngc 7319",
+      "ngc 7320",
+      "ngc-7317",
+      "ngc-7318",
+      "ngc-7319",
+      "ngc-7320",
+      "ngc7317",
+      "ngc7318",
+      "ngc7319",
+      "ngc7320",
+      "stephan's quintet",
+      "stephan's-quintet",
+      "stephan'squintet"
+    ]
+  },
+  {
+    "id": "ngc869-884",
+    "name": "Double Cluster",
+    "type": "Open Cluster",
+    "constellation": "Perseus",
+    "ra_deg": 34.75,
+    "dec_deg": 57.15,
+    "radius_deg": 0.75,
+    "catalogs": [
+      "NGC 869",
+      "NGC 884",
+      "Caldwell 14",
+      "C 14",
+      "h + chi Persei"
+    ],
+    "common_names": [
+      "Double Cluster",
+      "h & chi Persei"
+    ],
+    "search_tokens": [
+      "c 14",
+      "c-14",
+      "c14",
+      "caldwell 14",
+      "caldwell-14",
+      "caldwell14",
+      "double",
+      "double cluster",
+      "double-cluster",
+      "doublecluster",
+      "h & chi persei",
+      "h + chi persei",
+      "h&chipersei",
+      "h+chipersei",
+      "h-&-chi-persei",
+      "h-+-chi-persei",
+      "ngc 869",
+      "ngc 884",
+      "ngc-869",
+      "ngc-884",
+      "ngc869",
+      "ngc884"
+    ]
+  },
+  {
+    "id": "ngc457",
+    "name": "Owl Cluster (ET Cluster)",
+    "type": "Open Cluster",
+    "constellation": "Cassiopeia",
+    "ra_deg": 19.8,
+    "dec_deg": 58.33,
+    "radius_deg": 0.3,
+    "catalogs": [
+      "NGC 457",
+      "Caldwell 13",
+      "C 13"
+    ],
+    "common_names": [
+      "Owl Cluster",
+      "ET Cluster",
+      "Kachina Doll Cluster"
+    ],
+    "search_tokens": [
+      "c 13",
+      "c-13",
+      "c13",
+      "caldwell 13",
+      "caldwell-13",
+      "caldwell13",
+      "et cluster",
+      "et-cluster",
+      "etcluster",
+      "kachina doll",
+      "kachina doll cluster",
+      "kachina-doll-cluster",
+      "kachinadoll",
+      "kachinadollcluster",
+      "ngc 457",
+      "ngc-457",
+      "ngc457",
+      "owl",
+      "owl (et)",
+      "owl cluster",
+      "owl cluster (et cluster)",
+      "owl(et)",
+      "owl-cluster",
+      "owl-cluster-(et-cluster)",
+      "owlcluster",
+      "owlcluster(etcluster)"
+    ]
+  },
+  {
+    "id": "ngc7789",
+    "name": "Caroline's Rose Cluster",
+    "type": "Open Cluster",
+    "constellation": "Cassiopeia",
+    "ra_deg": 359.33,
+    "dec_deg": 56.71,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "NGC 7789",
+      "White Rose Cluster"
+    ],
+    "common_names": [
+      "Caroline's Rose Cluster",
+      "White Rose Cluster"
+    ],
+    "search_tokens": [
+      "caroline's rose",
+      "caroline's rose cluster",
+      "caroline's-rose-cluster",
+      "caroline'srose",
+      "caroline'srosecluster",
+      "ngc 7789",
+      "ngc-7789",
+      "ngc7789",
+      "white rose",
+      "white rose cluster",
+      "white-rose-cluster",
+      "whiterose",
+      "whiterosecluster"
+    ]
+  },
+  {
+    "id": "ngc3628",
+    "name": "Hamburger Galaxy (Leo Triplet)",
+    "type": "Spiral Galaxy",
+    "constellation": "Leo",
+    "ra_deg": 170.07,
+    "dec_deg": 13.59,
+    "radius_deg": 0.3,
+    "catalogs": [
+      "NGC 3628",
+      "Leo Triplet",
+      "Sarah's Galaxy"
+    ],
+    "common_names": [
+      "Hamburger Galaxy"
+    ],
+    "search_tokens": [
+      "hamburger",
+      "hamburger (leo triplet)",
+      "hamburger galaxy",
+      "hamburger galaxy (leo triplet)",
+      "hamburger(leotriplet)",
+      "hamburger-galaxy",
+      "hamburger-galaxy-(leo-triplet)",
+      "hamburgergalaxy",
+      "hamburgergalaxy(leotriplet)",
+      "leo triplet",
+      "leo-triplet",
+      "leotriplet",
+      "ngc 3628",
+      "ngc-3628",
+      "ngc3628",
+      "sarah's",
+      "sarah's galaxy",
+      "sarah's-galaxy",
+      "sarah'sgalaxy"
+    ]
+  },
+  {
+    "id": "ngc7293",
+    "name": "Helix Nebula",
+    "type": "Planetary Nebula",
+    "constellation": "Aquarius",
+    "ra_deg": 337.41,
+    "dec_deg": -20.84,
+    "radius_deg": 0.45,
+    "catalogs": [
+      "NGC 7293",
+      "Caldwell 63",
+      "C 63"
+    ],
+    "common_names": [
+      "Helix Nebula",
+      "Eye of God"
+    ],
+    "search_tokens": [
+      "c 63",
+      "c-63",
+      "c63",
+      "caldwell 63",
+      "caldwell-63",
+      "caldwell63",
+      "eye of god",
+      "eye-of-god",
+      "eyeofgod",
+      "helix",
+      "helix nebula",
+      "helix-nebula",
+      "helixnebula",
+      "ngc 7293",
+      "ngc-7293",
+      "ngc7293"
+    ]
+  },
+  {
+    "id": "ngc6543",
+    "name": "Cat's Eye Nebula",
+    "type": "Planetary Nebula",
+    "constellation": "Draco",
+    "ra_deg": 269.64,
+    "dec_deg": 66.63,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "NGC 6543",
+      "Caldwell 6",
+      "C 6"
+    ],
+    "common_names": [
+      "Cat's Eye Nebula"
+    ],
+    "search_tokens": [
+      "c 6",
+      "c-6",
+      "c6",
+      "caldwell 6",
+      "caldwell-6",
+      "caldwell6",
+      "cat's eye",
+      "cat's eye nebula",
+      "cat's-eye-nebula",
+      "cat'seye",
+      "cat'seyenebula",
+      "ngc 6543",
+      "ngc-6543",
+      "ngc6543"
+    ]
+  },
+  {
+    "id": "ngc2392",
+    "name": "Eskimo Nebula (Clownface)",
+    "type": "Planetary Nebula",
+    "constellation": "Gemini",
+    "ra_deg": 112.29,
+    "dec_deg": 20.91,
+    "radius_deg": 0.15,
+    "catalogs": [
+      "NGC 2392",
+      "Caldwell 39",
+      "C 39"
+    ],
+    "common_names": [
+      "Eskimo Nebula",
+      "Clownface Nebula"
+    ],
+    "search_tokens": [
+      "c 39",
+      "c-39",
+      "c39",
+      "caldwell 39",
+      "caldwell-39",
+      "caldwell39",
+      "clownface",
+      "clownface nebula",
+      "clownface-nebula",
+      "clownfacenebula",
+      "eskimo",
+      "eskimo (clownface)",
+      "eskimo nebula",
+      "eskimo nebula (clownface)",
+      "eskimo(clownface)",
+      "eskimo-nebula",
+      "eskimo-nebula-(clownface)",
+      "eskimonebula",
+      "eskimonebula(clownface)",
+      "ngc 2392",
+      "ngc-2392",
+      "ngc2392"
+    ]
+  },
+  {
+    "id": "ic405",
+    "name": "Flaming Star Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Auriga",
+    "ra_deg": 79.07,
+    "dec_deg": 34.35,
+    "radius_deg": 0.5,
+    "catalogs": [
+      "IC 405",
+      "Caldwell 31",
+      "C 31",
+      "Sh2-229"
+    ],
+    "common_names": [
+      "Flaming Star Nebula"
+    ],
+    "search_tokens": [
+      "c 31",
+      "c-31",
+      "c31",
+      "caldwell 31",
+      "caldwell-31",
+      "caldwell31",
+      "flaming star",
+      "flaming star nebula",
+      "flaming-star-nebula",
+      "flamingstar",
+      "flamingstarnebula",
+      "ic 405",
+      "ic-405",
+      "ic405",
+      "sh2 229",
+      "sh2-229",
+      "sh2229"
+    ]
+  },
+  {
+    "id": "ic410",
+    "name": "Tadpoles Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Auriga",
+    "ra_deg": 80.67,
+    "dec_deg": 33.48,
+    "radius_deg": 0.45,
+    "catalogs": [
+      "IC 410",
+      "NGC 1893",
+      "Sh2-236"
+    ],
+    "common_names": [
+      "Tadpoles Nebula",
+      "Tadpole Nebula"
+    ],
+    "search_tokens": [
+      "ic 410",
+      "ic-410",
+      "ic410",
+      "ngc 1893",
+      "ngc-1893",
+      "ngc1893",
+      "sh2 236",
+      "sh2-236",
+      "sh2236",
+      "tadpole",
+      "tadpole nebula",
+      "tadpole-nebula",
+      "tadpolenebula",
+      "tadpoles",
+      "tadpoles nebula",
+      "tadpoles-nebula",
+      "tadpolesnebula"
+    ]
+  },
+  {
+    "id": "ic443",
+    "name": "Jellyfish Nebula",
+    "type": "Supernova Remnant",
+    "constellation": "Gemini",
+    "ra_deg": 94.25,
+    "dec_deg": 22.57,
+    "radius_deg": 0.65,
+    "catalogs": [
+      "IC 443",
+      "Sh2-248"
+    ],
+    "common_names": [
+      "Jellyfish Nebula"
+    ],
+    "search_tokens": [
+      "ic 443",
+      "ic-443",
+      "ic443",
+      "jellyfish",
+      "jellyfish nebula",
+      "jellyfish-nebula",
+      "jellyfishnebula",
+      "sh2 248",
+      "sh2-248",
+      "sh2248"
+    ]
+  },
+  {
+    "id": "ngc6334",
+    "name": "Cat's Paw Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Scorpius",
+    "ra_deg": 260.2,
+    "dec_deg": -35.78,
+    "radius_deg": 0.65,
+    "catalogs": [
+      "NGC 6334",
+      "Sh2-8"
+    ],
+    "common_names": [
+      "Cat's Paw Nebula",
+      "Bear Claw Nebula"
+    ],
+    "search_tokens": [
+      "bear claw",
+      "bear claw nebula",
+      "bear-claw-nebula",
+      "bearclaw",
+      "bearclawnebula",
+      "cat's paw",
+      "cat's paw nebula",
+      "cat's-paw-nebula",
+      "cat'spaw",
+      "cat'spawnebula",
+      "ngc 6334",
+      "ngc-6334",
+      "ngc6334",
+      "sh2 8",
+      "sh2-8",
+      "sh28"
+    ]
+  },
+  {
+    "id": "ngc6357",
+    "name": "Lobster Nebula (War and Peace)",
+    "type": "Emission Nebula",
+    "constellation": "Scorpius",
+    "ra_deg": 261.18,
+    "dec_deg": -34.2,
+    "radius_deg": 0.65,
+    "catalogs": [
+      "NGC 6357",
+      "Sh2-11"
+    ],
+    "common_names": [
+      "Lobster Nebula",
+      "War and Peace Nebula"
+    ],
+    "search_tokens": [
+      "lobster",
+      "lobster (war and peace)",
+      "lobster nebula",
+      "lobster nebula (war and peace)",
+      "lobster(warandpeace)",
+      "lobster-nebula",
+      "lobster-nebula-(war-and-peace)",
+      "lobsternebula",
+      "lobsternebula(warandpeace)",
+      "ngc 6357",
+      "ngc-6357",
+      "ngc6357",
+      "sh2 11",
+      "sh2-11",
+      "sh211",
+      "war and peace",
+      "war and peace nebula",
+      "war-and-peace-nebula",
+      "warandpeace",
+      "warandpeacenebula"
+    ]
+  },
+  {
+    "id": "rho-oph",
+    "name": "Rho Ophiuchi Cloud Complex",
+    "type": "Reflection Nebula",
+    "constellation": "Ophiuchus",
+    "ra_deg": 246.4,
+    "dec_deg": -24.55,
+    "radius_deg": 2.2,
+    "catalogs": [
+      "IC 4604",
+      "Rho Ophiuchi"
+    ],
+    "common_names": [
+      "Rho Ophiuchi Cloud Complex"
+    ],
+    "search_tokens": [
+      "ic 4604",
+      "ic-4604",
+      "ic4604",
+      "rho ophiuchi",
+      "rho ophiuchi cloud complex",
+      "rho-ophiuchi",
+      "rho-ophiuchi-cloud-complex",
+      "rhoophiuchi",
+      "rhoophiuchicloudcomplex"
+    ]
+  },
+  {
+    "id": "sh2-129",
+    "name": "Flying Bat & Squid Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Cepheus",
+    "ra_deg": 317.95,
+    "dec_deg": 60.05,
+    "radius_deg": 1.4,
+    "catalogs": [
+      "Sh2-129",
+      "Ou4",
+      "Outters 4"
+    ],
+    "common_names": [
+      "Flying Bat Nebula",
+      "Giant Squid Nebula"
+    ],
+    "search_tokens": [
+      "flying bat",
+      "flying bat & squid",
+      "flying bat & squid nebula",
+      "flying bat nebula",
+      "flying-bat-&-squid-nebula",
+      "flying-bat-nebula",
+      "flyingbat",
+      "flyingbat&squid",
+      "flyingbat&squidnebula",
+      "flyingbatnebula",
+      "giant squid",
+      "giant squid nebula",
+      "giant-squid-nebula",
+      "giantsquid",
+      "giantsquidnebula",
+      "ou4",
+      "outters 4",
+      "outters-4",
+      "outters4",
+      "sh2 129",
+      "sh2-129",
+      "sh2129"
+    ]
+  },
+  {
+    "id": "sh2-101",
+    "name": "Tulip Nebula",
+    "type": "Emission Nebula",
+    "constellation": "Cygnus",
+    "ra_deg": 300.08,
+    "dec_deg": 35.28,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "Sh2-101",
+      "Sharpless 101"
+    ],
+    "common_names": [
+      "Tulip Nebula"
+    ],
+    "search_tokens": [
+      "sh2 101",
+      "sh2-101",
+      "sh2101",
+      "sharpless 101",
+      "sharpless-101",
+      "sharpless101",
+      "tulip",
+      "tulip nebula",
+      "tulip-nebula",
+      "tulipnebula"
+    ]
+  },
+  {
+    "id": "ngc5128",
+    "name": "Centaurus A",
+    "type": "Lenticular Galaxy",
+    "constellation": "Centaurus",
+    "ra_deg": 201.37,
+    "dec_deg": -43.02,
+    "radius_deg": 0.55,
+    "catalogs": [
+      "NGC 5128",
+      "Caldwell 77",
+      "C 77",
+      "Arp 153"
+    ],
+    "common_names": [
+      "Centaurus A"
+    ],
+    "search_tokens": [
+      "arp 153",
+      "arp-153",
+      "arp153",
+      "c 77",
+      "c-77",
+      "c77",
+      "caldwell 77",
+      "caldwell-77",
+      "caldwell77",
+      "centaurus a",
+      "centaurus-a",
+      "centaurusa",
+      "ngc 5128",
+      "ngc-5128",
+      "ngc5128"
+    ]
+  },
+  {
+    "id": "ngc1365",
+    "name": "Great Barred Spiral Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Fornax",
+    "ra_deg": 53.4,
+    "dec_deg": -36.14,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "NGC 1365"
+    ],
+    "common_names": [
+      "Great Barred Spiral Galaxy"
+    ],
+    "search_tokens": [
+      "great barred spiral",
+      "great barred spiral galaxy",
+      "great-barred-spiral-galaxy",
+      "greatbarredspiral",
+      "greatbarredspiralgalaxy",
+      "ngc 1365",
+      "ngc-1365",
+      "ngc1365"
+    ]
+  },
+  {
+    "id": "ngc2403",
+    "name": "NGC 2403 Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Camelopardalis",
+    "ra_deg": 114.21,
+    "dec_deg": 65.6,
+    "radius_deg": 0.4,
+    "catalogs": [
+      "NGC 2403",
+      "Caldwell 7",
+      "C 7"
+    ],
+    "common_names": [
+      "NGC 2403"
+    ],
+    "search_tokens": [
+      "c 7",
+      "c-7",
+      "c7",
+      "caldwell 7",
+      "caldwell-7",
+      "caldwell7",
+      "ngc 2403",
+      "ngc 2403 galaxy",
+      "ngc-2403",
+      "ngc-2403-galaxy",
+      "ngc2403",
+      "ngc2403galaxy"
+    ]
+  },
+  {
+    "id": "ngc4244",
+    "name": "Silver Needle Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Canes Venatici",
+    "ra_deg": 184.37,
+    "dec_deg": 37.81,
+    "radius_deg": 0.35,
+    "catalogs": [
+      "NGC 4244",
+      "Caldwell 26",
+      "C 26"
+    ],
+    "common_names": [
+      "Silver Needle Galaxy"
+    ],
+    "search_tokens": [
+      "c 26",
+      "c-26",
+      "c26",
+      "caldwell 26",
+      "caldwell-26",
+      "caldwell26",
+      "ngc 4244",
+      "ngc-4244",
+      "ngc4244",
+      "silver needle",
+      "silver needle galaxy",
+      "silver-needle-galaxy",
+      "silverneedle",
+      "silverneedlegalaxy"
+    ]
+  },
+  {
+    "id": "ic342",
+    "name": "Hidden Galaxy",
+    "type": "Spiral Galaxy",
+    "constellation": "Camelopardalis",
+    "ra_deg": 56.7,
+    "dec_deg": 68.1,
+    "radius_deg": 0.45,
+    "catalogs": [
+      "IC 342",
+      "Caldwell 5",
+      "C 5"
+    ],
+    "common_names": [
+      "Hidden Galaxy"
+    ],
+    "search_tokens": [
+      "c 5",
+      "c-5",
+      "c5",
+      "caldwell 5",
+      "caldwell-5",
+      "caldwell5",
+      "hidden",
+      "hidden galaxy",
+      "hidden-galaxy",
+      "hiddengalaxy",
+      "ic 342",
+      "ic-342",
+      "ic342"
+    ]
+  },
+  {
+    "id": "sadr",
+    "name": "Sadr",
+    "type": "Major Star",
+    "constellation": "Cygnus",
+    "ra_deg": 305.56,
+    "dec_deg": 40.26,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 194093",
+      "Gamma Cygni",
+      "37 Cygni",
+      "HIP 100453"
+    ],
+    "common_names": [
+      "Sadr",
+      "Heart of Cygnus"
+    ],
+    "search_tokens": [
+      "37 cygni",
+      "37-cygni",
+      "37cygni",
+      "gamma cygni",
+      "gamma-cygni",
+      "gammacygni",
+      "hd 194093",
+      "hd-194093",
+      "hd194093",
+      "heart of cygnus",
+      "heart-of-cygnus",
+      "heartofcygnus",
+      "hip 100453",
+      "hip-100453",
+      "hip100453",
+      "sadr"
+    ]
+  },
+  {
+    "id": "deneb",
+    "name": "Deneb",
+    "type": "Major Star",
+    "constellation": "Cygnus",
+    "ra_deg": 310.36,
+    "dec_deg": 45.28,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 187076",
+      "Alpha Cygni",
+      "50 Cygni",
+      "HIP 97165"
+    ],
+    "common_names": [
+      "Deneb",
+      "Tail of Cygnus"
+    ],
+    "search_tokens": [
+      "50 cygni",
+      "50-cygni",
+      "50cygni",
+      "alpha cygni",
+      "alpha-cygni",
+      "alphacygni",
+      "deneb",
+      "hd 187076",
+      "hd-187076",
+      "hd187076",
+      "hip 97165",
+      "hip-97165",
+      "hip97165",
+      "tail of cygnus",
+      "tail-of-cygnus",
+      "tailofcygnus"
+    ]
+  },
+  {
+    "id": "albireo",
+    "name": "Albireo",
+    "type": "Major Star",
+    "constellation": "Cygnus",
+    "ra_deg": 290.93,
+    "dec_deg": 27.96,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 183912",
+      "Beta Cygni",
+      "6 Cygni"
+    ],
+    "common_names": [
+      "Albireo",
+      "Eye of Cygnus"
+    ],
+    "search_tokens": [
+      "6 cygni",
+      "6-cygni",
+      "6cygni",
+      "albireo",
+      "beta cygni",
+      "beta-cygni",
+      "betacygni",
+      "eye of cygnus",
+      "eye-of-cygnus",
+      "eyeofcygnus",
+      "hd 183912",
+      "hd-183912",
+      "hd183912"
+    ]
+  },
+  {
+    "id": "52-cygni",
+    "name": "52 Cygni",
+    "type": "Major Star",
+    "constellation": "Cygnus",
+    "ra_deg": 311.41,
+    "dec_deg": 30.72,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "52 Cyg",
+      "HD 197950",
+      "HR 7949"
+    ],
+    "common_names": [
+      "52 Cygni",
+      "Veil Illuminator"
+    ],
+    "search_tokens": [
+      "52 cyg",
+      "52 cygni",
+      "52-cyg",
+      "52-cygni",
+      "52cyg",
+      "52cygni",
+      "hd 197950",
+      "hd-197950",
+      "hd197950",
+      "hr 7949",
+      "hr-7949",
+      "hr7949",
+      "veil illuminator",
+      "veil-illuminator",
+      "veililluminator"
+    ]
+  },
+  {
+    "id": "gienah",
+    "name": "Gienah",
+    "type": "Major Star",
+    "constellation": "Cygnus",
+    "ra_deg": 311.53,
+    "dec_deg": 33.97,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 197989",
+      "Epsilon Cygni",
+      "53 Cygni"
+    ],
+    "common_names": [
+      "Gienah"
+    ],
+    "search_tokens": [
+      "53 cygni",
+      "53-cygni",
+      "53cygni",
+      "epsilon cygni",
+      "epsilon-cygni",
+      "epsiloncygni",
+      "gienah",
+      "hd 197989",
+      "hd-197989",
+      "hd197989"
+    ]
+  },
+  {
+    "id": "delta-cygni",
+    "name": "Delta Cygni (Rukba)",
+    "type": "Major Star",
+    "constellation": "Cygnus",
+    "ra_deg": 296.24,
+    "dec_deg": 45.13,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 186882",
+      "Delta Cyg"
+    ],
+    "common_names": [
+      "Rukba",
+      "Delta Cygni"
+    ],
+    "search_tokens": [
+      "delta cyg",
+      "delta cygni",
+      "delta cygni (rukba)",
+      "delta-cyg",
+      "delta-cygni",
+      "delta-cygni-(rukba)",
+      "deltacyg",
+      "deltacygni",
+      "deltacygni(rukba)",
+      "hd 186882",
+      "hd-186882",
+      "hd186882",
+      "rukba"
+    ]
+  },
+  {
+    "id": "hd-199547",
+    "name": "HD 199547 (Cygnus Wall Star)",
+    "type": "Major Star",
+    "constellation": "Cygnus",
+    "ra_deg": 314.16,
+    "dec_deg": 43.64,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 199547",
+      "SAO 49974"
+    ],
+    "common_names": [
+      "Cygnus Wall Star"
+    ],
+    "search_tokens": [
+      "cygnus wall star",
+      "cygnus-wall-star",
+      "cygnuswallstar",
+      "hd 199547",
+      "hd 199547 (cygnus wall star)",
+      "hd-199547",
+      "hd-199547-(cygnus-wall-star)",
+      "hd199547",
+      "hd199547(cygnuswallstar)",
+      "sao 49974",
+      "sao-49974",
+      "sao49974"
+    ]
+  },
+  {
+    "id": "hd-198626",
+    "name": "HD 198626 (Veil Star)",
+    "type": "Major Star",
+    "constellation": "Cygnus",
+    "ra_deg": 312.73,
+    "dec_deg": 30.92,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 198626"
+    ],
+    "common_names": [
+      "East/West Veil Guide Star"
+    ],
+    "search_tokens": [
+      "east/west veil guide star",
+      "east/west-veil-guide-star",
+      "east/westveilguidestar",
+      "hd 198626",
+      "hd 198626 (veil star)",
+      "hd-198626",
+      "hd-198626-(veil-star)",
+      "hd198626",
+      "hd198626(veilstar)"
+    ]
+  },
+  {
+    "id": "hd-199479",
+    "name": "HD 199479",
+    "type": "Major Star",
+    "constellation": "Cygnus",
+    "ra_deg": 313.98,
+    "dec_deg": 40.4,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 199479"
+    ],
+    "common_names": [
+      "VeraLux Cygnus Star"
+    ],
+    "search_tokens": [
+      "hd 199479",
+      "hd-199479",
+      "hd199479",
+      "veralux cygnus star",
+      "veralux-cygnus-star",
+      "veraluxcygnusstar"
+    ]
+  },
+  {
+    "id": "vega",
+    "name": "Vega",
+    "type": "Major Star",
+    "constellation": "Lyra",
+    "ra_deg": 279.23,
+    "dec_deg": 38.78,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 172167",
+      "Alpha Lyrae",
+      "3 Lyrae",
+      "HIP 91262"
+    ],
+    "common_names": [
+      "Vega"
+    ],
+    "search_tokens": [
+      "3 lyrae",
+      "3-lyrae",
+      "3lyrae",
+      "alpha lyrae",
+      "alpha-lyrae",
+      "alphalyrae",
+      "hd 172167",
+      "hd-172167",
+      "hd172167",
+      "hip 91262",
+      "hip-91262",
+      "hip91262",
+      "vega"
+    ]
+  },
+  {
+    "id": "altair",
+    "name": "Altair",
+    "type": "Major Star",
+    "constellation": "Aquila",
+    "ra_deg": 297.7,
+    "dec_deg": 8.87,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 187642",
+      "Alpha Aquilae",
+      "HIP 97649"
+    ],
+    "common_names": [
+      "Altair"
+    ],
+    "search_tokens": [
+      "alpha aquilae",
+      "alpha-aquilae",
+      "alphaaquilae",
+      "altair",
+      "hd 187642",
+      "hd-187642",
+      "hd187642",
+      "hip 97649",
+      "hip-97649",
+      "hip97649"
+    ]
+  },
+  {
+    "id": "mu-cephei",
+    "name": "Mu Cephei (Garnet Star)",
+    "type": "Major Star",
+    "constellation": "Cepheus",
+    "ra_deg": 326.05,
+    "dec_deg": 58.78,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 206936",
+      "Mu Cep",
+      "Herschel's Garnet Star"
+    ],
+    "common_names": [
+      "Garnet Star",
+      "Herschel's Garnet Star"
+    ],
+    "search_tokens": [
+      "garnet star",
+      "garnet-star",
+      "garnetstar",
+      "hd 206936",
+      "hd-206936",
+      "hd206936",
+      "herschel's garnet star",
+      "herschel's-garnet-star",
+      "herschel'sgarnetstar",
+      "mu cep",
+      "mu cephei (garnet star)",
+      "mu-cep",
+      "mu-cephei-(garnet-star)",
+      "mucep",
+      "mucephei(garnetstar)"
+    ]
+  },
+  {
+    "id": "alderamin",
+    "name": "Alderamin",
+    "type": "Major Star",
+    "constellation": "Cepheus",
+    "ra_deg": 319.64,
+    "dec_deg": 62.59,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 203280",
+      "Alpha Cephei"
+    ],
+    "common_names": [
+      "Alderamin"
+    ],
+    "search_tokens": [
+      "alderamin",
+      "alpha cephei",
+      "alpha-cephei",
+      "alphacephei",
+      "hd 203280",
+      "hd-203280",
+      "hd203280"
+    ]
+  },
+  {
+    "id": "alfirk",
+    "name": "Alfirk (Beta Cephei)",
+    "type": "Major Star",
+    "constellation": "Cepheus",
+    "ra_deg": 322.16,
+    "dec_deg": 70.56,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 205021",
+      "Beta Cephei"
+    ],
+    "common_names": [
+      "Alfirk"
+    ],
+    "search_tokens": [
+      "alfirk",
+      "alfirk (beta cephei)",
+      "alfirk(betacephei)",
+      "alfirk-(beta-cephei)",
+      "beta cephei",
+      "beta-cephei",
+      "betacephei",
+      "hd 205021",
+      "hd-205021",
+      "hd205021"
+    ]
+  },
+  {
+    "id": "errai",
+    "name": "Errai (Gamma Cephei)",
+    "type": "Major Star",
+    "constellation": "Cepheus",
+    "ra_deg": 354.84,
+    "dec_deg": 77.63,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 222404",
+      "Gamma Cephei"
+    ],
+    "common_names": [
+      "Errai"
+    ],
+    "search_tokens": [
+      "errai",
+      "errai (gamma cephei)",
+      "errai(gammacephei)",
+      "errai-(gamma-cephei)",
+      "gamma cephei",
+      "gamma-cephei",
+      "gammacephei",
+      "hd 222404",
+      "hd-222404",
+      "hd222404"
+    ]
+  },
+  {
+    "id": "hd-210745",
+    "name": "HD 210745",
+    "type": "Major Star",
+    "constellation": "Cepheus",
+    "ra_deg": 332.96,
+    "dec_deg": 56.63,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 210745"
+    ],
+    "common_names": [
+      "HD 210745"
+    ],
+    "search_tokens": [
+      "hd 210745",
+      "hd-210745",
+      "hd210745"
+    ]
+  },
+  {
+    "id": "hd-237018",
+    "name": "HD 237018",
+    "type": "Major Star",
+    "constellation": "Cassiopeia",
+    "ra_deg": 43.2,
+    "dec_deg": 60.5,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 237018"
+    ],
+    "common_names": [
+      "Soul Guide Star"
+    ],
+    "search_tokens": [
+      "hd 237018",
+      "hd-237018",
+      "hd237018",
+      "soul guide star",
+      "soul-guide-star",
+      "soulguidestar"
+    ]
+  },
+  {
+    "id": "schedar",
+    "name": "Schedar",
+    "type": "Major Star",
+    "constellation": "Cassiopeia",
+    "ra_deg": 9.83,
+    "dec_deg": 56.54,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 3712",
+      "Alpha Cassiopeiae"
+    ],
+    "common_names": [
+      "Schedar"
+    ],
+    "search_tokens": [
+      "alpha cassiopeiae",
+      "alpha-cassiopeiae",
+      "alphacassiopeiae",
+      "hd 3712",
+      "hd-3712",
+      "hd3712",
+      "schedar"
+    ]
+  },
+  {
+    "id": "caph",
+    "name": "Caph",
+    "type": "Major Star",
+    "constellation": "Cassiopeia",
+    "ra_deg": 2.3,
+    "dec_deg": 59.15,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 432",
+      "Beta Cassiopeiae"
+    ],
+    "common_names": [
+      "Caph"
+    ],
+    "search_tokens": [
+      "beta cassiopeiae",
+      "beta-cassiopeiae",
+      "betacassiopeiae",
+      "caph",
+      "hd 432",
+      "hd-432",
+      "hd432"
+    ]
+  },
+  {
+    "id": "navi",
+    "name": "Navi (Gamma Cas)",
+    "type": "Major Star",
+    "constellation": "Cassiopeia",
+    "ra_deg": 14.18,
+    "dec_deg": 60.72,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 5394",
+      "Gamma Cassiopeiae"
+    ],
+    "common_names": [
+      "Navi",
+      "Gamma Cas"
+    ],
+    "search_tokens": [
+      "gamma cas",
+      "gamma cassiopeiae",
+      "gamma-cas",
+      "gamma-cassiopeiae",
+      "gammacas",
+      "gammacassiopeiae",
+      "hd 5394",
+      "hd-5394",
+      "hd5394",
+      "navi",
+      "navi (gamma cas)",
+      "navi(gammacas)",
+      "navi-(gamma-cas)"
+    ]
+  },
+  {
+    "id": "ruchbah",
+    "name": "Ruchbah",
+    "type": "Major Star",
+    "constellation": "Cassiopeia",
+    "ra_deg": 20.65,
+    "dec_deg": 60.23,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 8538",
+      "Delta Cassiopeiae"
+    ],
+    "common_names": [
+      "Ruchbah"
+    ],
+    "search_tokens": [
+      "delta cassiopeiae",
+      "delta-cassiopeiae",
+      "deltacassiopeiae",
+      "hd 8538",
+      "hd-8538",
+      "hd8538",
+      "ruchbah"
+    ]
+  },
+  {
+    "id": "segin",
+    "name": "Segin (Epsilon Cas)",
+    "type": "Major Star",
+    "constellation": "Cassiopeia",
+    "ra_deg": 28.6,
+    "dec_deg": 63.67,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 11415",
+      "Epsilon Cassiopeiae"
+    ],
+    "common_names": [
+      "Segin"
+    ],
+    "search_tokens": [
+      "epsilon cassiopeiae",
+      "epsilon-cassiopeiae",
+      "epsiloncassiopeiae",
+      "hd 11415",
+      "hd-11415",
+      "hd11415",
+      "segin",
+      "segin (epsilon cas)",
+      "segin(epsiloncas)",
+      "segin-(epsilon-cas)"
+    ]
+  },
+  {
+    "id": "mirach",
+    "name": "Mirach",
+    "type": "Major Star",
+    "constellation": "Andromeda",
+    "ra_deg": 17.43,
+    "dec_deg": 35.62,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 6870",
+      "Beta Andromedae"
+    ],
+    "common_names": [
+      "Mirach"
+    ],
+    "search_tokens": [
+      "beta andromedae",
+      "beta-andromedae",
+      "betaandromedae",
+      "hd 6870",
+      "hd-6870",
+      "hd6870",
+      "mirach"
+    ]
+  },
+  {
+    "id": "alpheratz",
+    "name": "Alpheratz",
+    "type": "Major Star",
+    "constellation": "Andromeda",
+    "ra_deg": 2.1,
+    "dec_deg": 29.09,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 358",
+      "Alpha Andromedae"
+    ],
+    "common_names": [
+      "Alpheratz"
+    ],
+    "search_tokens": [
+      "alpha andromedae",
+      "alpha-andromedae",
+      "alphaandromedae",
+      "alpheratz",
+      "hd 358",
+      "hd-358",
+      "hd358"
+    ]
+  },
+  {
+    "id": "almach",
+    "name": "Almach",
+    "type": "Major Star",
+    "constellation": "Andromeda",
+    "ra_deg": 30.97,
+    "dec_deg": 42.33,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 12533",
+      "Gamma Andromedae"
+    ],
+    "common_names": [
+      "Almach"
+    ],
+    "search_tokens": [
+      "almach",
+      "gamma andromedae",
+      "gamma-andromedae",
+      "gammaandromedae",
+      "hd 12533",
+      "hd-12533",
+      "hd12533"
+    ]
+  },
+  {
+    "id": "mirfak",
+    "name": "Mirfak (Alpha Persei)",
+    "type": "Major Star",
+    "constellation": "Perseus",
+    "ra_deg": 51.08,
+    "dec_deg": 49.86,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 20902",
+      "Alpha Persei"
+    ],
+    "common_names": [
+      "Mirfak"
+    ],
+    "search_tokens": [
+      "alpha persei",
+      "alpha-persei",
+      "alphapersei",
+      "hd 20902",
+      "hd-20902",
+      "hd20902",
+      "mirfak",
+      "mirfak (alpha persei)",
+      "mirfak(alphapersei)",
+      "mirfak-(alpha-persei)"
+    ]
+  },
+  {
+    "id": "algol",
+    "name": "Algol (Demon Star)",
+    "type": "Major Star",
+    "constellation": "Perseus",
+    "ra_deg": 47.04,
+    "dec_deg": 40.96,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 19356",
+      "Beta Persei"
+    ],
+    "common_names": [
+      "Algol",
+      "Demon Star"
+    ],
+    "search_tokens": [
+      "algol",
+      "algol (demon star)",
+      "algol(demonstar)",
+      "algol-(demon-star)",
+      "beta persei",
+      "beta-persei",
+      "betapersei",
+      "demon star",
+      "demon-star",
+      "demonstar",
+      "hd 19356",
+      "hd-19356",
+      "hd19356"
+    ]
+  },
+  {
+    "id": "enif",
+    "name": "Enif (Epsilon Pegasi)",
+    "type": "Major Star",
+    "constellation": "Pegasus",
+    "ra_deg": 326.05,
+    "dec_deg": 9.88,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 206778",
+      "Epsilon Pegasi"
+    ],
+    "common_names": [
+      "Enif"
+    ],
+    "search_tokens": [
+      "enif",
+      "enif (epsilon pegasi)",
+      "enif(epsilonpegasi)",
+      "enif-(epsilon-pegasi)",
+      "epsilon pegasi",
+      "epsilon-pegasi",
+      "epsilonpegasi",
+      "hd 206778",
+      "hd-206778",
+      "hd206778"
+    ]
+  },
+  {
+    "id": "markab",
+    "name": "Markab (Alpha Pegasi)",
+    "type": "Major Star",
+    "constellation": "Pegasus",
+    "ra_deg": 346.19,
+    "dec_deg": 15.21,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 218045",
+      "Alpha Pegasi"
+    ],
+    "common_names": [
+      "Markab"
+    ],
+    "search_tokens": [
+      "alpha pegasi",
+      "alpha-pegasi",
+      "alphapegasi",
+      "hd 218045",
+      "hd-218045",
+      "hd218045",
+      "markab",
+      "markab (alpha pegasi)",
+      "markab(alphapegasi)",
+      "markab-(alpha-pegasi)"
+    ]
+  },
+  {
+    "id": "scheat",
+    "name": "Scheat (Beta Pegasi)",
+    "type": "Major Star",
+    "constellation": "Pegasus",
+    "ra_deg": 345.94,
+    "dec_deg": 28.08,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 217906",
+      "Beta Pegasi"
+    ],
+    "common_names": [
+      "Scheat"
+    ],
+    "search_tokens": [
+      "beta pegasi",
+      "beta-pegasi",
+      "betapegasi",
+      "hd 217906",
+      "hd-217906",
+      "hd217906",
+      "scheat",
+      "scheat (beta pegasi)",
+      "scheat(betapegasi)",
+      "scheat-(beta-pegasi)"
+    ]
+  },
+  {
+    "id": "hamal",
+    "name": "Hamal (Alpha Arietis)",
+    "type": "Major Star",
+    "constellation": "Aries",
+    "ra_deg": 31.79,
+    "dec_deg": 23.46,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 12929",
+      "Alpha Arietis"
+    ],
+    "common_names": [
+      "Hamal"
+    ],
+    "search_tokens": [
+      "alpha arietis",
+      "alpha-arietis",
+      "alphaarietis",
+      "hamal",
+      "hamal (alpha arietis)",
+      "hamal(alphaarietis)",
+      "hamal-(alpha-arietis)",
+      "hd 12929",
+      "hd-12929",
+      "hd12929"
+    ]
+  },
+  {
+    "id": "alcyone",
+    "name": "Alcyone (Eta Tauri)",
+    "type": "Major Star",
+    "constellation": "Taurus",
+    "ra_deg": 56.87,
+    "dec_deg": 24.11,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 23630",
+      "Eta Tauri",
+      "25 Tauri"
+    ],
+    "common_names": [
+      "Alcyone",
+      "Pleiades Brightest"
+    ],
+    "search_tokens": [
+      "25 tauri",
+      "25-tauri",
+      "25tauri",
+      "alcyone",
+      "alcyone (eta tauri)",
+      "alcyone(etatauri)",
+      "alcyone-(eta-tauri)",
+      "eta tauri",
+      "eta-tauri",
+      "etatauri",
+      "hd 23630",
+      "hd-23630",
+      "hd23630",
+      "pleiades brightest",
+      "pleiades-brightest",
+      "pleiadesbrightest"
+    ]
+  },
+  {
+    "id": "atlas",
+    "name": "Atlas",
+    "type": "Major Star",
+    "constellation": "Taurus",
+    "ra_deg": 57.29,
+    "dec_deg": 24.05,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 23850",
+      "27 Tauri"
+    ],
+    "common_names": [
+      "Atlas"
+    ],
+    "search_tokens": [
+      "27 tauri",
+      "27-tauri",
+      "27tauri",
+      "atlas",
+      "hd 23850",
+      "hd-23850",
+      "hd23850"
+    ]
+  },
+  {
+    "id": "electra",
+    "name": "Electra",
+    "type": "Major Star",
+    "constellation": "Taurus",
+    "ra_deg": 56.22,
+    "dec_deg": 24.11,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 23288",
+      "17 Tauri"
+    ],
+    "common_names": [
+      "Electra"
+    ],
+    "search_tokens": [
+      "17 tauri",
+      "17-tauri",
+      "17tauri",
+      "electra",
+      "hd 23288",
+      "hd-23288",
+      "hd23288"
+    ]
+  },
+  {
+    "id": "maia",
+    "name": "Maia",
+    "type": "Major Star",
+    "constellation": "Taurus",
+    "ra_deg": 56.44,
+    "dec_deg": 24.37,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 23642",
+      "20 Tauri"
+    ],
+    "common_names": [
+      "Maia"
+    ],
+    "search_tokens": [
+      "20 tauri",
+      "20-tauri",
+      "20tauri",
+      "hd 23642",
+      "hd-23642",
+      "hd23642",
+      "maia"
+    ]
+  },
+  {
+    "id": "merope",
+    "name": "Merope",
+    "type": "Major Star",
+    "constellation": "Taurus",
+    "ra_deg": 56.58,
+    "dec_deg": 23.95,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 23480",
+      "23 Tauri"
+    ],
+    "common_names": [
+      "Merope"
+    ],
+    "search_tokens": [
+      "23 tauri",
+      "23-tauri",
+      "23tauri",
+      "hd 23480",
+      "hd-23480",
+      "hd23480",
+      "merope"
+    ]
+  },
+  {
+    "id": "taygeta",
+    "name": "Taygeta",
+    "type": "Major Star",
+    "constellation": "Taurus",
+    "ra_deg": 56.3,
+    "dec_deg": 24.47,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 23324",
+      "19 Tauri"
+    ],
+    "common_names": [
+      "Taygeta"
+    ],
+    "search_tokens": [
+      "19 tauri",
+      "19-tauri",
+      "19tauri",
+      "hd 23324",
+      "hd-23324",
+      "hd23324",
+      "taygeta"
+    ]
+  },
+  {
+    "id": "pleione",
+    "name": "Pleione",
+    "type": "Major Star",
+    "constellation": "Taurus",
+    "ra_deg": 57.3,
+    "dec_deg": 24.14,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 23862",
+      "28 Tauri"
+    ],
+    "common_names": [
+      "Pleione"
+    ],
+    "search_tokens": [
+      "28 tauri",
+      "28-tauri",
+      "28tauri",
+      "hd 23862",
+      "hd-23862",
+      "hd23862",
+      "pleione"
+    ]
+  },
+  {
+    "id": "aldebaran",
+    "name": "Aldebaran",
+    "type": "Major Star",
+    "constellation": "Taurus",
+    "ra_deg": 68.98,
+    "dec_deg": 16.51,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 29139",
+      "Alpha Tauri",
+      "Bull's Eye"
+    ],
+    "common_names": [
+      "Aldebaran",
+      "Eye of Taurus"
+    ],
+    "search_tokens": [
+      "aldebaran",
+      "alpha tauri",
+      "alpha-tauri",
+      "alphatauri",
+      "bull's eye",
+      "bull's-eye",
+      "bull'seye",
+      "eye of taurus",
+      "eye-of-taurus",
+      "eyeoftaurus",
+      "hd 29139",
+      "hd-29139",
+      "hd29139"
+    ]
+  },
+  {
+    "id": "elnath",
+    "name": "Elnath (Beta Tauri)",
+    "type": "Major Star",
+    "constellation": "Taurus",
+    "ra_deg": 81.57,
+    "dec_deg": 28.61,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 35497",
+      "Beta Tauri"
+    ],
+    "common_names": [
+      "Elnath"
+    ],
+    "search_tokens": [
+      "beta tauri",
+      "beta-tauri",
+      "betatauri",
+      "elnath",
+      "elnath (beta tauri)",
+      "elnath(betatauri)",
+      "elnath-(beta-tauri)",
+      "hd 35497",
+      "hd-35497",
+      "hd35497"
+    ]
+  },
+  {
+    "id": "polaris",
+    "name": "Polaris (North Star)",
+    "type": "Major Star",
+    "constellation": "Ursa Minor",
+    "ra_deg": 37.95,
+    "dec_deg": 89.26,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 8890",
+      "Alpha Ursae Minoris",
+      "North Star"
+    ],
+    "common_names": [
+      "Polaris",
+      "North Star",
+      "Pole Star"
+    ],
+    "search_tokens": [
+      "alpha ursae minoris",
+      "alpha-ursae-minoris",
+      "alphaursaeminoris",
+      "hd 8890",
+      "hd-8890",
+      "hd8890",
+      "north star",
+      "north-star",
+      "northstar",
+      "polaris",
+      "polaris (north star)",
+      "polaris(northstar)",
+      "polaris-(north-star)",
+      "pole star",
+      "pole-star",
+      "polestar"
+    ]
+  },
+  {
+    "id": "kochab",
+    "name": "Kochab (Beta Ursae Minoris)",
+    "type": "Major Star",
+    "constellation": "Ursa Minor",
+    "ra_deg": 222.68,
+    "dec_deg": 74.16,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 131873",
+      "Beta Ursae Minoris"
+    ],
+    "common_names": [
+      "Kochab"
+    ],
+    "search_tokens": [
+      "beta ursae minoris",
+      "beta-ursae-minoris",
+      "betaursaeminoris",
+      "hd 131873",
+      "hd-131873",
+      "hd131873",
+      "kochab",
+      "kochab (beta ursae minoris)",
+      "kochab(betaursaeminoris)",
+      "kochab-(beta-ursae-minoris)"
+    ]
+  },
+  {
+    "id": "dubhe",
+    "name": "Dubhe",
+    "type": "Major Star",
+    "constellation": "Ursa Major",
+    "ra_deg": 165.93,
+    "dec_deg": 61.75,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 95689",
+      "Alpha Ursae Majoris"
+    ],
+    "common_names": [
+      "Dubhe"
+    ],
+    "search_tokens": [
+      "alpha ursae majoris",
+      "alpha-ursae-majoris",
+      "alphaursaemajoris",
+      "dubhe",
+      "hd 95689",
+      "hd-95689",
+      "hd95689"
+    ]
+  },
+  {
+    "id": "merak",
+    "name": "Merak",
+    "type": "Major Star",
+    "constellation": "Ursa Major",
+    "ra_deg": 165.46,
+    "dec_deg": 56.38,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 95418",
+      "Beta Ursae Majoris"
+    ],
+    "common_names": [
+      "Merak"
+    ],
+    "search_tokens": [
+      "beta ursae majoris",
+      "beta-ursae-majoris",
+      "betaursaemajoris",
+      "hd 95418",
+      "hd-95418",
+      "hd95418",
+      "merak"
+    ]
+  },
+  {
+    "id": "phecda",
+    "name": "Phecda (Gamma Ursae Majoris)",
+    "type": "Major Star",
+    "constellation": "Ursa Major",
+    "ra_deg": 178.46,
+    "dec_deg": 53.69,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 103287",
+      "Gamma Ursae Majoris"
+    ],
+    "common_names": [
+      "Phecda"
+    ],
+    "search_tokens": [
+      "gamma ursae majoris",
+      "gamma-ursae-majoris",
+      "gammaursaemajoris",
+      "hd 103287",
+      "hd-103287",
+      "hd103287",
+      "phecda",
+      "phecda (gamma ursae majoris)",
+      "phecda(gammaursaemajoris)",
+      "phecda-(gamma-ursae-majoris)"
+    ]
+  },
+  {
+    "id": "alioth",
+    "name": "Alioth (Epsilon Ursae Majoris)",
+    "type": "Major Star",
+    "constellation": "Ursa Major",
+    "ra_deg": 193.51,
+    "dec_deg": 55.96,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 112185",
+      "Epsilon Ursae Majoris"
+    ],
+    "common_names": [
+      "Alioth"
+    ],
+    "search_tokens": [
+      "alioth",
+      "alioth (epsilon ursae majoris)",
+      "alioth(epsilonursaemajoris)",
+      "alioth-(epsilon-ursae-majoris)",
+      "epsilon ursae majoris",
+      "epsilon-ursae-majoris",
+      "epsilonursaemajoris",
+      "hd 112185",
+      "hd-112185",
+      "hd112185"
+    ]
+  },
+  {
+    "id": "mizar",
+    "name": "Mizar & Alcor",
+    "type": "Major Star",
+    "constellation": "Ursa Major",
+    "ra_deg": 200.98,
+    "dec_deg": 54.92,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 116656",
+      "Zeta Ursae Majoris"
+    ],
+    "common_names": [
+      "Mizar",
+      "Alcor",
+      "Horse and Rider"
+    ],
+    "search_tokens": [
+      "alcor",
+      "hd 116656",
+      "hd-116656",
+      "hd116656",
+      "horse and rider",
+      "horse-and-rider",
+      "horseandrider",
+      "mizar",
+      "mizar & alcor",
+      "mizar&alcor",
+      "mizar-&-alcor",
+      "zeta ursae majoris",
+      "zeta-ursae-majoris",
+      "zetaursaemajoris"
+    ]
+  },
+  {
+    "id": "alkaid",
+    "name": "Alkaid (Eta Ursae Majoris)",
+    "type": "Major Star",
+    "constellation": "Ursa Major",
+    "ra_deg": 206.89,
+    "dec_deg": 49.31,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 120315",
+      "Eta Ursae Majoris"
+    ],
+    "common_names": [
+      "Alkaid"
+    ],
+    "search_tokens": [
+      "alkaid",
+      "alkaid (eta ursae majoris)",
+      "alkaid(etaursaemajoris)",
+      "alkaid-(eta-ursae-majoris)",
+      "eta ursae majoris",
+      "eta-ursae-majoris",
+      "etaursaemajoris",
+      "hd 120315",
+      "hd-120315",
+      "hd120315"
+    ]
+  },
+  {
+    "id": "eltanin",
+    "name": "Eltanin (Gamma Draconis)",
+    "type": "Major Star",
+    "constellation": "Draco",
+    "ra_deg": 269.15,
+    "dec_deg": 51.49,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 164058",
+      "Gamma Draconis"
+    ],
+    "common_names": [
+      "Eltanin"
+    ],
+    "search_tokens": [
+      "eltanin",
+      "eltanin (gamma draconis)",
+      "eltanin(gammadraconis)",
+      "eltanin-(gamma-draconis)",
+      "gamma draconis",
+      "gamma-draconis",
+      "gammadraconis",
+      "hd 164058",
+      "hd-164058",
+      "hd164058"
+    ]
+  },
+  {
+    "id": "cor-caroli",
+    "name": "Cor Caroli (Alpha CVn)",
+    "type": "Major Star",
+    "constellation": "Canes Venatici",
+    "ra_deg": 194.01,
+    "dec_deg": 38.32,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 112413",
+      "Alpha Canum Venaticorum"
+    ],
+    "common_names": [
+      "Cor Caroli"
+    ],
+    "search_tokens": [
+      "alpha canum venaticorum",
+      "alpha-canum-venaticorum",
+      "alphacanumvenaticorum",
+      "cor caroli",
+      "cor caroli (alpha cvn)",
+      "cor-caroli",
+      "cor-caroli-(alpha-cvn)",
+      "corcaroli",
+      "corcaroli(alphacvn)",
+      "hd 112413",
+      "hd-112413",
+      "hd112413"
+    ]
+  },
+  {
+    "id": "regulus",
+    "name": "Regulus (Alpha Leonis)",
+    "type": "Major Star",
+    "constellation": "Leo",
+    "ra_deg": 152.09,
+    "dec_deg": 11.97,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 87901",
+      "Alpha Leonis"
+    ],
+    "common_names": [
+      "Regulus",
+      "Heart of the Lion"
+    ],
+    "search_tokens": [
+      "alpha leonis",
+      "alpha-leonis",
+      "alphaleonis",
+      "hd 87901",
+      "hd-87901",
+      "hd87901",
+      "heart of the lion",
+      "heart-of-the-lion",
+      "heartofthelion",
+      "regulus",
+      "regulus (alpha leonis)",
+      "regulus(alphaleonis)",
+      "regulus-(alpha-leonis)"
+    ]
+  },
+  {
+    "id": "denebola",
+    "name": "Denebola (Beta Leonis)",
+    "type": "Major Star",
+    "constellation": "Leo",
+    "ra_deg": 177.26,
+    "dec_deg": 14.57,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 102647",
+      "Beta Leonis"
+    ],
+    "common_names": [
+      "Denebola"
+    ],
+    "search_tokens": [
+      "beta leonis",
+      "beta-leonis",
+      "betaleonis",
+      "denebola",
+      "denebola (beta leonis)",
+      "denebola(betaleonis)",
+      "denebola-(beta-leonis)",
+      "hd 102647",
+      "hd-102647",
+      "hd102647"
+    ]
+  },
+  {
+    "id": "betelgeuse",
+    "name": "Betelgeuse",
+    "type": "Major Star",
+    "constellation": "Orion",
+    "ra_deg": 88.79,
+    "dec_deg": 7.41,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 39801",
+      "Alpha Orionis"
+    ],
+    "common_names": [
+      "Betelgeuse"
+    ],
+    "search_tokens": [
+      "alpha orionis",
+      "alpha-orionis",
+      "alphaorionis",
+      "betelgeuse",
+      "hd 39801",
+      "hd-39801",
+      "hd39801"
+    ]
+  },
+  {
+    "id": "rigel",
+    "name": "Rigel",
+    "type": "Major Star",
+    "constellation": "Orion",
+    "ra_deg": 78.63,
+    "dec_deg": -8.2,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 34085",
+      "Beta Orionis"
+    ],
+    "common_names": [
+      "Rigel"
+    ],
+    "search_tokens": [
+      "beta orionis",
+      "beta-orionis",
+      "betaorionis",
+      "hd 34085",
+      "hd-34085",
+      "hd34085",
+      "rigel"
+    ]
+  },
+  {
+    "id": "bellatrix",
+    "name": "Bellatrix",
+    "type": "Major Star",
+    "constellation": "Orion",
+    "ra_deg": 81.28,
+    "dec_deg": 6.35,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 35468",
+      "Gamma Orionis"
+    ],
+    "common_names": [
+      "Bellatrix",
+      "Amazon Star"
+    ],
+    "search_tokens": [
+      "amazon star",
+      "amazon-star",
+      "amazonstar",
+      "bellatrix",
+      "gamma orionis",
+      "gamma-orionis",
+      "gammaorionis",
+      "hd 35468",
+      "hd-35468",
+      "hd35468"
+    ]
+  },
+  {
+    "id": "alnitak",
+    "name": "Alnitak (Belt of Orion)",
+    "type": "Major Star",
+    "constellation": "Orion",
+    "ra_deg": 85.19,
+    "dec_deg": -1.94,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 37742",
+      "Zeta Orionis"
+    ],
+    "common_names": [
+      "Alnitak",
+      "Flame/Horsehead Illuminator"
+    ],
+    "search_tokens": [
+      "alnitak",
+      "alnitak (belt of orion)",
+      "alnitak(beltoforion)",
+      "alnitak-(belt-of-orion)",
+      "flame/horsehead illuminator",
+      "flame/horsehead-illuminator",
+      "flame/horseheadilluminator",
+      "hd 37742",
+      "hd-37742",
+      "hd37742",
+      "zeta orionis",
+      "zeta-orionis",
+      "zetaorionis"
+    ]
+  },
+  {
+    "id": "alnilam",
+    "name": "Alnilam",
+    "type": "Major Star",
+    "constellation": "Orion",
+    "ra_deg": 84.05,
+    "dec_deg": -1.2,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 37128",
+      "Epsilon Orionis"
+    ],
+    "common_names": [
+      "Alnilam"
+    ],
+    "search_tokens": [
+      "alnilam",
+      "epsilon orionis",
+      "epsilon-orionis",
+      "epsilonorionis",
+      "hd 37128",
+      "hd-37128",
+      "hd37128"
+    ]
+  },
+  {
+    "id": "mintaka",
+    "name": "Mintaka",
+    "type": "Major Star",
+    "constellation": "Orion",
+    "ra_deg": 83.0,
+    "dec_deg": -0.3,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 36486",
+      "Delta Orionis"
+    ],
+    "common_names": [
+      "Mintaka"
+    ],
+    "search_tokens": [
+      "delta orionis",
+      "delta-orionis",
+      "deltaorionis",
+      "hd 36486",
+      "hd-36486",
+      "hd36486",
+      "mintaka"
+    ]
+  },
+  {
+    "id": "saiph",
+    "name": "Saiph",
+    "type": "Major Star",
+    "constellation": "Orion",
+    "ra_deg": 86.94,
+    "dec_deg": -9.67,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 38771",
+      "Kappa Orionis"
+    ],
+    "common_names": [
+      "Saiph"
+    ],
+    "search_tokens": [
+      "hd 38771",
+      "hd-38771",
+      "hd38771",
+      "kappa orionis",
+      "kappa-orionis",
+      "kappaorionis",
+      "saiph"
+    ]
+  },
+  {
+    "id": "sirius",
+    "name": "Sirius (Dog Star)",
+    "type": "Major Star",
+    "constellation": "Canis Major",
+    "ra_deg": 101.29,
+    "dec_deg": -16.72,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 48915",
+      "Alpha Canis Majoris"
+    ],
+    "common_names": [
+      "Sirius",
+      "Dog Star"
+    ],
+    "search_tokens": [
+      "alpha canis majoris",
+      "alpha-canis-majoris",
+      "alphacanismajoris",
+      "dog star",
+      "dog-star",
+      "dogstar",
+      "hd 48915",
+      "hd-48915",
+      "hd48915",
+      "sirius",
+      "sirius (dog star)",
+      "sirius(dogstar)",
+      "sirius-(dog-star)"
+    ]
+  },
+  {
+    "id": "procyon",
+    "name": "Procyon",
+    "type": "Major Star",
+    "constellation": "Canis Minor",
+    "ra_deg": 114.83,
+    "dec_deg": 5.22,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 61421",
+      "Alpha Canis Minoris"
+    ],
+    "common_names": [
+      "Procyon"
+    ],
+    "search_tokens": [
+      "alpha canis minoris",
+      "alpha-canis-minoris",
+      "alphacanisminoris",
+      "hd 61421",
+      "hd-61421",
+      "hd61421",
+      "procyon"
+    ]
+  },
+  {
+    "id": "capella",
+    "name": "Capella",
+    "type": "Major Star",
+    "constellation": "Auriga",
+    "ra_deg": 79.17,
+    "dec_deg": 46.0,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 34029",
+      "Alpha Aurigae"
+    ],
+    "common_names": [
+      "Capella"
+    ],
+    "search_tokens": [
+      "alpha aurigae",
+      "alpha-aurigae",
+      "alphaaurigae",
+      "capella",
+      "hd 34029",
+      "hd-34029",
+      "hd34029"
+    ]
+  },
+  {
+    "id": "castor",
+    "name": "Castor",
+    "type": "Major Star",
+    "constellation": "Gemini",
+    "ra_deg": 113.65,
+    "dec_deg": 31.89,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 60178",
+      "Alpha Geminorum"
+    ],
+    "common_names": [
+      "Castor"
+    ],
+    "search_tokens": [
+      "alpha geminorum",
+      "alpha-geminorum",
+      "alphageminorum",
+      "castor",
+      "hd 60178",
+      "hd-60178",
+      "hd60178"
+    ]
+  },
+  {
+    "id": "pollux",
+    "name": "Pollux",
+    "type": "Major Star",
+    "constellation": "Gemini",
+    "ra_deg": 116.33,
+    "dec_deg": 28.03,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 62509",
+      "Beta Geminorum"
+    ],
+    "common_names": [
+      "Pollux"
+    ],
+    "search_tokens": [
+      "beta geminorum",
+      "beta-geminorum",
+      "betageminorum",
+      "hd 62509",
+      "hd-62509",
+      "hd62509",
+      "pollux"
+    ]
+  },
+  {
+    "id": "arcturus",
+    "name": "Arcturus",
+    "type": "Major Star",
+    "constellation": "Boötes",
+    "ra_deg": 213.92,
+    "dec_deg": 19.18,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 124897",
+      "Alpha Boötis"
+    ],
+    "common_names": [
+      "Arcturus"
+    ],
+    "search_tokens": [
+      "alpha boötis",
+      "alpha-boötis",
+      "alphaboötis",
+      "arcturus",
+      "hd 124897",
+      "hd-124897",
+      "hd124897"
+    ]
+  },
+  {
+    "id": "spica",
+    "name": "Spica",
+    "type": "Major Star",
+    "constellation": "Virgo",
+    "ra_deg": 201.3,
+    "dec_deg": -11.16,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 116658",
+      "Alpha Virginis"
+    ],
+    "common_names": [
+      "Spica"
+    ],
+    "search_tokens": [
+      "alpha virginis",
+      "alpha-virginis",
+      "alphavirginis",
+      "hd 116658",
+      "hd-116658",
+      "hd116658",
+      "spica"
+    ]
+  },
+  {
+    "id": "antares",
+    "name": "Antares",
+    "type": "Major Star",
+    "constellation": "Scorpius",
+    "ra_deg": 247.35,
+    "dec_deg": -26.43,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 148478",
+      "Alpha Scorpii"
+    ],
+    "common_names": [
+      "Antares",
+      "Heart of the Scorpion"
+    ],
+    "search_tokens": [
+      "alpha scorpii",
+      "alpha-scorpii",
+      "alphascorpii",
+      "antares",
+      "hd 148478",
+      "hd-148478",
+      "hd148478",
+      "heart of the scorpion",
+      "heart-of-the-scorpion",
+      "heartofthescorpion"
+    ]
+  },
+  {
+    "id": "fomalhaut",
+    "name": "Fomalhaut (Alpha Piscis Austrini)",
+    "type": "Major Star",
+    "constellation": "Piscis Austrinus",
+    "ra_deg": 344.41,
+    "dec_deg": -29.62,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 216956",
+      "Alpha Piscis Austrini"
+    ],
+    "common_names": [
+      "Fomalhaut"
+    ],
+    "search_tokens": [
+      "alpha piscis austrini",
+      "alpha-piscis-austrini",
+      "alphapiscisaustrini",
+      "fomalhaut",
+      "fomalhaut (alpha piscis austrini)",
+      "fomalhaut(alphapiscisaustrini)",
+      "fomalhaut-(alpha-piscis-austrini)",
+      "hd 216956",
+      "hd-216956",
+      "hd216956"
+    ]
+  },
+  {
+    "id": "rasalhague",
+    "name": "Rasalhague (Alpha Ophiuchi)",
+    "type": "Major Star",
+    "constellation": "Ophiuchus",
+    "ra_deg": 263.73,
+    "dec_deg": 12.56,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 159561",
+      "Alpha Ophiuchi"
+    ],
+    "common_names": [
+      "Rasalhague"
+    ],
+    "search_tokens": [
+      "alpha ophiuchi",
+      "alpha-ophiuchi",
+      "alphaophiuchi",
+      "hd 159561",
+      "hd-159561",
+      "hd159561",
+      "rasalhague",
+      "rasalhague (alpha ophiuchi)",
+      "rasalhague(alphaophiuchi)",
+      "rasalhague-(alpha-ophiuchi)"
+    ]
+  },
+  {
+    "id": "shaula",
+    "name": "Shaula (Lambda Scorpii)",
+    "type": "Major Star",
+    "constellation": "Scorpius",
+    "ra_deg": 263.4,
+    "dec_deg": -37.1,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 158926",
+      "Lambda Scorpii"
+    ],
+    "common_names": [
+      "Shaula"
+    ],
+    "search_tokens": [
+      "hd 158926",
+      "hd-158926",
+      "hd158926",
+      "lambda scorpii",
+      "lambda-scorpii",
+      "lambdascorpii",
+      "shaula",
+      "shaula (lambda scorpii)",
+      "shaula(lambdascorpii)",
+      "shaula-(lambda-scorpii)"
+    ]
+  },
+  {
+    "id": "kaus-australis",
+    "name": "Kaus Australis (Epsilon Sagittarii)",
+    "type": "Major Star",
+    "constellation": "Sagittarius",
+    "ra_deg": 276.04,
+    "dec_deg": -34.38,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 169022",
+      "Epsilon Sagittarii"
+    ],
+    "common_names": [
+      "Kaus Australis"
+    ],
+    "search_tokens": [
+      "epsilon sagittarii",
+      "epsilon-sagittarii",
+      "epsilonsagittarii",
+      "hd 169022",
+      "hd-169022",
+      "hd169022",
+      "kaus australis",
+      "kaus australis (epsilon sagittarii)",
+      "kaus-australis",
+      "kaus-australis-(epsilon-sagittarii)",
+      "kausaustralis",
+      "kausaustralis(epsilonsagittarii)"
+    ]
+  },
+  {
+    "id": "nunki",
+    "name": "Nunki (Sigma Sagittarii)",
+    "type": "Major Star",
+    "constellation": "Sagittarius",
+    "ra_deg": 283.82,
+    "dec_deg": -26.3,
+    "radius_deg": 0.05,
+    "catalogs": [
+      "HD 175191",
+      "Sigma Sagittarii"
+    ],
+    "common_names": [
+      "Nunki"
+    ],
+    "search_tokens": [
+      "hd 175191",
+      "hd-175191",
+      "hd175191",
+      "nunki",
+      "nunki (sigma sagittarii)",
+      "nunki(sigmasagittarii)",
+      "nunki-(sigma-sagittarii)",
+      "sigma sagittarii",
+      "sigma-sagittarii",
+      "sigmasagittarii"
+    ]
+  }
+]

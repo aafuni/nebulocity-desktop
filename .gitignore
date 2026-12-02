@@ -1,0 +1,29 @@
+# Python / PyInstaller build & bytecode artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+*.exe
+*.spec.bak
+
+# User configuration, credentials & local machine state (NEVER commit)
+nebulocity_desktop_settings.json
+*.settings.json
+.env
+.env.*
+*secret*
+*cookie*
+*credentials*
+
+# Local runtime, backups & scratch
+.app_window_profile/
+.stacker_runtime/
+_backup_*/
+*.log
+*.tmp
+*.bak
+*.zip
+.DS_Store
+Thumbs.db
