@@ -11,7 +11,7 @@ Standalone Windows session, stacking, sky-planning, and cloud-sync manager for *
 ## Download & Release Candidate Note
 Pre-built Windows binaries (`Nebulocity.exe`) are published on **[GitHub Releases](../../releases)** and at **[nebulocity.space](https://nebulocity.space/download/Nebulocity.exe)**.
 
-> **Early Release Candidate Notice:** Unsigned RC builds (`v1.0.0-rc1`) may trigger a Microsoft Defender SmartScreen *"Windows protected your PC"* prompt until free open-source code signing is enabled. Click **More info → Run anyway** only if you downloaded `Nebulocity.exe` directly from an official release, or inspect the source code here and build locally below.
+> **Early Release Candidate Notice:** RC builds (`v1.0.0-rc1`) are independent open-source Windows builds, so Windows Defender SmartScreen may display *"Windows protected your PC"* until the release builds up download reputation. Click **More info → Run anyway** only if you downloaded `Nebulocity.exe` directly from an official release, or inspect the source code here and build locally below.
 
 ## Running or Building from Source (Windows)
 ```powershell
@@ -26,10 +26,8 @@ python nebulocity_desktop.pyw
 python release_desktop.py
 ```
 
-## Code Signing Policy & Privacy
-Free open-source code signing for official releases is provided by **SignPath.io**, using certificates issued by the **SignPath Foundation**.
-- Signed binaries are built exclusively on GitHub-hosted `windows-latest` runners from commits in this public repository.
-- Official release approvers review changes before publishing signed binaries to GitHub Releases.
+## Privacy & Builds
+- Official GitHub Release executables are built directly on GitHub-hosted `windows-latest` runners from commits in this public repository via [`.github/workflows/release.yml`](.github/workflows/release.yml).
 - Local user settings, credentials, and telescope library paths stay on your own machine (`nebulocity_desktop_settings.json`, excluded from source control) and are only transmitted when you explicitly sign in or upload to `nebulocity.space`.
 - Full privacy details are available in **[PRIVACY.md](PRIVACY.md)** and at **[nebulocity.space/privacy.html](https://nebulocity.space/privacy.html)**.
 

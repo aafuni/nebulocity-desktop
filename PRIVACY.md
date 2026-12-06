@@ -1,6 +1,6 @@
 # Privacy Policy — Nebulocity Desktop
 
-**Last updated:** December 1, 2026  
+**Last updated:** December 6, 2026  
 **Project:** Nebulocity Desktop (`https://github.com/aafuni/nebulocity-desktop`)  
 **Companion Web Gallery:** `https://nebulocity.space`  
 **Contact:** `aafuni@gmail.com`
@@ -46,12 +46,4 @@ Nebulocity Desktop only makes outbound HTTPS/HTTP requests for user-facing astro
 - **Local Data:** You can log out at any time from the account menu to clear your saved DPAPI session token, or delete `nebulocity_desktop_settings.json` to remove all local settings.
 - **Uploaded Observations & Web Account Data:** If you created an account or published images on `nebulocity.space`, you can mark observations private, delete uploads directly from the site, or request full account/data removal by emailing **`aafuni@gmail.com`** or opening a request at **`https://github.com/aafuni/nebulocity-desktop/issues`**.
 
----
-
-## 5. Code Signing Policy
-
-Free open-source code signing for official releases is provided by **SignPath.io**, using certificates issued by the **SignPath Foundation**:
-
-- Signed binaries are built exclusively on GitHub-hosted `windows-latest` runners from commits in `https://github.com/aafuni/nebulocity-desktop`.
-- Only project maintainers approve release signing requests and publish signed assets to GitHub Releases.
-- See also the web version of this policy at **`https://nebulocity.space/privacy.html`**.
+See also the combined web and desktop privacy policy at **`https://nebulocity.space/privacy.html`**.
