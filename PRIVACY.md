@@ -3,7 +3,7 @@
 **Last updated:** December 6, 2026  
 **Project:** Nebulocity Desktop (`https://github.com/aafuni/nebulocity-desktop`)  
 **Companion Web Gallery:** `https://nebulocity.space`  
-**Contact:** `aafuni@gmail.com`
+**Contact:** `aafuni@nebulocity.space`
 
 ---
 
@@ -44,6 +44,6 @@ Nebulocity Desktop only makes outbound HTTPS/HTTP requests for user-facing astro
 ## 4. Data Retention, Control & Deletion
 
 - **Local Data:** You can log out at any time from the account menu to clear your saved DPAPI session token, or delete `nebulocity_desktop_settings.json` to remove all local settings.
-- **Uploaded Observations & Web Account Data:** If you created an account or published images on `nebulocity.space`, you can mark observations private, delete uploads directly from the site, or request full account/data removal by emailing **`aafuni@gmail.com`** or opening a request at **`https://github.com/aafuni/nebulocity-desktop/issues`**.
+- **Uploaded Observations & Web Account Data:** If you created an account or published images on `nebulocity.space`, you can mark observations private, delete uploads directly from the site, or request full account/data removal by emailing **`aafuni@nebulocity.space`** or opening a request at **`https://github.com/aafuni/nebulocity-desktop/issues`**.
 
 See also the combined web and desktop privacy policy at **`https://nebulocity.space/privacy.html`**.
