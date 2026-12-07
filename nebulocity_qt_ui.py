@@ -7,10 +7,21 @@ preserving every workflow feature and the deep-space dark theme.
 """
 
 import os
+import io
 import sys
 import json
 import webbrowser
 from functools import partial
+
+try:
+    from PIL import Image, ImageOps
+    HAS_PIL = True
+except ImportError:
+    Image = None
+    ImageOps = None
+    HAS_PIL = False
+
+from photo_aligner import align_photo_pair, has_sky_orientation
 
 from PySide6.QtCore import (
     Qt, QSize, QTimer, QObject, Signal, Slot, QRunnable, QThreadPool, QEvent, QRect
@@ -1337,6 +1348,50 @@ class WebFullSizeDialog(_SafeAsyncDialog):
         self.pool.start(w)
 
 
+def _pil_to_qimage(pil_img):
+    if pil_img is None:
+        return None
+    rgb = pil_img if pil_img.mode == "RGB" else pil_img.convert("RGB")
+    w, h = rgb.size
+    raw = rgb.tobytes("raw", "RGB")
+    qimg = QImage(raw, w, h, w * 3, QImage.Format_RGB888)
+    return qimg.copy()
+
+
+def _load_pil_and_qimage_from_bytes(raw_bytes, max_dim=1600):
+    if not raw_bytes:
+        return None, None
+    if HAS_PIL:
+        try:
+            with Image.open(io.BytesIO(raw_bytes)) as im0:
+                im = ImageOps.exif_transpose(im0).convert("RGB")
+                if max_dim and max(im.size) > max_dim:
+                    resample = getattr(getattr(Image, "Resampling", Image), "LANCZOS", Image.BICUBIC)
+                    im.thumbnail((max_dim, max_dim), resample)
+                return im, _pil_to_qimage(im)
+        except Exception:
+            pass
+    img = QImage.fromData(raw_bytes)
+    return None, (None if img.isNull() else img)
+
+
+def _load_pil_and_qimage_from_file(path, max_dim=1600):
+    if not path:
+        return None, None
+    if HAS_PIL:
+        try:
+            with Image.open(path) as im0:
+                im = ImageOps.exif_transpose(im0).convert("RGB")
+                if max_dim and max(im.size) > max_dim:
+                    resample = getattr(getattr(Image, "Resampling", Image), "LANCZOS", Image.BICUBIC)
+                    im.thumbnail((max_dim, max_dim), resample)
+                return im, _pil_to_qimage(im)
+        except Exception:
+            pass
+    img = QImage(path)
+    return None, (None if img.isNull() else img)
+
+
 class SimilarShotsComparatorDialog(_SafeAsyncDialog):
     """Compare a Web Catalog shot against similar community web shots or local Desktop sessions."""
 
@@ -1348,14 +1403,21 @@ class SimilarShotsComparatorDialog(_SafeAsyncDialog):
         self.ref_item = ref_web_item
         self.on_star_cb = on_star_cb
         self.candidates = self.backend.find_similar_observations(ref_web_item)
+        self._raw_pil_a = None
+        self._raw_pil_b = None
+        self._raw_pix_a = None
+        self._raw_pix_b = None
         self._pix_a = None
         self._pix_b = None
+        self._cur_cand_meta = None
+        self._align_req_id = 0
+        self._align_cache = {}
         self._blink_state = "A"
         self._cur_cand = self.candidates[0] if self.candidates else None
 
         ref_title = ref_web_item.get("title") or "Observation"
         self.setWindowTitle(f"Compare Similar Sessions — {ref_title}")
-        self.resize(1260, 800)
+        self.resize(1260, 820)
 
         root = QVBoxLayout(self)
         root.setContentsMargins(14, 12, 14, 12)
@@ -1379,6 +1441,42 @@ class SimilarShotsComparatorDialog(_SafeAsyncDialog):
             self.mode_btns[mid] = mb
             hdr.addWidget(mb)
         root.addLayout(hdr)
+
+        align_bar = QFrame()
+        align_bar.setObjectName("SectionBox")
+        abl = QHBoxLayout(align_bar)
+        abl.setContentsMargins(10, 6, 10, 6)
+        abl.setSpacing(14)
+
+        self.chk_auto_align = QCheckBox("Auto-Align & Orient")
+        self.chk_auto_align.setChecked(True)
+        self.chk_auto_align.setToolTip("Automatically match stars / sky WCS to rotate, scale, and orient Shot B onto Shot A")
+        self.chk_auto_align.toggled.connect(self._on_align_options_changed)
+        abl.addWidget(self.chk_auto_align)
+
+        self.chk_fit_overlap = QCheckBox("Zoom to Overlap")
+        self.chk_fit_overlap.setChecked(True)
+        self.chk_fit_overlap.setToolTip("Crop both shots cleanly to their common overlapping sky region")
+        self.chk_fit_overlap.toggled.connect(self._on_align_options_changed)
+        abl.addWidget(self.chk_fit_overlap)
+
+        self._ref_has_sky = has_sky_orientation(self.ref_item)
+        self.chk_north_up = QCheckBox("North Up")
+        self.chk_north_up.setChecked(False)
+        self.chk_north_up.setEnabled(self._ref_has_sky)
+        self.chk_north_up.setToolTip(
+            "Orient both aligned frames with Celestial North straight up"
+            if self._ref_has_sky
+            else "Requires sky WCS corner coordinates on the reference shot"
+        )
+        self.chk_north_up.toggled.connect(self._on_align_options_changed)
+        abl.addWidget(self.chk_north_up)
+
+        abl.addStretch(1)
+        self.lbl_align_status = QLabel("Loading images...")
+        self.lbl_align_status.setStyleSheet("font-size: 12px; color: #94a3b8;")
+        abl.addWidget(self.lbl_align_status)
+        root.addWidget(align_bar)
 
         body = QHBoxLayout()
         body.setSpacing(10)
@@ -1524,29 +1622,47 @@ class SimilarShotsComparatorDialog(_SafeAsyncDialog):
             f"FOV: {fov_lbl}  •  Stars: {int(r.get('star_count') or 0)}"
         )
 
+    def _set_align_status(self, text, color="#94a3b8"):
+        if hasattr(self, "lbl_align_status") and self.lbl_align_status is not None:
+            self.lbl_align_status.setText(text)
+            self.lbl_align_status.setStyleSheet(f"font-size: 12px; color: {color}; font-weight: 600;")
+
+    def _on_align_options_changed(self):
+        auto_on = self.chk_auto_align.isChecked()
+        self.chk_fit_overlap.setEnabled(auto_on)
+        self.chk_north_up.setEnabled(auto_on and self._ref_has_sky)
+        self._schedule_alignment()
+
     def _load_ref_pixmap(self):
         assets = self.ref_item.get("assets") or {}
         rel = assets.get("full") or assets.get("thumb")
         if not rel:
             self.img_side_a.setText("No web preview")
+            self._set_align_status("No reference preview available", "#f59e0b")
             return
 
         def _fetch():
             raw = self.backend.fetch_web_image_bytes(rel, timeout=25)
-            img = QImage.fromData(raw)
-            return None if img.isNull() else img
+            return _load_pil_and_qimage_from_bytes(raw, max_dim=1600)
 
         w = AsyncWorker(_fetch)
         self._workers.add(w)
-        w.signals.finished.connect(lambda img: (self._workers.discard(w), self._on_pix_a(img)))
+        w.signals.finished.connect(lambda res: (self._workers.discard(w), self._on_pix_a(res)))
         w.signals.error.connect(lambda _m: self._workers.discard(w))
         self.pool.start(w)
 
-    def _on_pix_a(self, img):
-        if self._closed or img is None:
+    def _on_pix_a(self, res):
+        if self._closed or not res:
             return
-        self._pix_a = QPixmap.fromImage(img)
+        pil_a, qimg_a = res
+        if qimg_a is None or qimg_a.isNull():
+            return
+        self._raw_pil_a = pil_a
+        self._raw_pix_a = QPixmap.fromImage(qimg_a)
+        self._pix_a = self._raw_pix_a
         self._refresh_canvases()
+        if self._raw_pil_b is not None:
+            self._schedule_alignment()
 
     def _on_candidate_selected(self, row):
         if row < 0 or row >= len(self.candidates):
@@ -1561,9 +1677,16 @@ class SimilarShotsComparatorDialog(_SafeAsyncDialog):
             f"FOV: {c['fov']}{star_txt}"
         )
         self._refresh_star_b_btn()
+        self._align_req_id += 1
+        self._raw_pil_b = None
+        self._raw_pix_b = None
+        self._cur_cand_meta = None
+        self._pix_a = self._raw_pix_a
         self._pix_b = None
         self.img_side_b.setPixmap(QPixmap())
         self.img_side_b.setText("Loading comparison preview...")
+        self._set_align_status("Loading comparison preview...", "#94a3b8")
+        self._refresh_canvases()
         self._load_candidate_pixmap(c)
 
     def _refresh_star_b_btn(self):
@@ -1599,39 +1722,140 @@ class SimilarShotsComparatorDialog(_SafeAsyncDialog):
     def _load_candidate_pixmap(self, cand):
         def _fetch():
             if cand["kind"] == "web":
-                assets = cand["web_item"].get("assets") or {}
+                wi = cand["web_item"]
+                assets = wi.get("assets") or {}
                 rel = assets.get("full") or assets.get("thumb")
                 if not rel:
                     return None
-                raw = self.backend.fetch_web_image_bytes(rel, timeout=25)
-                img = QImage.fromData(raw)
-                return None if img.isNull() else img
+                pil_b, qimg_b = _load_pil_and_qimage_from_bytes(
+                    self.backend.fetch_web_image_bytes(rel, timeout=25), max_dim=1600
+                )
+                return pil_b, qimg_b, dict(wi)
+
             src = self.backend.get_tile_preview_source(cand["session"])
             if not src:
                 return None
+            meta_b = {}
             if src[0] == "file":
-                img = QImage(src[1])
-                return None if img.isNull() else img
+                pil_b, qimg_b = _load_pil_and_qimage_from_file(src[1], max_dim=1600)
+                return pil_b, qimg_b, meta_b
+
+            meta_b["_preview_fits_path"] = src[1]
             jpg = self.backend.render_fits_thumbnail(src[1], max_dim=1200)
             if not jpg:
                 return None
-            img = QImage.fromData(jpg, "JPEG")
-            return None if img.isNull() else img
+            pil_b, qimg_b = _load_pil_and_qimage_from_bytes(jpg, max_dim=1600)
+            return pil_b, qimg_b, meta_b
 
         w = AsyncWorker(_fetch)
         self._workers.add(w)
         key = cand["key"]
-        w.signals.finished.connect(lambda img, k=key: (self._workers.discard(w), self._on_pix_b(k, img)))
+        w.signals.finished.connect(lambda res, k=key: (self._workers.discard(w), self._on_pix_b(k, res)))
         w.signals.error.connect(lambda _m: self._workers.discard(w))
         self.pool.start(w)
 
-    def _on_pix_b(self, cand_key, img):
+    def _on_pix_b(self, cand_key, res):
         if self._closed or not self._cur_cand or self._cur_cand["key"] != cand_key:
             return
-        if img is not None:
-            self._pix_b = QPixmap.fromImage(img)
+        pil_b, qimg_b, meta_b = res if res else (None, None, None)
+        if qimg_b is not None and not qimg_b.isNull():
+            self._raw_pil_b = pil_b
+            self._raw_pix_b = QPixmap.fromImage(qimg_b)
+            self._cur_cand_meta = meta_b
+            self._pix_b = self._raw_pix_b
+            self._refresh_canvases()
+            self._schedule_alignment()
         else:
+            self._raw_pil_b = None
+            self._raw_pix_b = None
+            self._pix_b = None
             self.img_side_b.setText("No preview available")
+            self._set_align_status("No preview available for Shot B", "#f59e0b")
+            self._refresh_canvases()
+
+    def _schedule_alignment(self):
+        self._align_req_id += 1
+        req_id = self._align_req_id
+
+        if not self.chk_auto_align.isChecked():
+            self._pix_a = self._raw_pix_a
+            self._pix_b = self._raw_pix_b
+            self._set_align_status("Auto-Align Off (original framing)", "#94a3b8")
+            self._refresh_canvases()
+            return
+
+        if self._raw_pil_a is None or self._raw_pil_b is None or not self._cur_cand:
+            return
+
+        cand_key = self._cur_cand["key"]
+        north_up = self.chk_north_up.isChecked() and self._ref_has_sky
+        fit_overlap = self.chk_fit_overlap.isChecked()
+        cache_key = (cand_key, north_up, fit_overlap)
+
+        cached = self._align_cache.get(cache_key)
+        if cached is not None:
+            self._apply_alignment_result(cached)
+            return
+
+        self._set_align_status("Aligning & orienting photos...", "#38bdf8")
+        pil_a = self._raw_pil_a
+        pil_b = self._raw_pil_b
+        meta_a = self.ref_item
+        meta_b = self._cur_cand_meta
+
+        def _work():
+            res = align_photo_pair(
+                pil_a,
+                pil_b,
+                meta_a=meta_a,
+                meta_b=meta_b,
+                north_up=north_up,
+                fit_overlap=fit_overlap,
+                max_output_dim=1600,
+            )
+            if not res.get("ok"):
+                return {"ok": False, "summary": res.get("summary") or "Alignment unavailable."}
+            qa = _pil_to_qimage(res["aligned_a"])
+            qb = _pil_to_qimage(res["aligned_b"])
+            if qa is None or qb is None or qa.isNull() or qb.isNull():
+                return {"ok": False, "summary": "Aligned image conversion failed."}
+            return {"ok": True, "qimg_a": qa, "qimg_b": qb, "summary": res.get("summary") or "Aligned"}
+
+        w = AsyncWorker(_work)
+        self._workers.add(w)
+        w.signals.finished.connect(
+            lambda out, rid=req_id, ck=cache_key: (self._workers.discard(w), self._on_align_done(rid, ck, out))
+        )
+        w.signals.error.connect(
+            lambda _m, rid=req_id: (self._workers.discard(w), self._on_align_err(rid))
+        )
+        self.pool.start(w)
+
+    def _on_align_err(self, req_id):
+        if self._closed or req_id != self._align_req_id:
+            return
+        self._pix_a = self._raw_pix_a
+        self._pix_b = self._raw_pix_b
+        self._set_align_status("Alignment error — showing original framing", "#f59e0b")
+        self._refresh_canvases()
+
+    def _on_align_done(self, req_id, cache_key, out):
+        if self._closed or req_id != self._align_req_id or not out:
+            return
+        if len(self._align_cache) >= 24:
+            self._align_cache.pop(next(iter(self._align_cache)))
+        self._align_cache[cache_key] = out
+        self._apply_alignment_result(out)
+
+    def _apply_alignment_result(self, out):
+        if out.get("ok"):
+            self._pix_a = QPixmap.fromImage(out["qimg_a"])
+            self._pix_b = QPixmap.fromImage(out["qimg_b"])
+            self._set_align_status(out.get("summary") or "Aligned", "#2dd4bf")
+        else:
+            self._pix_a = self._raw_pix_a
+            self._pix_b = self._raw_pix_b
+            self._set_align_status(out.get("summary") or "Original framing", "#f59e0b")
         self._refresh_canvases()
 
     @staticmethod
@@ -1658,6 +1882,9 @@ class SimilarShotsComparatorDialog(_SafeAsyncDialog):
         self.lbl_blink_banner.setText(f"Showing: Shot B — {lb}" if show_b else f"Showing: Shot A — {la}")
         if pix and not pix.isNull():
             self._scale_pixmap_to_label(self.img_blink, pix)
+        else:
+            self.img_blink.setPixmap(QPixmap())
+            self.img_blink.setText("Loading comparison preview..." if show_b else "Loading...")
 
     def resizeEvent(self, event):
         super().resizeEvent(event)

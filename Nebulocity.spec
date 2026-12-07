@@ -9,7 +9,7 @@ a = Analysis(
         ('data/celestial_gazetteer.json', '.'),
         ('nebulocity.ico', '.'),
     ],
-    hiddenimports=['nebulocity_qt_ui', 'sky_planner', 'sky_planner_ui'],
+    hiddenimports=['nebulocity_qt_ui', 'sky_planner', 'sky_planner_ui', 'photo_aligner'],
     hookspath=[],
     hooksconfig={},
     runtime_hooks=[],

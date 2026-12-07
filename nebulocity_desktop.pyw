@@ -53,7 +53,7 @@ except ImportError:
 
 
 APP_VERSION = "1.0.0-rc1"
-BUILD_REVISION = 260  # Internal monotonic build counter (v2.5.6 = 256 -> rc1 = 257 -> 260)
+BUILD_REVISION = 261  # Internal monotonic build counter (v2.5.6 = 256 -> rc1 = 257 -> 261)
 if getattr(sys, "frozen", False):
     BUNDLE_DIR = Path(getattr(sys, "_MEIPASS", sys.executable)).resolve()
     APP_DIR = Path(sys.executable).resolve().parent
